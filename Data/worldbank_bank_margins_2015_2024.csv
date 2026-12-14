@@ -1,0 +1,3422 @@
+iso3,country,year,indicator,value
+AFG,"Afghanistan",2021,net_interest_margin,1.719841
+AFG,"Afghanistan",2020,net_interest_margin,2.958292
+AFG,"Afghanistan",2019,net_interest_margin,3.069863
+AFG,"Afghanistan",2018,net_interest_margin,2.967417
+AFG,"Afghanistan",2017,net_interest_margin,3.851951
+AFG,"Afghanistan",2016,net_interest_margin,4.684818
+AFG,"Afghanistan",2015,net_interest_margin,4.496817
+ALB,"Albania",2021,net_interest_margin,2.986593
+ALB,"Albania",2020,net_interest_margin,3.206486
+ALB,"Albania",2019,net_interest_margin,3.389695
+ALB,"Albania",2018,net_interest_margin,3.520284
+ALB,"Albania",2017,net_interest_margin,3.983552
+ALB,"Albania",2016,net_interest_margin,3.283694
+ALB,"Albania",2015,net_interest_margin,3.901087
+DZA,"Algeria",2020,net_interest_margin,2.953793
+DZA,"Algeria",2019,net_interest_margin,3.636694
+DZA,"Algeria",2018,net_interest_margin,4.268237
+DZA,"Algeria",2017,net_interest_margin,3.951654
+DZA,"Algeria",2016,net_interest_margin,3.824888
+DZA,"Algeria",2015,net_interest_margin,3.283556
+AND,"Andorra",2020,net_interest_margin,0.9262331
+AND,"Andorra",2019,net_interest_margin,0.9674572
+AND,"Andorra",2018,net_interest_margin,0.9769558
+AND,"Andorra",2017,net_interest_margin,0.9044064
+AND,"Andorra",2016,net_interest_margin,1.000894
+AND,"Andorra",2015,net_interest_margin,0.9858831
+AGO,"Angola",2021,net_interest_margin,7.525962
+AGO,"Angola",2020,net_interest_margin,6.463259
+AGO,"Angola",2019,net_interest_margin,4.937624
+AGO,"Angola",2018,net_interest_margin,5.390646
+AGO,"Angola",2017,net_interest_margin,6.926409
+AGO,"Angola",2016,net_interest_margin,6.48327
+AGO,"Angola",2015,net_interest_margin,5.142554
+ARG,"Argentina",2021,net_interest_margin,10.44253
+ARG,"Argentina",2020,net_interest_margin,11.4859
+ARG,"Argentina",2019,net_interest_margin,10.45411
+ARG,"Argentina",2018,net_interest_margin,7.028522
+ARG,"Argentina",2017,net_interest_margin,8.447949
+ARG,"Argentina",2016,net_interest_margin,10.24061
+ARG,"Argentina",2015,net_interest_margin,7.401737
+ARM,"Armenia",2021,net_interest_margin,4.357327
+ARM,"Armenia",2020,net_interest_margin,4.219017
+ARM,"Armenia",2019,net_interest_margin,4.382068
+ARM,"Armenia",2018,net_interest_margin,4.310972
+ARM,"Armenia",2017,net_interest_margin,4.166532
+ARM,"Armenia",2016,net_interest_margin,4.120884
+ARM,"Armenia",2015,net_interest_margin,4.572711
+AUS,"Australia",2021,net_interest_margin,1.672945
+AUS,"Australia",2020,net_interest_margin,1.609352
+AUS,"Australia",2019,net_interest_margin,1.557086
+AUS,"Australia",2018,net_interest_margin,1.654815
+AUS,"Australia",2017,net_interest_margin,1.727451
+AUS,"Australia",2016,net_interest_margin,1.767348
+AUS,"Australia",2015,net_interest_margin,1.552482
+AUT,"Austria",2021,net_interest_margin,1.101197
+AUT,"Austria",2020,net_interest_margin,1.214319
+AUT,"Austria",2019,net_interest_margin,1.170004
+AUT,"Austria",2018,net_interest_margin,1.238479
+AUT,"Austria",2017,net_interest_margin,1.333535
+AUT,"Austria",2016,net_interest_margin,1.342838
+AUT,"Austria",2015,net_interest_margin,1.197129
+AZE,"Azerbaijan",2021,net_interest_margin,6.099929
+AZE,"Azerbaijan",2020,net_interest_margin,6.261785
+AZE,"Azerbaijan",2019,net_interest_margin,6.770803
+AZE,"Azerbaijan",2018,net_interest_margin,6.246556
+AZE,"Azerbaijan",2017,net_interest_margin,5.528392
+AZE,"Azerbaijan",2016,net_interest_margin,4.846115
+AZE,"Azerbaijan",2015,net_interest_margin,3.466623
+BHS,"Bahamas, The",2021,net_interest_margin,3.623801
+BHS,"Bahamas, The",2020,net_interest_margin,4.497233
+BHS,"Bahamas, The",2019,net_interest_margin,4.938139
+BHS,"Bahamas, The",2018,net_interest_margin,5.06935
+BHS,"Bahamas, The",2017,net_interest_margin,4.84039
+BHS,"Bahamas, The",2016,net_interest_margin,3.719524
+BHS,"Bahamas, The",2015,net_interest_margin,3.950031
+BHR,"Bahrain",2021,net_interest_margin,2.140666
+BHR,"Bahrain",2020,net_interest_margin,2.105748
+BHR,"Bahrain",2019,net_interest_margin,2.477552
+BHR,"Bahrain",2018,net_interest_margin,2.54128
+BHR,"Bahrain",2017,net_interest_margin,2.413308
+BHR,"Bahrain",2016,net_interest_margin,2.246819
+BHR,"Bahrain",2015,net_interest_margin,2.123994
+BGD,"Bangladesh",2021,net_interest_margin,1.916704
+BGD,"Bangladesh",2020,net_interest_margin,1.688776
+BGD,"Bangladesh",2019,net_interest_margin,2.569948
+BGD,"Bangladesh",2018,net_interest_margin,2.652148
+BGD,"Bangladesh",2017,net_interest_margin,2.367256
+BGD,"Bangladesh",2016,net_interest_margin,2.417617
+BGD,"Bangladesh",2015,net_interest_margin,2.455417
+BRB,"Barbados",2021,net_interest_margin,4.675676
+BRB,"Barbados",2017,net_interest_margin,1.866627
+BRB,"Barbados",2016,net_interest_margin,1.942243
+BRB,"Barbados",2015,net_interest_margin,1.832489
+BLR,"Belarus",2021,net_interest_margin,3.119171
+BLR,"Belarus",2020,net_interest_margin,3.808619
+BLR,"Belarus",2019,net_interest_margin,4.73577
+BLR,"Belarus",2018,net_interest_margin,4.716372
+BLR,"Belarus",2017,net_interest_margin,5.971974
+BLR,"Belarus",2016,net_interest_margin,6.500595
+BLR,"Belarus",2015,net_interest_margin,4.348598
+BEL,"Belgium",2021,net_interest_margin,1.109691
+BEL,"Belgium",2020,net_interest_margin,1.245257
+BEL,"Belgium",2019,net_interest_margin,1.302975
+BEL,"Belgium",2018,net_interest_margin,1.356496
+BEL,"Belgium",2017,net_interest_margin,1.421396
+BEL,"Belgium",2016,net_interest_margin,1.360657
+BEL,"Belgium",2015,net_interest_margin,1.362625
+BLZ,"Belize",2020,net_interest_margin,5.912248
+BLZ,"Belize",2019,net_interest_margin,6.62566
+BLZ,"Belize",2018,net_interest_margin,6.65949
+BLZ,"Belize",2017,net_interest_margin,9.264434
+BLZ,"Belize",2016,net_interest_margin,8.388021
+BLZ,"Belize",2015,net_interest_margin,5.740157
+BEN,"Benin",2019,net_interest_margin,3.141824
+BEN,"Benin",2018,net_interest_margin,2.737684
+BEN,"Benin",2017,net_interest_margin,3.250016
+BEN,"Benin",2016,net_interest_margin,1.652823
+BEN,"Benin",2015,net_interest_margin,1.677706
+BMU,"Bermuda",2021,net_interest_margin,2.118634
+BMU,"Bermuda",2020,net_interest_margin,2.456072
+BMU,"Bermuda",2019,net_interest_margin,2.995896
+BMU,"Bermuda",2018,net_interest_margin,3.175804
+BMU,"Bermuda",2017,net_interest_margin,2.814796
+BMU,"Bermuda",2016,net_interest_margin,3.121037
+BMU,"Bermuda",2015,net_interest_margin,1.902989
+BTN,"Bhutan",2021,net_interest_margin,2.610297
+BTN,"Bhutan",2020,net_interest_margin,2.894565
+BTN,"Bhutan",2019,net_interest_margin,4.342192
+BTN,"Bhutan",2018,net_interest_margin,4.707821
+BTN,"Bhutan",2017,net_interest_margin,5.004546
+BTN,"Bhutan",2016,net_interest_margin,5.741028
+BTN,"Bhutan",2015,net_interest_margin,5.574091
+BOL,"Bolivia",2021,net_interest_margin,3.80617
+BOL,"Bolivia",2020,net_interest_margin,4.403943
+BOL,"Bolivia",2019,net_interest_margin,5.137136
+BOL,"Bolivia",2018,net_interest_margin,5.244762
+BOL,"Bolivia",2017,net_interest_margin,5.683985
+BOL,"Bolivia",2016,net_interest_margin,5.857188
+BOL,"Bolivia",2015,net_interest_margin,6.31429
+BIH,"Bosnia and Herzegovina",2021,net_interest_margin,3.274215
+BIH,"Bosnia and Herzegovina",2020,net_interest_margin,3.648808
+BIH,"Bosnia and Herzegovina",2019,net_interest_margin,3.741996
+BIH,"Bosnia and Herzegovina",2018,net_interest_margin,3.808832
+BIH,"Bosnia and Herzegovina",2017,net_interest_margin,4.48837
+BIH,"Bosnia and Herzegovina",2016,net_interest_margin,4.26989
+BIH,"Bosnia and Herzegovina",2015,net_interest_margin,3.64083
+BWA,"Botswana",2021,net_interest_margin,4.027967
+BWA,"Botswana",2020,net_interest_margin,4.739947
+BWA,"Botswana",2019,net_interest_margin,4.910614
+BWA,"Botswana",2018,net_interest_margin,4.791569
+BWA,"Botswana",2017,net_interest_margin,5.650038
+BWA,"Botswana",2016,net_interest_margin,5.34478
+BWA,"Botswana",2015,net_interest_margin,4.674407
+BRA,"Brazil",2021,net_interest_margin,4.423551
+BRA,"Brazil",2020,net_interest_margin,4.281587
+BRA,"Brazil",2019,net_interest_margin,6.099525
+BRA,"Brazil",2018,net_interest_margin,4.874835
+BRA,"Brazil",2017,net_interest_margin,5.899632
+BRA,"Brazil",2016,net_interest_margin,7.454359
+BRA,"Brazil",2015,net_interest_margin,4.062174
+BGR,"Bulgaria",2021,net_interest_margin,2.561454
+BGR,"Bulgaria",2020,net_interest_margin,2.83961
+BGR,"Bulgaria",2019,net_interest_margin,2.796358
+BGR,"Bulgaria",2018,net_interest_margin,3.205452
+BGR,"Bulgaria",2017,net_interest_margin,3.871976
+BGR,"Bulgaria",2016,net_interest_margin,3.84887
+BGR,"Bulgaria",2015,net_interest_margin,3.430042
+BFA,"Burkina Faso",2020,net_interest_margin,2.56844
+BFA,"Burkina Faso",2019,net_interest_margin,3.498255
+BFA,"Burkina Faso",2018,net_interest_margin,3.352194
+BFA,"Burkina Faso",2017,net_interest_margin,3.370687
+BFA,"Burkina Faso",2016,net_interest_margin,2.465559
+BFA,"Burkina Faso",2015,net_interest_margin,2.863599
+BDI,"Burundi",2021,net_interest_margin,7.194199
+BDI,"Burundi",2020,net_interest_margin,8.04263
+BDI,"Burundi",2019,net_interest_margin,8.91241
+BDI,"Burundi",2018,net_interest_margin,9.680608
+BDI,"Burundi",2017,net_interest_margin,9.811711
+BDI,"Burundi",2016,net_interest_margin,9.374943
+BDI,"Burundi",2015,net_interest_margin,8.833797
+CPV,"Cabo Verde",2021,net_interest_margin,4.345617
+CPV,"Cabo Verde",2020,net_interest_margin,4.761156
+CPV,"Cabo Verde",2019,net_interest_margin,4.163162
+CPV,"Cabo Verde",2018,net_interest_margin,3.781257
+CPV,"Cabo Verde",2017,net_interest_margin,3.949383
+CPV,"Cabo Verde",2016,net_interest_margin,3.071593
+CPV,"Cabo Verde",2015,net_interest_margin,3.551321
+KHM,"Cambodia",2021,net_interest_margin,5.349631
+KHM,"Cambodia",2020,net_interest_margin,5.539548
+KHM,"Cambodia",2019,net_interest_margin,5.715278
+KHM,"Cambodia",2018,net_interest_margin,5.528929
+KHM,"Cambodia",2017,net_interest_margin,5.400895
+KHM,"Cambodia",2016,net_interest_margin,6.091261
+KHM,"Cambodia",2015,net_interest_margin,7.702926
+CMR,"Cameroon",2020,net_interest_margin,3.139622
+CMR,"Cameroon",2019,net_interest_margin,3.729255
+CMR,"Cameroon",2018,net_interest_margin,4.309166
+CMR,"Cameroon",2017,net_interest_margin,4.453317
+CMR,"Cameroon",2016,net_interest_margin,4.354885
+CMR,"Cameroon",2015,net_interest_margin,5.333158
+CAN,"Canada",2021,net_interest_margin,1.587162
+CAN,"Canada",2020,net_interest_margin,1.665441
+CAN,"Canada",2019,net_interest_margin,1.750622
+CAN,"Canada",2018,net_interest_margin,1.724566
+CAN,"Canada",2017,net_interest_margin,1.747034
+CAN,"Canada",2016,net_interest_margin,1.707711
+CAN,"Canada",2015,net_interest_margin,1.626303
+CHL,"Chile",2021,net_interest_margin,2.921867
+CHL,"Chile",2020,net_interest_margin,3.197071
+CHL,"Chile",2019,net_interest_margin,3.337862
+CHL,"Chile",2018,net_interest_margin,3.198375
+CHL,"Chile",2017,net_interest_margin,3.438664
+CHL,"Chile",2016,net_interest_margin,3.490841
+CHL,"Chile",2015,net_interest_margin,3.403075
+CHN,"China",2021,net_interest_margin,2.161806
+CHN,"China",2020,net_interest_margin,2.301121
+CHN,"China",2019,net_interest_margin,2.228113
+CHN,"China",2018,net_interest_margin,2.149817
+CHN,"China",2017,net_interest_margin,2.331507
+CHN,"China",2016,net_interest_margin,2.281803
+CHN,"China",2015,net_interest_margin,2.778326
+COL,"Colombia",2021,net_interest_margin,2.898192
+COL,"Colombia",2020,net_interest_margin,5.322186
+COL,"Colombia",2019,net_interest_margin,5.73169
+COL,"Colombia",2018,net_interest_margin,5.808376
+COL,"Colombia",2017,net_interest_margin,5.875063
+COL,"Colombia",2016,net_interest_margin,6.10887
+COL,"Colombia",2015,net_interest_margin,5.129735
+,"Congo, Dem. Rep.",2020,net_interest_margin,5.521248
+,"Congo, Dem. Rep.",2019,net_interest_margin,7.337385
+,"Congo, Dem. Rep.",2018,net_interest_margin,7.579997
+,"Congo, Dem. Rep.",2017,net_interest_margin,6.116329
+,"Congo, Dem. Rep.",2016,net_interest_margin,5.994801
+,"Congo, Dem. Rep.",2015,net_interest_margin,8.08905
+CRI,"Costa Rica",2021,net_interest_margin,5.176905
+CRI,"Costa Rica",2020,net_interest_margin,4.94948
+CRI,"Costa Rica",2019,net_interest_margin,5.843344
+CRI,"Costa Rica",2018,net_interest_margin,5.088973
+CRI,"Costa Rica",2017,net_interest_margin,5.190372
+CRI,"Costa Rica",2016,net_interest_margin,5.551484
+CRI,"Costa Rica",2015,net_interest_margin,4.981594
+CIV,"Cote d'Ivoire",2021,net_interest_margin,3.30408
+CIV,"Cote d'Ivoire",2020,net_interest_margin,4.292965
+CIV,"Cote d'Ivoire",2019,net_interest_margin,4.153567
+CIV,"Cote d'Ivoire",2018,net_interest_margin,3.985971
+CIV,"Cote d'Ivoire",2017,net_interest_margin,4.088625
+CIV,"Cote d'Ivoire",2016,net_interest_margin,3.06748
+CIV,"Cote d'Ivoire",2015,net_interest_margin,3.039425
+HRV,"Croatia",2021,net_interest_margin,2.556874
+HRV,"Croatia",2020,net_interest_margin,2.98655
+HRV,"Croatia",2019,net_interest_margin,3.131305
+HRV,"Croatia",2018,net_interest_margin,3.028732
+HRV,"Croatia",2017,net_interest_margin,3.591244
+HRV,"Croatia",2016,net_interest_margin,3.347959
+HRV,"Croatia",2015,net_interest_margin,3.072959
+CUB,"Cuba",2020,net_interest_margin,1.834246
+CUB,"Cuba",2019,net_interest_margin,1.73631
+CUB,"Cuba",2018,net_interest_margin,1.814889
+CUB,"Cuba",2017,net_interest_margin,1.455968
+CUB,"Cuba",2016,net_interest_margin,0.8088049
+CUB,"Cuba",2015,net_interest_margin,0.9142699
+CUW,"Curaçao",2021,net_interest_margin,4.57027
+CUW,"Curaçao",2020,net_interest_margin,5.085037
+CUW,"Curaçao",2019,net_interest_margin,5.700472
+CUW,"Curaçao",2018,net_interest_margin,5.444674
+CUW,"Curaçao",2017,net_interest_margin,5.336727
+CUW,"Curaçao",2016,net_interest_margin,5.520991
+CUW,"Curaçao",2015,net_interest_margin,5.033323
+CYP,"Cyprus",2021,net_interest_margin,2.159928
+CYP,"Cyprus",2020,net_interest_margin,2.739995
+CYP,"Cyprus",2019,net_interest_margin,2.7808
+CYP,"Cyprus",2018,net_interest_margin,2.572153
+CYP,"Cyprus",2017,net_interest_margin,3.14784
+CYP,"Cyprus",2016,net_interest_margin,3.015162
+CYP,"Cyprus",2015,net_interest_margin,3.217991
+CZE,"Czech Republic",2021,net_interest_margin,1.900031
+CZE,"Czech Republic",2020,net_interest_margin,2.041033
+CZE,"Czech Republic",2019,net_interest_margin,2.277881
+CZE,"Czech Republic",2018,net_interest_margin,2.110893
+CZE,"Czech Republic",2017,net_interest_margin,2.07864
+CZE,"Czech Republic",2016,net_interest_margin,2.210003
+CZE,"Czech Republic",2015,net_interest_margin,2.29605
+DNK,"Denmark",2021,net_interest_margin,0.8527545
+DNK,"Denmark",2020,net_interest_margin,0.936579
+DNK,"Denmark",2019,net_interest_margin,0.8863818
+DNK,"Denmark",2018,net_interest_margin,0.9994794
+DNK,"Denmark",2017,net_interest_margin,1.116263
+DNK,"Denmark",2016,net_interest_margin,0.9708804
+DNK,"Denmark",2015,net_interest_margin,1.054286
+DJI,"Djibouti",2019,net_interest_margin,2.345014
+DJI,"Djibouti",2018,net_interest_margin,3.103145
+DJI,"Djibouti",2015,net_interest_margin,3.267416
+DOM,"Dominican Republic",2021,net_interest_margin,7.087672
+DOM,"Dominican Republic",2020,net_interest_margin,7.194129
+DOM,"Dominican Republic",2019,net_interest_margin,7.919923
+DOM,"Dominican Republic",2018,net_interest_margin,8.186151
+DOM,"Dominican Republic",2017,net_interest_margin,9.704757
+DOM,"Dominican Republic",2016,net_interest_margin,9.145641
+DOM,"Dominican Republic",2015,net_interest_margin,7.622304
+ECU,"Ecuador",2021,net_interest_margin,6.047297
+ECU,"Ecuador",2020,net_interest_margin,6.202229
+ECU,"Ecuador",2019,net_interest_margin,6.531772
+ECU,"Ecuador",2018,net_interest_margin,6.443328
+ECU,"Ecuador",2017,net_interest_margin,6.412593
+ECU,"Ecuador",2016,net_interest_margin,5.69747
+ECU,"Ecuador",2015,net_interest_margin,6.917554
+EGY,"Egypt, Arab Rep.",2021,net_interest_margin,3.848052
+EGY,"Egypt, Arab Rep.",2020,net_interest_margin,4.131846
+EGY,"Egypt, Arab Rep.",2019,net_interest_margin,4.765906
+EGY,"Egypt, Arab Rep.",2018,net_interest_margin,3.343693
+EGY,"Egypt, Arab Rep.",2017,net_interest_margin,3.696826
+EGY,"Egypt, Arab Rep.",2016,net_interest_margin,3.685876
+EGY,"Egypt, Arab Rep.",2015,net_interest_margin,4.182783
+SLV,"El Salvador",2021,net_interest_margin,5.995665
+SLV,"El Salvador",2020,net_interest_margin,6.323403
+SLV,"El Salvador",2019,net_interest_margin,6.675624
+SLV,"El Salvador",2018,net_interest_margin,6.54389
+SLV,"El Salvador",2017,net_interest_margin,6.305869
+SLV,"El Salvador",2016,net_interest_margin,4.878627
+SLV,"El Salvador",2015,net_interest_margin,8.159332
+EST,"Estonia",2021,net_interest_margin,2.403796
+EST,"Estonia",2020,net_interest_margin,2.595694
+EST,"Estonia",2019,net_interest_margin,2.483188
+EST,"Estonia",2018,net_interest_margin,3.14947
+EST,"Estonia",2017,net_interest_margin,2.523683
+EST,"Estonia",2016,net_interest_margin,1.620615
+EST,"Estonia",2015,net_interest_margin,2.473881
+SWZ,"Eswatini",2019,net_interest_margin,7.960511
+SWZ,"Eswatini",2018,net_interest_margin,6.831776
+SWZ,"Eswatini",2017,net_interest_margin,7.595187
+SWZ,"Eswatini",2016,net_interest_margin,7.038155
+SWZ,"Eswatini",2015,net_interest_margin,5.837288
+ETH,"Ethiopia",2021,net_interest_margin,3.616413
+ETH,"Ethiopia",2020,net_interest_margin,4.933449
+ETH,"Ethiopia",2019,net_interest_margin,5.110764
+ETH,"Ethiopia",2018,net_interest_margin,4.987929
+ETH,"Ethiopia",2017,net_interest_margin,4.724348
+ETH,"Ethiopia",2016,net_interest_margin,4.940063
+ETH,"Ethiopia",2015,net_interest_margin,7.221776
+FJI,"Fiji",2021,net_interest_margin,2.984921
+FJI,"Fiji",2020,net_interest_margin,3.853601
+FJI,"Fiji",2019,net_interest_margin,3.440858
+FJI,"Fiji",2018,net_interest_margin,3.471374
+FJI,"Fiji",2017,net_interest_margin,3.590493
+FJI,"Fiji",2016,net_interest_margin,3.118637
+FIN,"Finland",2021,net_interest_margin,0.7918006
+FIN,"Finland",2020,net_interest_margin,0.7882589
+FIN,"Finland",2019,net_interest_margin,0.7228783
+FIN,"Finland",2018,net_interest_margin,0.5352061
+FIN,"Finland",2017,net_interest_margin,0.7635354
+FIN,"Finland",2016,net_interest_margin,0.3684253
+FIN,"Finland",2015,net_interest_margin,0.415986
+FRA,"France",2021,net_interest_margin,0.522127
+FRA,"France",2020,net_interest_margin,0.4933441
+FRA,"France",2019,net_interest_margin,0.3904831
+FRA,"France",2018,net_interest_margin,0.478332
+FRA,"France",2017,net_interest_margin,0.5920687
+FRA,"France",2016,net_interest_margin,0.5879185
+FRA,"France",2015,net_interest_margin,0.5652908
+GAB,"Gabon",2019,net_interest_margin,4.045862
+GAB,"Gabon",2018,net_interest_margin,5.027446
+GAB,"Gabon",2017,net_interest_margin,5.733332
+GAB,"Gabon",2016,net_interest_margin,9.141982
+GAB,"Gabon",2015,net_interest_margin,2.427414
+GMB,"Gambia, The",2020,net_interest_margin,5.273747
+GMB,"Gambia, The",2019,net_interest_margin,6.770357
+GMB,"Gambia, The",2018,net_interest_margin,8.351683
+GMB,"Gambia, The",2017,net_interest_margin,8.652615
+GMB,"Gambia, The",2016,net_interest_margin,9.567591
+GMB,"Gambia, The",2015,net_interest_margin,10.24302
+GEO,"Georgia",2021,net_interest_margin,5.434791
+GEO,"Georgia",2020,net_interest_margin,4.68016
+GEO,"Georgia",2019,net_interest_margin,5.91558
+GEO,"Georgia",2018,net_interest_margin,6.763544
+GEO,"Georgia",2017,net_interest_margin,8.333511
+GEO,"Georgia",2016,net_interest_margin,6.572454
+GEO,"Georgia",2015,net_interest_margin,7.42935
+DEU,"Germany",2021,net_interest_margin,0.9579074
+DEU,"Germany",2020,net_interest_margin,1.01293
+DEU,"Germany",2019,net_interest_margin,0.9418611
+DEU,"Germany",2018,net_interest_margin,0.7514042
+DEU,"Germany",2017,net_interest_margin,0.8180764
+DEU,"Germany",2016,net_interest_margin,0.7607464
+DEU,"Germany",2015,net_interest_margin,0.6737522
+GHA,"Ghana",2021,net_interest_margin,9.350288
+GHA,"Ghana",2020,net_interest_margin,9.742304
+GHA,"Ghana",2019,net_interest_margin,9.408853
+GHA,"Ghana",2018,net_interest_margin,10.155
+GHA,"Ghana",2017,net_interest_margin,10.73302
+GHA,"Ghana",2016,net_interest_margin,11.53712
+GHA,"Ghana",2015,net_interest_margin,11.38452
+GRC,"Greece",2021,net_interest_margin,2.083419
+GRC,"Greece",2020,net_interest_margin,3.286693
+GRC,"Greece",2019,net_interest_margin,2.704302
+GRC,"Greece",2018,net_interest_margin,2.680642
+GRC,"Greece",2017,net_interest_margin,3.105011
+GRC,"Greece",2016,net_interest_margin,2.569366
+GRC,"Greece",2015,net_interest_margin,2.264137
+GTM,"Guatemala",2021,net_interest_margin,5.752649
+GTM,"Guatemala",2020,net_interest_margin,5.425659
+GTM,"Guatemala",2019,net_interest_margin,5.606647
+GTM,"Guatemala",2018,net_interest_margin,5.160046
+GTM,"Guatemala",2017,net_interest_margin,5.720809
+GTM,"Guatemala",2016,net_interest_margin,5.803068
+GTM,"Guatemala",2015,net_interest_margin,5.928834
+GIN,"Guinea",2020,net_interest_margin,10.98042
+GIN,"Guinea",2019,net_interest_margin,10.65285
+GIN,"Guinea",2018,net_interest_margin,9.328156
+GIN,"Guinea",2017,net_interest_margin,10.92078
+GIN,"Guinea",2016,net_interest_margin,9.27147
+GIN,"Guinea",2015,net_interest_margin,9.103799
+GUY,"Guyana",2021,net_interest_margin,5.522458
+GUY,"Guyana",2020,net_interest_margin,5.927402
+GUY,"Guyana",2019,net_interest_margin,6.209858
+GUY,"Guyana",2018,net_interest_margin,6.555861
+GUY,"Guyana",2017,net_interest_margin,7.240204
+GUY,"Guyana",2016,net_interest_margin,7.537998
+GUY,"Guyana",2015,net_interest_margin,7.775851
+HTI,"Haiti",2021,net_interest_margin,3.95146
+HTI,"Haiti",2020,net_interest_margin,7.631952
+HTI,"Haiti",2019,net_interest_margin,5.564448
+HTI,"Haiti",2018,net_interest_margin,5.545039
+HTI,"Haiti",2017,net_interest_margin,5.4149
+HTI,"Haiti",2016,net_interest_margin,5.401016
+HTI,"Haiti",2015,net_interest_margin,5.31735
+HND,"Honduras",2021,net_interest_margin,6.15606
+HND,"Honduras",2020,net_interest_margin,5.809031
+HND,"Honduras",2019,net_interest_margin,6.679344
+HND,"Honduras",2018,net_interest_margin,6.763039
+HND,"Honduras",2017,net_interest_margin,8.081852
+HND,"Honduras",2016,net_interest_margin,7.117599
+HND,"Honduras",2015,net_interest_margin,6.90097
+HKG,"Hong Kong SAR, China",2021,net_interest_margin,1.103179
+HKG,"Hong Kong SAR, China",2020,net_interest_margin,1.264287
+HKG,"Hong Kong SAR, China",2019,net_interest_margin,1.59159
+HKG,"Hong Kong SAR, China",2018,net_interest_margin,1.633303
+HKG,"Hong Kong SAR, China",2017,net_interest_margin,1.52077
+HKG,"Hong Kong SAR, China",2016,net_interest_margin,1.430961
+HKG,"Hong Kong SAR, China",2015,net_interest_margin,1.523523
+HUN,"Hungary",2021,net_interest_margin,2.070804
+HUN,"Hungary",2020,net_interest_margin,2.068388
+HUN,"Hungary",2019,net_interest_margin,2.256285
+HUN,"Hungary",2018,net_interest_margin,2.47072
+HUN,"Hungary",2017,net_interest_margin,2.568841
+HUN,"Hungary",2016,net_interest_margin,3.306047
+HUN,"Hungary",2015,net_interest_margin,2.974159
+ISL,"Iceland",2021,net_interest_margin,2.619554
+ISL,"Iceland",2020,net_interest_margin,2.822474
+ISL,"Iceland",2019,net_interest_margin,3.135734
+ISL,"Iceland",2018,net_interest_margin,3.175475
+ISL,"Iceland",2017,net_interest_margin,3.569627
+ISL,"Iceland",2016,net_interest_margin,3.694196
+ISL,"Iceland",2015,net_interest_margin,3.188722
+IND,"India",2021,net_interest_margin,3.181592
+IND,"India",2020,net_interest_margin,3.459566
+IND,"India",2019,net_interest_margin,2.961968
+IND,"India",2018,net_interest_margin,2.924462
+IND,"India",2017,net_interest_margin,2.874403
+IND,"India",2016,net_interest_margin,2.805027
+IND,"India",2015,net_interest_margin,2.777501
+IDN,"Indonesia",2021,net_interest_margin,5.058002
+IDN,"Indonesia",2020,net_interest_margin,4.803437
+IDN,"Indonesia",2019,net_interest_margin,5.474914
+IDN,"Indonesia",2018,net_interest_margin,5.462384
+IDN,"Indonesia",2017,net_interest_margin,5.813468
+IDN,"Indonesia",2016,net_interest_margin,6.400705
+IDN,"Indonesia",2015,net_interest_margin,6.006371
+IRQ,"Iraq",2021,net_interest_margin,0.1686445
+IRQ,"Iraq",2020,net_interest_margin,1.916121
+IRQ,"Iraq",2019,net_interest_margin,2.532719
+IRQ,"Iraq",2018,net_interest_margin,2.984112
+IRQ,"Iraq",2017,net_interest_margin,2.522756
+IRQ,"Iraq",2016,net_interest_margin,2.1404
+IRQ,"Iraq",2015,net_interest_margin,1.723695
+IRL,"Ireland",2019,net_interest_margin,1.343779
+IRL,"Ireland",2018,net_interest_margin,1.175956
+IRL,"Ireland",2017,net_interest_margin,1.064881
+IRL,"Ireland",2016,net_interest_margin,1.05544
+IRL,"Ireland",2015,net_interest_margin,0.9901552
+ISR,"Israel",2021,net_interest_margin,2.454217
+ISR,"Israel",2020,net_interest_margin,2.34921
+ISR,"Israel",2019,net_interest_margin,2.521166
+ISR,"Israel",2018,net_interest_margin,2.342918
+ISR,"Israel",2017,net_interest_margin,2.362164
+ISR,"Israel",2016,net_interest_margin,2.386077
+ISR,"Israel",2015,net_interest_margin,2.235514
+ITA,"Italy",2021,net_interest_margin,1.071592
+ITA,"Italy",2020,net_interest_margin,1.158191
+ITA,"Italy",2019,net_interest_margin,1.156344
+ITA,"Italy",2018,net_interest_margin,1.248938
+ITA,"Italy",2017,net_interest_margin,1.380188
+ITA,"Italy",2016,net_interest_margin,1.059196
+ITA,"Italy",2015,net_interest_margin,1.165442
+JAM,"Jamaica",2021,net_interest_margin,3.72261
+JAM,"Jamaica",2020,net_interest_margin,4.609723
+JAM,"Jamaica",2019,net_interest_margin,5.082047
+JAM,"Jamaica",2018,net_interest_margin,5.10147
+JAM,"Jamaica",2017,net_interest_margin,5.274973
+JAM,"Jamaica",2016,net_interest_margin,5.339032
+JAM,"Jamaica",2015,net_interest_margin,5.894457
+JPN,"Japan",2021,net_interest_margin,0.5420046
+JPN,"Japan",2020,net_interest_margin,0.5551788
+JPN,"Japan",2019,net_interest_margin,0.5908915
+JPN,"Japan",2018,net_interest_margin,0.6253906
+JPN,"Japan",2017,net_interest_margin,0.6944829
+JPN,"Japan",2016,net_interest_margin,0.7570254
+JPN,"Japan",2015,net_interest_margin,0.8236812
+JOR,"Jordan",2021,net_interest_margin,3.377381
+JOR,"Jordan",2020,net_interest_margin,3.515572
+JOR,"Jordan",2019,net_interest_margin,3.698372
+JOR,"Jordan",2018,net_interest_margin,3.68665
+JOR,"Jordan",2017,net_interest_margin,3.616859
+JOR,"Jordan",2016,net_interest_margin,3.573572
+JOR,"Jordan",2015,net_interest_margin,3.580496
+KAZ,"Kazakhstan",2021,net_interest_margin,5.503118
+KAZ,"Kazakhstan",2020,net_interest_margin,5.27567
+KAZ,"Kazakhstan",2019,net_interest_margin,5.88636
+KAZ,"Kazakhstan",2018,net_interest_margin,4.513553
+KAZ,"Kazakhstan",2017,net_interest_margin,4.897868
+KAZ,"Kazakhstan",2016,net_interest_margin,4.846234
+KAZ,"Kazakhstan",2015,net_interest_margin,3.369587
+KEN,"Kenya",2021,net_interest_margin,6.141816
+KEN,"Kenya",2020,net_interest_margin,6.17158
+KEN,"Kenya",2019,net_interest_margin,6.414746
+KEN,"Kenya",2018,net_interest_margin,6.793861
+KEN,"Kenya",2017,net_interest_margin,7.625978
+KEN,"Kenya",2016,net_interest_margin,8.750386
+KEN,"Kenya",2015,net_interest_margin,8.403988
+KOR,"Korea, Rep.",2021,net_interest_margin,1.5884
+KOR,"Korea, Rep.",2020,net_interest_margin,1.686526
+KOR,"Korea, Rep.",2019,net_interest_margin,2.361961
+KOR,"Korea, Rep.",2018,net_interest_margin,1.564091
+KOR,"Korea, Rep.",2017,net_interest_margin,1.610937
+KOR,"Korea, Rep.",2016,net_interest_margin,1.914197
+KOR,"Korea, Rep.",2015,net_interest_margin,1.81135
+KWT,"Kuwait",2021,net_interest_margin,2.104996
+KWT,"Kuwait",2020,net_interest_margin,2.141993
+KWT,"Kuwait",2019,net_interest_margin,2.588224
+KWT,"Kuwait",2018,net_interest_margin,2.716859
+KWT,"Kuwait",2017,net_interest_margin,2.633716
+KWT,"Kuwait",2016,net_interest_margin,2.465829
+KWT,"Kuwait",2015,net_interest_margin,2.402519
+KGZ,"Kyrgyz Republic",2021,net_interest_margin,6.487649
+KGZ,"Kyrgyz Republic",2020,net_interest_margin,6.854907
+KGZ,"Kyrgyz Republic",2019,net_interest_margin,7.994684
+KGZ,"Kyrgyz Republic",2018,net_interest_margin,8.45992
+KGZ,"Kyrgyz Republic",2017,net_interest_margin,8.871554
+KGZ,"Kyrgyz Republic",2016,net_interest_margin,7.981351
+KGZ,"Kyrgyz Republic",2015,net_interest_margin,7.846553
+LAO,"Lao PDR",2021,net_interest_margin,0.7736008
+LAO,"Lao PDR",2020,net_interest_margin,2.620601
+LAO,"Lao PDR",2019,net_interest_margin,2.716253
+LAO,"Lao PDR",2018,net_interest_margin,2.89525
+LAO,"Lao PDR",2017,net_interest_margin,3.08753
+LAO,"Lao PDR",2016,net_interest_margin,2.574051
+LAO,"Lao PDR",2015,net_interest_margin,2.930259
+LVA,"Latvia",2021,net_interest_margin,1.778514
+LVA,"Latvia",2020,net_interest_margin,1.951311
+LVA,"Latvia",2019,net_interest_margin,1.986197
+LVA,"Latvia",2018,net_interest_margin,2.039164
+LVA,"Latvia",2017,net_interest_margin,2.262895
+LVA,"Latvia",2016,net_interest_margin,2.592624
+LVA,"Latvia",2015,net_interest_margin,1.856048
+LBN,"Lebanon",2021,net_interest_margin,7.850419
+LBN,"Lebanon",2020,net_interest_margin,5.541458
+LBN,"Lebanon",2019,net_interest_margin,2.796401
+LBN,"Lebanon",2018,net_interest_margin,2.957384
+LBN,"Lebanon",2017,net_interest_margin,2.817567
+LBN,"Lebanon",2016,net_interest_margin,2.552675
+LBN,"Lebanon",2015,net_interest_margin,2.463758
+LSO,"Lesotho",2021,net_interest_margin,4.500602
+LSO,"Lesotho",2020,net_interest_margin,7.528901
+LSO,"Lesotho",2019,net_interest_margin,9.310282
+LSO,"Lesotho",2018,net_interest_margin,7.771176
+LSO,"Lesotho",2017,net_interest_margin,9.750788
+LSO,"Lesotho",2016,net_interest_margin,9.663027
+LSO,"Lesotho",2015,net_interest_margin,6.791463
+LBR,"Liberia",2021,net_interest_margin,8.149025
+LBR,"Liberia",2020,net_interest_margin,7.300899
+LBR,"Liberia",2019,net_interest_margin,6.93173
+LBR,"Liberia",2018,net_interest_margin,7.395076
+LBR,"Liberia",2017,net_interest_margin,6.882532
+LBR,"Liberia",2016,net_interest_margin,6.829947
+LBR,"Liberia",2015,net_interest_margin,7.48044
+LBY,"Libya",2020,net_interest_margin,1.159251
+LBY,"Libya",2019,net_interest_margin,0.443573
+LBY,"Libya",2018,net_interest_margin,0.2632932
+LBY,"Libya",2017,net_interest_margin,0.2258798
+LBY,"Libya",2016,net_interest_margin,0.7705961
+LBY,"Libya",2015,net_interest_margin,0.5123661
+LTU,"Lithuania",2021,net_interest_margin,1.524298
+LTU,"Lithuania",2020,net_interest_margin,1.847935
+LTU,"Lithuania",2019,net_interest_margin,1.775368
+LTU,"Lithuania",2018,net_interest_margin,1.98319
+LTU,"Lithuania",2017,net_interest_margin,1.937761
+LTU,"Lithuania",2016,net_interest_margin,1.813736
+LTU,"Lithuania",2015,net_interest_margin,1.736763
+LUX,"Luxembourg",2021,net_interest_margin,0.9013566
+LUX,"Luxembourg",2020,net_interest_margin,1.016589
+LUX,"Luxembourg",2019,net_interest_margin,1.048722
+LUX,"Luxembourg",2018,net_interest_margin,0.8027799
+LUX,"Luxembourg",2017,net_interest_margin,0.9553552
+LUX,"Luxembourg",2016,net_interest_margin,0.7536804
+LUX,"Luxembourg",2015,net_interest_margin,0.6837947
+MAC,"Macao SAR, China",2021,net_interest_margin,1.303514
+MAC,"Macao SAR, China",2020,net_interest_margin,1.242916
+MAC,"Macao SAR, China",2019,net_interest_margin,1.261975
+MAC,"Macao SAR, China",2018,net_interest_margin,1.450769
+MAC,"Macao SAR, China",2017,net_interest_margin,1.359831
+MAC,"Macao SAR, China",2016,net_interest_margin,1.358719
+MAC,"Macao SAR, China",2015,net_interest_margin,1.508308
+MDG,"Madagascar",2020,net_interest_margin,6.691964
+MDG,"Madagascar",2019,net_interest_margin,8.031331
+MDG,"Madagascar",2018,net_interest_margin,8.506777
+MDG,"Madagascar",2017,net_interest_margin,8.204055
+MDG,"Madagascar",2016,net_interest_margin,7.974716
+MDG,"Madagascar",2015,net_interest_margin,7.367948
+MWI,"Malawi",2021,net_interest_margin,7.25534
+MWI,"Malawi",2020,net_interest_margin,9.606494
+MWI,"Malawi",2019,net_interest_margin,9.96132
+MWI,"Malawi",2018,net_interest_margin,10.04128
+MWI,"Malawi",2017,net_interest_margin,11.96486
+MWI,"Malawi",2016,net_interest_margin,13.25584
+MWI,"Malawi",2015,net_interest_margin,12.15921
+MYS,"Malaysia",2021,net_interest_margin,1.956599
+MYS,"Malaysia",2020,net_interest_margin,1.874789
+MYS,"Malaysia",2019,net_interest_margin,1.929691
+MYS,"Malaysia",2018,net_interest_margin,2.033724
+MYS,"Malaysia",2017,net_interest_margin,2.149752
+MYS,"Malaysia",2016,net_interest_margin,1.92698
+MYS,"Malaysia",2015,net_interest_margin,1.89576
+MDV,"Maldives",2020,net_interest_margin,6.834818
+MDV,"Maldives",2019,net_interest_margin,7.592272
+MDV,"Maldives",2018,net_interest_margin,7.546166
+MDV,"Maldives",2017,net_interest_margin,7.379821
+MLI,"Mali",2020,net_interest_margin,4.036377
+MLI,"Mali",2019,net_interest_margin,4.356462
+MLI,"Mali",2018,net_interest_margin,4.132509
+MLI,"Mali",2017,net_interest_margin,4.384167
+MLI,"Mali",2016,net_interest_margin,2.812519
+MLI,"Mali",2015,net_interest_margin,3.212123
+MLT,"Malta",2021,net_interest_margin,1.852642
+MLT,"Malta",2020,net_interest_margin,2.046994
+MLT,"Malta",2019,net_interest_margin,2.04696
+MLT,"Malta",2018,net_interest_margin,2.013694
+MLT,"Malta",2017,net_interest_margin,2.336794
+MLT,"Malta",2016,net_interest_margin,1.997249
+MLT,"Malta",2015,net_interest_margin,1.940926
+MRT,"Mauritania",2020,net_interest_margin,2.599569
+MRT,"Mauritania",2019,net_interest_margin,2.256671
+MRT,"Mauritania",2018,net_interest_margin,2.520228
+MRT,"Mauritania",2017,net_interest_margin,2.890709
+MRT,"Mauritania",2016,net_interest_margin,3.554147
+MRT,"Mauritania",2015,net_interest_margin,4.227963
+MUS,"Mauritius",2021,net_interest_margin,1.973858
+MUS,"Mauritius",2020,net_interest_margin,2.33075
+MUS,"Mauritius",2019,net_interest_margin,2.839303
+MUS,"Mauritius",2018,net_interest_margin,2.786798
+MUS,"Mauritius",2017,net_interest_margin,2.612916
+MUS,"Mauritius",2016,net_interest_margin,2.447819
+MUS,"Mauritius",2015,net_interest_margin,2.288154
+MEX,"Mexico",2021,net_interest_margin,5.66615
+MEX,"Mexico",2020,net_interest_margin,6.080476
+MEX,"Mexico",2019,net_interest_margin,6.287356
+MEX,"Mexico",2018,net_interest_margin,6.049114
+MEX,"Mexico",2017,net_interest_margin,5.920491
+MEX,"Mexico",2016,net_interest_margin,4.937742
+MEX,"Mexico",2015,net_interest_margin,4.830236
+MDA,"Moldova",2021,net_interest_margin,4.790763
+MDA,"Moldova",2020,net_interest_margin,4.645113
+MDA,"Moldova",2019,net_interest_margin,5.408927
+MDA,"Moldova",2018,net_interest_margin,5.169834
+MDA,"Moldova",2017,net_interest_margin,5.783467
+MDA,"Moldova",2016,net_interest_margin,7.397426
+MDA,"Moldova",2015,net_interest_margin,5.228432
+MNG,"Mongolia",2021,net_interest_margin,5.426074
+MNG,"Mongolia",2020,net_interest_margin,4.479948
+MNG,"Mongolia",2019,net_interest_margin,4.782738
+MNG,"Mongolia",2018,net_interest_margin,4.556154
+MNG,"Mongolia",2017,net_interest_margin,4.837589
+MNG,"Mongolia",2016,net_interest_margin,4.462004
+MNG,"Mongolia",2015,net_interest_margin,5.68426
+MNE,"Montenegro",2021,net_interest_margin,3.742066
+MNE,"Montenegro",2020,net_interest_margin,3.542547
+MNE,"Montenegro",2019,net_interest_margin,4.273319
+MNE,"Montenegro",2018,net_interest_margin,4.017981
+MNE,"Montenegro",2017,net_interest_margin,4.245574
+MNE,"Montenegro",2016,net_interest_margin,4.270426
+MNE,"Montenegro",2015,net_interest_margin,4.285413
+MAR,"Morocco",2021,net_interest_margin,2.200157
+MAR,"Morocco",2020,net_interest_margin,2.385319
+MAR,"Morocco",2019,net_interest_margin,2.338323
+MAR,"Morocco",2018,net_interest_margin,2.439394
+MAR,"Morocco",2017,net_interest_margin,2.533812
+MAR,"Morocco",2016,net_interest_margin,2.500752
+MAR,"Morocco",2015,net_interest_margin,2.927079
+MOZ,"Mozambique",2021,net_interest_margin,9.425289
+MOZ,"Mozambique",2020,net_interest_margin,7.668029
+MOZ,"Mozambique",2019,net_interest_margin,9.569012
+MOZ,"Mozambique",2018,net_interest_margin,8.778216
+MOZ,"Mozambique",2017,net_interest_margin,11.50194
+MOZ,"Mozambique",2016,net_interest_margin,6.234797
+MOZ,"Mozambique",2015,net_interest_margin,4.810276
+MMR,"Myanmar",2021,net_interest_margin,1.086397
+MMR,"Myanmar",2020,net_interest_margin,1.75665
+MMR,"Myanmar",2019,net_interest_margin,2.761236
+MMR,"Myanmar",2018,net_interest_margin,1.362597
+MMR,"Myanmar",2017,net_interest_margin,2.029544
+MMR,"Myanmar",2016,net_interest_margin,3.282924
+MMR,"Myanmar",2015,net_interest_margin,1.462729
+NAM,"Namibia",2021,net_interest_margin,4.320931
+NAM,"Namibia",2020,net_interest_margin,3.613527
+NAM,"Namibia",2019,net_interest_margin,4.559773
+NAM,"Namibia",2018,net_interest_margin,4.402851
+NAM,"Namibia",2017,net_interest_margin,5.109034
+NAM,"Namibia",2016,net_interest_margin,4.95814
+NAM,"Namibia",2015,net_interest_margin,4.691546
+NPL,"Nepal",2021,net_interest_margin,3.210979
+NPL,"Nepal",2020,net_interest_margin,3.528466
+NPL,"Nepal",2019,net_interest_margin,4.433923
+NPL,"Nepal",2018,net_interest_margin,4.180361
+NPL,"Nepal",2017,net_interest_margin,4.256532
+NPL,"Nepal",2016,net_interest_margin,4.04118
+NPL,"Nepal",2015,net_interest_margin,4.259827
+NLD,"Netherlands",2021,net_interest_margin,1.058259
+NLD,"Netherlands",2020,net_interest_margin,1.157743
+NLD,"Netherlands",2019,net_interest_margin,0.9870491
+NLD,"Netherlands",2018,net_interest_margin,1.303937
+NLD,"Netherlands",2017,net_interest_margin,1.37256
+NLD,"Netherlands",2016,net_interest_margin,1.39318
+NLD,"Netherlands",2015,net_interest_margin,1.492841
+NZL,"New Zealand",2021,net_interest_margin,2.106057
+NZL,"New Zealand",2020,net_interest_margin,2.013439
+NZL,"New Zealand",2019,net_interest_margin,2.064918
+NZL,"New Zealand",2018,net_interest_margin,2.046886
+NZL,"New Zealand",2017,net_interest_margin,2.063382
+NZL,"New Zealand",2016,net_interest_margin,2.212513
+NZL,"New Zealand",2015,net_interest_margin,2.065336
+NIC,"Nicaragua",2021,net_interest_margin,6.562728
+NIC,"Nicaragua",2020,net_interest_margin,6.521955
+NIC,"Nicaragua",2019,net_interest_margin,7.20781
+NIC,"Nicaragua",2018,net_interest_margin,8.444193
+NIC,"Nicaragua",2017,net_interest_margin,7.415959
+NIC,"Nicaragua",2016,net_interest_margin,8.415163
+NIC,"Nicaragua",2015,net_interest_margin,7.992691
+NER,"Niger",2019,net_interest_margin,4.142049
+NER,"Niger",2018,net_interest_margin,3.906322
+NER,"Niger",2017,net_interest_margin,4.655035
+NER,"Niger",2016,net_interest_margin,4.228781
+NER,"Niger",2015,net_interest_margin,4.274796
+NGA,"Nigeria",2021,net_interest_margin,3.606432
+NGA,"Nigeria",2020,net_interest_margin,4.724388
+NGA,"Nigeria",2019,net_interest_margin,5.871056
+NGA,"Nigeria",2018,net_interest_margin,6.172265
+NGA,"Nigeria",2017,net_interest_margin,7.400814
+NGA,"Nigeria",2016,net_interest_margin,5.651366
+NGA,"Nigeria",2015,net_interest_margin,6.706002
+MKD,"North Macedonia",2021,net_interest_margin,2.046959
+MKD,"North Macedonia",2020,net_interest_margin,3.397029
+MKD,"North Macedonia",2019,net_interest_margin,3.668043
+MKD,"North Macedonia",2018,net_interest_margin,4.008251
+MKD,"North Macedonia",2017,net_interest_margin,4.552065
+MKD,"North Macedonia",2016,net_interest_margin,4.187216
+MKD,"North Macedonia",2015,net_interest_margin,3.999543
+NOR,"Norway",2021,net_interest_margin,1.80736
+NOR,"Norway",2020,net_interest_margin,2.01382
+NOR,"Norway",2019,net_interest_margin,2.147408
+NOR,"Norway",2018,net_interest_margin,1.877606
+NOR,"Norway",2017,net_interest_margin,1.58385
+NOR,"Norway",2016,net_interest_margin,1.590285
+NOR,"Norway",2015,net_interest_margin,1.352409
+OMN,"Oman",2021,net_interest_margin,2.454178
+OMN,"Oman",2020,net_interest_margin,2.526458
+OMN,"Oman",2019,net_interest_margin,2.64772
+OMN,"Oman",2018,net_interest_margin,2.677397
+OMN,"Oman",2017,net_interest_margin,2.627679
+OMN,"Oman",2016,net_interest_margin,2.703639
+OMN,"Oman",2015,net_interest_margin,2.806964
+PAK,"Pakistan",2021,net_interest_margin,3.254194
+PAK,"Pakistan",2020,net_interest_margin,4.049722
+PAK,"Pakistan",2019,net_interest_margin,3.518095
+PAK,"Pakistan",2018,net_interest_margin,2.882701
+PAK,"Pakistan",2017,net_interest_margin,3.218269
+PAK,"Pakistan",2016,net_interest_margin,3.723625
+PAK,"Pakistan",2015,net_interest_margin,4.2566
+PAN,"Panama",2021,net_interest_margin,3.168849
+PAN,"Panama",2020,net_interest_margin,3.348792
+PAN,"Panama",2019,net_interest_margin,3.730349
+PAN,"Panama",2018,net_interest_margin,3.697287
+PAN,"Panama",2017,net_interest_margin,3.667327
+PAN,"Panama",2016,net_interest_margin,3.589555
+PAN,"Panama",2015,net_interest_margin,3.481094
+PRY,"Paraguay",2021,net_interest_margin,4.854103
+PRY,"Paraguay",2020,net_interest_margin,5.187222
+PRY,"Paraguay",2019,net_interest_margin,5.982977
+PRY,"Paraguay",2018,net_interest_margin,5.966304
+PRY,"Paraguay",2017,net_interest_margin,6.441231
+PRY,"Paraguay",2016,net_interest_margin,6.455559
+PRY,"Paraguay",2015,net_interest_margin,6.136401
+PER,"Peru",2021,net_interest_margin,4.352936
+PER,"Peru",2020,net_interest_margin,5.025791
+PER,"Peru",2019,net_interest_margin,6.354607
+PER,"Peru",2018,net_interest_margin,6.145113
+PER,"Peru",2017,net_interest_margin,6.520718
+PER,"Peru",2016,net_interest_margin,6.802468
+PER,"Peru",2015,net_interest_margin,6.361886
+PHL,"Philippines",2021,net_interest_margin,3.558048
+PHL,"Philippines",2020,net_interest_margin,4.348859
+PHL,"Philippines",2019,net_interest_margin,3.930733
+PHL,"Philippines",2018,net_interest_margin,3.581157
+PHL,"Philippines",2017,net_interest_margin,3.590812
+PHL,"Philippines",2016,net_interest_margin,3.392422
+PHL,"Philippines",2015,net_interest_margin,3.463054
+POL,"Poland",2021,net_interest_margin,2.314907
+POL,"Poland",2020,net_interest_margin,2.632344
+POL,"Poland",2019,net_interest_margin,2.934013
+POL,"Poland",2018,net_interest_margin,2.769851
+POL,"Poland",2017,net_interest_margin,3.118001
+POL,"Poland",2016,net_interest_margin,2.611012
+POL,"Poland",2015,net_interest_margin,2.418463
+PRT,"Portugal",2021,net_interest_margin,1.249091
+PRT,"Portugal",2020,net_interest_margin,1.411481
+PRT,"Portugal",2019,net_interest_margin,1.462704
+PRT,"Portugal",2018,net_interest_margin,1.362067
+PRT,"Portugal",2017,net_interest_margin,1.342252
+PRT,"Portugal",2016,net_interest_margin,1.140267
+PRT,"Portugal",2015,net_interest_margin,0.9718933
+QAT,"Qatar",2021,net_interest_margin,2.408587
+QAT,"Qatar",2020,net_interest_margin,2.341009
+QAT,"Qatar",2019,net_interest_margin,2.375057
+QAT,"Qatar",2018,net_interest_margin,2.397289
+QAT,"Qatar",2017,net_interest_margin,2.458273
+QAT,"Qatar",2016,net_interest_margin,2.776249
+QAT,"Qatar",2015,net_interest_margin,2.54662
+ROU,"Romania",2021,net_interest_margin,3.042258
+ROU,"Romania",2020,net_interest_margin,3.545128
+ROU,"Romania",2019,net_interest_margin,3.68411
+ROU,"Romania",2018,net_interest_margin,3.709712
+ROU,"Romania",2017,net_interest_margin,3.467384
+ROU,"Romania",2016,net_interest_margin,3.661869
+ROU,"Romania",2015,net_interest_margin,3.416701
+RUS,"Russian Federation",2021,net_interest_margin,0.5207083
+RUS,"Russian Federation",2020,net_interest_margin,3.962399
+RUS,"Russian Federation",2019,net_interest_margin,4.58536
+RUS,"Russian Federation",2018,net_interest_margin,4.438377
+RUS,"Russian Federation",2017,net_interest_margin,4.834054
+RUS,"Russian Federation",2016,net_interest_margin,4.902987
+RUS,"Russian Federation",2015,net_interest_margin,3.064507
+RWA,"Rwanda",2021,net_interest_margin,9.505542
+RWA,"Rwanda",2020,net_interest_margin,9.448387
+RWA,"Rwanda",2019,net_interest_margin,11.03955
+RWA,"Rwanda",2018,net_interest_margin,8.762162
+RWA,"Rwanda",2017,net_interest_margin,9.177214
+RWA,"Rwanda",2016,net_interest_margin,8.970894
+RWA,"Rwanda",2015,net_interest_margin,8.831505
+SMR,"San Marino",2017,net_interest_margin,1.965753
+SMR,"San Marino",2016,net_interest_margin,1.609379
+SAU,"Saudi Arabia",2021,net_interest_margin,2.719945
+SAU,"Saudi Arabia",2020,net_interest_margin,2.979908
+SAU,"Saudi Arabia",2019,net_interest_margin,3.296115
+SAU,"Saudi Arabia",2018,net_interest_margin,3.259415
+SAU,"Saudi Arabia",2017,net_interest_margin,2.988599
+SAU,"Saudi Arabia",2016,net_interest_margin,2.739205
+SAU,"Saudi Arabia",2015,net_interest_margin,2.593141
+SEN,"Senegal",2020,net_interest_margin,1.633702
+SEN,"Senegal",2019,net_interest_margin,4.284309
+SEN,"Senegal",2018,net_interest_margin,3.641756
+SEN,"Senegal",2017,net_interest_margin,3.888477
+SEN,"Senegal",2016,net_interest_margin,3.323208
+SEN,"Senegal",2015,net_interest_margin,3.40097
+,"Serbia",2021,net_interest_margin,3.000905
+,"Serbia",2020,net_interest_margin,3.655337
+,"Serbia",2019,net_interest_margin,3.802415
+,"Serbia",2018,net_interest_margin,4.038528
+,"Serbia",2017,net_interest_margin,4.484452
+,"Serbia",2016,net_interest_margin,5.076477
+,"Serbia",2015,net_interest_margin,4.957743
+SYC,"Seychelles",2020,net_interest_margin,3.81686
+SYC,"Seychelles",2019,net_interest_margin,5.454937
+SYC,"Seychelles",2018,net_interest_margin,5.396625
+SYC,"Seychelles",2017,net_interest_margin,5.406856
+SYC,"Seychelles",2016,net_interest_margin,5.919383
+SYC,"Seychelles",2015,net_interest_margin,5.485265
+SLE,"Sierra Leone",2019,net_interest_margin,14.68919
+SLE,"Sierra Leone",2018,net_interest_margin,12.93855
+SLE,"Sierra Leone",2017,net_interest_margin,13.67542
+SLE,"Sierra Leone",2016,net_interest_margin,7.788897
+SLE,"Sierra Leone",2015,net_interest_margin,7.138474
+SGP,"Singapore",2021,net_interest_margin,1.209753
+SGP,"Singapore",2020,net_interest_margin,1.316751
+SGP,"Singapore",2019,net_interest_margin,1.516099
+SGP,"Singapore",2018,net_interest_margin,1.426419
+SGP,"Singapore",2017,net_interest_margin,1.453932
+SGP,"Singapore",2016,net_interest_margin,1.389434
+SGP,"Singapore",2015,net_interest_margin,1.415944
+SVK,"Slovak Republic",2021,net_interest_margin,1.67936
+SVK,"Slovak Republic",2020,net_interest_margin,2.196132
+SVK,"Slovak Republic",2019,net_interest_margin,2.33383
+SVK,"Slovak Republic",2018,net_interest_margin,2.564839
+SVK,"Slovak Republic",2017,net_interest_margin,2.865053
+SVK,"Slovak Republic",2016,net_interest_margin,2.936954
+SVK,"Slovak Republic",2015,net_interest_margin,3.127582
+SVN,"Slovenia",2021,net_interest_margin,1.707912
+SVN,"Slovenia",2020,net_interest_margin,2.042067
+SVN,"Slovenia",2019,net_interest_margin,1.895526
+SVN,"Slovenia",2018,net_interest_margin,2.015368
+SVN,"Slovenia",2017,net_interest_margin,2.174908
+SVN,"Slovenia",2016,net_interest_margin,2.072875
+SVN,"Slovenia",2015,net_interest_margin,2.098965
+ZAF,"South Africa",2021,net_interest_margin,3.05382
+ZAF,"South Africa",2020,net_interest_margin,2.874784
+ZAF,"South Africa",2019,net_interest_margin,3.313691
+ZAF,"South Africa",2018,net_interest_margin,3.185765
+ZAF,"South Africa",2017,net_interest_margin,3.662491
+ZAF,"South Africa",2016,net_interest_margin,3.462312
+ZAF,"South Africa",2015,net_interest_margin,2.888509
+SSD,"South Sudan",2019,net_interest_margin,3.969839
+SSD,"South Sudan",2018,net_interest_margin,4.576103
+ESP,"Spain",2021,net_interest_margin,0.9053948
+ESP,"Spain",2020,net_interest_margin,1.059039
+ESP,"Spain",2019,net_interest_margin,1.047066
+ESP,"Spain",2018,net_interest_margin,1.039155
+ESP,"Spain",2017,net_interest_margin,1.1244
+ESP,"Spain",2016,net_interest_margin,1.02476
+ESP,"Spain",2015,net_interest_margin,1.014577
+LKA,"Sri Lanka",2021,net_interest_margin,3.588223
+LKA,"Sri Lanka",2020,net_interest_margin,3.42067
+LKA,"Sri Lanka",2019,net_interest_margin,4.129975
+LKA,"Sri Lanka",2018,net_interest_margin,3.96844
+LKA,"Sri Lanka",2017,net_interest_margin,4.198004
+LKA,"Sri Lanka",2016,net_interest_margin,4.066308
+LKA,"Sri Lanka",2015,net_interest_margin,4.103178
+LCA,"St. Lucia",2018,net_interest_margin,3.290762
+SUR,"Suriname",2019,net_interest_margin,2.637168
+SUR,"Suriname",2018,net_interest_margin,3.874386
+SUR,"Suriname",2017,net_interest_margin,4.181673
+SUR,"Suriname",2016,net_interest_margin,3.417741
+SUR,"Suriname",2015,net_interest_margin,4.896547
+SWE,"Sweden",2021,net_interest_margin,1.123995
+SWE,"Sweden",2020,net_interest_margin,1.260656
+SWE,"Sweden",2019,net_interest_margin,1.141656
+SWE,"Sweden",2018,net_interest_margin,1.222682
+SWE,"Sweden",2017,net_interest_margin,1.262569
+SWE,"Sweden",2016,net_interest_margin,1.11847
+SWE,"Sweden",2015,net_interest_margin,1.119969
+CHE,"Switzerland",2021,net_interest_margin,0.7854927
+CHE,"Switzerland",2020,net_interest_margin,0.8078389
+CHE,"Switzerland",2019,net_interest_margin,0.7804078
+CHE,"Switzerland",2018,net_interest_margin,0.7351594
+CHE,"Switzerland",2017,net_interest_margin,0.9345632
+CHE,"Switzerland",2016,net_interest_margin,1.01232
+CHE,"Switzerland",2015,net_interest_margin,1.113232
+SYR,"Syrian Arab Republic",2021,net_interest_margin,1.462282
+SYR,"Syrian Arab Republic",2020,net_interest_margin,3.456201
+SYR,"Syrian Arab Republic",2019,net_interest_margin,4.189518
+SYR,"Syrian Arab Republic",2018,net_interest_margin,2.949122
+SYR,"Syrian Arab Republic",2017,net_interest_margin,1.459141
+SYR,"Syrian Arab Republic",2016,net_interest_margin,1.538341
+SYR,"Syrian Arab Republic",2015,net_interest_margin,1.074027
+,"Taiwan, China",2021,net_interest_margin,1.001206
+,"Taiwan, China",2020,net_interest_margin,1.010858
+,"Taiwan, China",2019,net_interest_margin,1.066353
+,"Taiwan, China",2018,net_interest_margin,1.127313
+,"Taiwan, China",2017,net_interest_margin,1.153862
+,"Taiwan, China",2016,net_interest_margin,1.140695
+,"Taiwan, China",2015,net_interest_margin,1.246052
+TJK,"Tajikistan",2021,net_interest_margin,12.56657
+TJK,"Tajikistan",2020,net_interest_margin,10.0966
+TJK,"Tajikistan",2019,net_interest_margin,13.54502
+TJK,"Tajikistan",2018,net_interest_margin,12.82312
+TJK,"Tajikistan",2017,net_interest_margin,14.3085
+TJK,"Tajikistan",2016,net_interest_margin,5.760427
+TJK,"Tajikistan",2015,net_interest_margin,15.44144
+TZA,"Tanzania",2021,net_interest_margin,8.044245
+TZA,"Tanzania",2020,net_interest_margin,8.409493
+TZA,"Tanzania",2019,net_interest_margin,8.998036
+TZA,"Tanzania",2018,net_interest_margin,8.799294
+TZA,"Tanzania",2017,net_interest_margin,8.934196
+TZA,"Tanzania",2016,net_interest_margin,9.077875
+TZA,"Tanzania",2015,net_interest_margin,7.847142
+THA,"Thailand",2021,net_interest_margin,2.48078
+THA,"Thailand",2020,net_interest_margin,2.85763
+THA,"Thailand",2019,net_interest_margin,3.046409
+THA,"Thailand",2018,net_interest_margin,3.0042
+THA,"Thailand",2017,net_interest_margin,3.121823
+THA,"Thailand",2016,net_interest_margin,2.93808
+THA,"Thailand",2015,net_interest_margin,2.730188
+TGO,"Togo",2019,net_interest_margin,3.836253
+TGO,"Togo",2018,net_interest_margin,3.732364
+TGO,"Togo",2017,net_interest_margin,2.683277
+TGO,"Togo",2016,net_interest_margin,2.012145
+TGO,"Togo",2015,net_interest_margin,2.766906
+TTO,"Trinidad and Tobago",2021,net_interest_margin,4.038201
+TTO,"Trinidad and Tobago",2020,net_interest_margin,4.713264
+TTO,"Trinidad and Tobago",2017,net_interest_margin,3.250709
+TTO,"Trinidad and Tobago",2016,net_interest_margin,7.628554
+TTO,"Trinidad and Tobago",2015,net_interest_margin,3.77
+TUN,"Tunisia",2021,net_interest_margin,2.848096
+TUN,"Tunisia",2020,net_interest_margin,3.143321
+TUN,"Tunisia",2019,net_interest_margin,3.402223
+TUN,"Tunisia",2018,net_interest_margin,2.629314
+TUN,"Tunisia",2017,net_interest_margin,2.472491
+TUN,"Tunisia",2016,net_interest_margin,2.430699
+TUN,"Tunisia",2015,net_interest_margin,3.053737
+TUR,"Turkey",2021,net_interest_margin,3.29136
+TUR,"Turkey",2020,net_interest_margin,4.4639
+TUR,"Turkey",2019,net_interest_margin,4.207496
+TUR,"Turkey",2018,net_interest_margin,4.27328
+TUR,"Turkey",2017,net_interest_margin,4.478197
+TUR,"Turkey",2016,net_interest_margin,4.001123
+TUR,"Turkey",2015,net_interest_margin,3.846801
+TKM,"Turkmenistan",2019,net_interest_margin,1.731775
+TKM,"Turkmenistan",2018,net_interest_margin,1.675749
+TKM,"Turkmenistan",2017,net_interest_margin,1.598243
+TKM,"Turkmenistan",2016,net_interest_margin,1.501451
+TKM,"Turkmenistan",2015,net_interest_margin,1.334566
+UGA,"Uganda",2021,net_interest_margin,9.678479
+UGA,"Uganda",2020,net_interest_margin,8.615598
+UGA,"Uganda",2019,net_interest_margin,10.91215
+UGA,"Uganda",2018,net_interest_margin,9.739607
+UGA,"Uganda",2017,net_interest_margin,10.68296
+UGA,"Uganda",2016,net_interest_margin,10.0059
+UGA,"Uganda",2015,net_interest_margin,8.625214
+UKR,"Ukraine",2021,net_interest_margin,3.506502
+UKR,"Ukraine",2020,net_interest_margin,6.97801
+UKR,"Ukraine",2019,net_interest_margin,9.035731
+UKR,"Ukraine",2018,net_interest_margin,8.201915
+UKR,"Ukraine",2017,net_interest_margin,6.386767
+UKR,"Ukraine",2016,net_interest_margin,5.693335
+UKR,"Ukraine",2015,net_interest_margin,3.40368
+ARE,"United Arab Emirates",2021,net_interest_margin,2.018754
+ARE,"United Arab Emirates",2020,net_interest_margin,2.317748
+ARE,"United Arab Emirates",2019,net_interest_margin,2.714622
+ARE,"United Arab Emirates",2018,net_interest_margin,2.905359
+ARE,"United Arab Emirates",2017,net_interest_margin,2.687985
+ARE,"United Arab Emirates",2016,net_interest_margin,2.76799
+ARE,"United Arab Emirates",2015,net_interest_margin,2.994031
+GBR,"United Kingdom",2021,net_interest_margin,1.837255
+GBR,"United Kingdom",2020,net_interest_margin,1.852144
+GBR,"United Kingdom",2019,net_interest_margin,2.247656
+GBR,"United Kingdom",2018,net_interest_margin,1.548244
+GBR,"United Kingdom",2017,net_interest_margin,1.774997
+GBR,"United Kingdom",2016,net_interest_margin,1.857563
+GBR,"United Kingdom",2015,net_interest_margin,1.970707
+USA,"United States",2021,net_interest_margin,2.774517
+USA,"United States",2020,net_interest_margin,3.054347
+USA,"United States",2019,net_interest_margin,3.488174
+USA,"United States",2018,net_interest_margin,3.53039
+USA,"United States",2017,net_interest_margin,3.392058
+USA,"United States",2016,net_interest_margin,3.287158
+USA,"United States",2015,net_interest_margin,3.249305
+URY,"Uruguay",2021,net_interest_margin,4.623454
+URY,"Uruguay",2020,net_interest_margin,5.495972
+URY,"Uruguay",2019,net_interest_margin,8.077602
+URY,"Uruguay",2018,net_interest_margin,6.551479
+URY,"Uruguay",2017,net_interest_margin,6.301308
+URY,"Uruguay",2016,net_interest_margin,3.752326
+URY,"Uruguay",2015,net_interest_margin,6.997323
+UZB,"Uzbekistan",2021,net_interest_margin,4.412116
+UZB,"Uzbekistan",2020,net_interest_margin,5.183706
+UZB,"Uzbekistan",2019,net_interest_margin,5.749841
+UZB,"Uzbekistan",2018,net_interest_margin,5.191382
+UZB,"Uzbekistan",2017,net_interest_margin,3.176288
+UZB,"Uzbekistan",2016,net_interest_margin,5.224694
+UZB,"Uzbekistan",2015,net_interest_margin,6.317012
+VEN,"Venezuela, RB",2021,net_interest_margin,2.437905
+VEN,"Venezuela, RB",2020,net_interest_margin,1.162824
+VEN,"Venezuela, RB",2019,net_interest_margin,0.8021562
+VNM,"Vietnam",2021,net_interest_margin,3.348294
+VNM,"Vietnam",2020,net_interest_margin,3.005466
+VNM,"Vietnam",2019,net_interest_margin,3.055387
+VNM,"Vietnam",2018,net_interest_margin,2.892773
+VNM,"Vietnam",2017,net_interest_margin,2.838729
+VNM,"Vietnam",2016,net_interest_margin,2.976617
+VNM,"Vietnam",2015,net_interest_margin,3.567242
+,"West Bank and Gaza",2015,net_interest_margin,4.355901
+,"Yemen, Rep.",2019,net_interest_margin,3.606735
+,"Yemen, Rep.",2018,net_interest_margin,6.438647
+,"Yemen, Rep.",2017,net_interest_margin,6.455286
+,"Yemen, Rep.",2016,net_interest_margin,6.029397
+,"Yemen, Rep.",2015,net_interest_margin,4.81288
+ZMB,"Zambia",2021,net_interest_margin,9.416218
+ZMB,"Zambia",2020,net_interest_margin,6.621246
+ZMB,"Zambia",2019,net_interest_margin,8.404098
+ZMB,"Zambia",2018,net_interest_margin,5.71987
+ZMB,"Zambia",2017,net_interest_margin,12.0457
+ZMB,"Zambia",2016,net_interest_margin,9.62908
+ZMB,"Zambia",2015,net_interest_margin,6.970846
+ZWE,"Zimbabwe",2021,net_interest_margin,12.82615
+ZWE,"Zimbabwe",2020,net_interest_margin,4.565087
+ZWE,"Zimbabwe",2019,net_interest_margin,7.24738
+ZWE,"Zimbabwe",2018,net_interest_margin,8.785387
+ZWE,"Zimbabwe",2017,net_interest_margin,6.711426
+ZWE,"Zimbabwe",2016,net_interest_margin,6.184754
+ZWE,"Zimbabwe",2015,net_interest_margin,7.965598
+AFE,"Africa Eastern and Southern",2024,lending_deposit_spread,8.08443086166989
+AFE,"Africa Eastern and Southern",2023,lending_deposit_spread,8.13722597242502
+AFE,"Africa Eastern and Southern",2022,lending_deposit_spread,7.43121206130876
+AFE,"Africa Eastern and Southern",2021,lending_deposit_spread,6.54682017543861
+AFE,"Africa Eastern and Southern",2020,lending_deposit_spread,8.14017129050105
+AFE,"Africa Eastern and Southern",2019,lending_deposit_spread,9.0224385164423
+AFE,"Africa Eastern and Southern",2018,lending_deposit_spread,9.11610637286127
+AFE,"Africa Eastern and Southern",2017,lending_deposit_spread,8.69192042585459
+AFE,"Africa Eastern and Southern",2016,lending_deposit_spread,8.8099511082873
+AFE,"Africa Eastern and Southern",2015,lending_deposit_spread,7.56675095417071
+AFW,"Africa Western and Central",2016,lending_deposit_spread,-1.63
+AFW,"Africa Western and Central",2015,lending_deposit_spread,-1.84416666666666
+ARB,"Arab World",2015,lending_deposit_spread,4.84708333333333
+CSS,"Caribbean small states",2024,lending_deposit_spread,5.18111015481689
+CSS,"Caribbean small states",2023,lending_deposit_spread,5.50074412743176
+CSS,"Caribbean small states",2022,lending_deposit_spread,5.87460479166667
+CSS,"Caribbean small states",2021,lending_deposit_spread,5.86730125
+CSS,"Caribbean small states",2020,lending_deposit_spread,5.91742908333334
+CSS,"Caribbean small states",2019,lending_deposit_spread,6.53076683333334
+CSS,"Caribbean small states",2018,lending_deposit_spread,6.72133483333333
+CSS,"Caribbean small states",2017,lending_deposit_spread,6.87625
+CSS,"Caribbean small states",2016,lending_deposit_spread,7.15875
+CSS,"Caribbean small states",2015,lending_deposit_spread,6.70916666666666
+EAR,"Early-demographic dividend",2024,lending_deposit_spread,6.20780780572699
+EAR,"Early-demographic dividend",2023,lending_deposit_spread,6.355
+EAR,"Early-demographic dividend",2022,lending_deposit_spread,6.25
+EAR,"Early-demographic dividend",2021,lending_deposit_spread,6.22958333333334
+EAR,"Early-demographic dividend",2020,lending_deposit_spread,6.33224999999994
+EAR,"Early-demographic dividend",2019,lending_deposit_spread,6.44
+EAR,"Early-demographic dividend",2018,lending_deposit_spread,6.52473333333334
+EAR,"Early-demographic dividend",2017,lending_deposit_spread,6.722386961929
+EAR,"Early-demographic dividend",2016,lending_deposit_spread,6.9525378630483
+EAR,"Early-demographic dividend",2015,lending_deposit_spread,6.71551146231468
+EAS,"East Asia & Pacific",2021,lending_deposit_spread,5.12833333333333
+EAS,"East Asia & Pacific",2020,lending_deposit_spread,5.16833333333333
+EAS,"East Asia & Pacific",2019,lending_deposit_spread,5.08426583414034
+EAS,"East Asia & Pacific",2018,lending_deposit_spread,5.17333333333333
+EAS,"East Asia & Pacific",2017,lending_deposit_spread,4.92342596159869
+EAS,"East Asia & Pacific",2016,lending_deposit_spread,4.89106724945986
+EAS,"East Asia & Pacific",2015,lending_deposit_spread,5.07711283333333
+EAP,"East Asia & Pacific (excluding high income)",2023,lending_deposit_spread,4.542
+EAP,"East Asia & Pacific (excluding high income)",2022,lending_deposit_spread,5.30999999999999
+EAP,"East Asia & Pacific (excluding high income)",2021,lending_deposit_spread,5.55988260156862
+EAP,"East Asia & Pacific (excluding high income)",2020,lending_deposit_spread,6.04166666666667
+EAP,"East Asia & Pacific (excluding high income)",2019,lending_deposit_spread,5.90923737869315
+EAP,"East Asia & Pacific (excluding high income)",2018,lending_deposit_spread,5.2372105689503
+EAP,"East Asia & Pacific (excluding high income)",2017,lending_deposit_spread,5.50596936958039
+EAP,"East Asia & Pacific (excluding high income)",2016,lending_deposit_spread,5.63100222880995
+EAP,"East Asia & Pacific (excluding high income)",2015,lending_deposit_spread,5.89972371311947
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2021,lending_deposit_spread,5.55988260156862
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2020,lending_deposit_spread,6.04166666666667
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2019,lending_deposit_spread,5.90923737869315
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2018,lending_deposit_spread,5.2372105689503
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2017,lending_deposit_spread,5.50596936958039
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2016,lending_deposit_spread,5.63100222880995
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2015,lending_deposit_spread,5.89972371311947
+ECA,"Europe & Central Asia (excluding high income)",2024,lending_deposit_spread,5.00665858706341
+ECA,"Europe & Central Asia (excluding high income)",2023,lending_deposit_spread,5.05709280888636
+ECA,"Europe & Central Asia (excluding high income)",2022,lending_deposit_spread,4.15758411423393
+ECA,"Europe & Central Asia (excluding high income)",2021,lending_deposit_spread,4.52349843766398
+ECA,"Europe & Central Asia (excluding high income)",2020,lending_deposit_spread,4.926475
+ECA,"Europe & Central Asia (excluding high income)",2019,lending_deposit_spread,5.71455
+ECA,"Europe & Central Asia (excluding high income)",2018,lending_deposit_spread,5.2625125
+ECA,"Europe & Central Asia (excluding high income)",2017,lending_deposit_spread,5.42300001484651
+ECA,"Europe & Central Asia (excluding high income)",2016,lending_deposit_spread,5.82219112400611
+ECA,"Europe & Central Asia (excluding high income)",2015,lending_deposit_spread,5.52007913572921
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2024,lending_deposit_spread,4.57916666666667
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2023,lending_deposit_spread,4.5513220283942
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2022,lending_deposit_spread,3.85749999999994
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2021,lending_deposit_spread,4.03335797004169
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2020,lending_deposit_spread,4.35083333333334
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2019,lending_deposit_spread,4.9500375
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2018,lending_deposit_spread,5.18083333333333
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2017,lending_deposit_spread,5.39266669635968
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2016,lending_deposit_spread,5.7410489146789
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2015,lending_deposit_spread,6.48416666666667
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2016,lending_deposit_spread,7.66352306308508
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2015,lending_deposit_spread,7.43583333333333
+HPC,"Heavily indebted poor countries (HIPC)",2017,lending_deposit_spread,9.82699170074691
+HPC,"Heavily indebted poor countries (HIPC)",2016,lending_deposit_spread,8.75
+HPC,"Heavily indebted poor countries (HIPC)",2015,lending_deposit_spread,8.63749999999997
+IBD,"IBRD only",2024,lending_deposit_spread,5.1333333333333
+IBD,"IBRD only",2023,lending_deposit_spread,4.9625
+IBD,"IBRD only",2022,lending_deposit_spread,4.76512864589984
+IBD,"IBRD only",2021,lending_deposit_spread,4.64799209806429
+IBD,"IBRD only",2020,lending_deposit_spread,4.71833186831417
+IBD,"IBRD only",2019,lending_deposit_spread,5.19365250366188
+IBD,"IBRD only",2018,lending_deposit_spread,5.18083333333333
+IBD,"IBRD only",2017,lending_deposit_spread,5.54710053144595
+IBD,"IBRD only",2016,lending_deposit_spread,5.74166666666667
+IBD,"IBRD only",2015,lending_deposit_spread,5.84885416666667
+IBT,"IDA & IBRD total",2024,lending_deposit_spread,5.9333225
+IBT,"IDA & IBRD total",2023,lending_deposit_spread,5.97252366666667
+IBT,"IDA & IBRD total",2022,lending_deposit_spread,5.98958333333333
+IBT,"IDA & IBRD total",2021,lending_deposit_spread,6.03125
+IBT,"IDA & IBRD total",2020,lending_deposit_spread,6.26204266666666
+IBT,"IDA & IBRD total",2019,lending_deposit_spread,6.47607017791664
+IBT,"IDA & IBRD total",2018,lending_deposit_spread,6.60700816666667
+IBT,"IDA & IBRD total",2017,lending_deposit_spread,6.87625
+IBT,"IDA & IBRD total",2016,lending_deposit_spread,6.72541666666667
+IBT,"IDA & IBRD total",2015,lending_deposit_spread,6.6825
+IDB,"IDA blend",2024,lending_deposit_spread,5.84767766666667
+IDB,"IDA blend",2023,lending_deposit_spread,6.0310825
+IDB,"IDA blend",2022,lending_deposit_spread,6.03290525
+IDB,"IDA blend",2021,lending_deposit_spread,5.697348125
+IDB,"IDA blend",2020,lending_deposit_spread,6.14605300324203
+IDB,"IDA blend",2019,lending_deposit_spread,6.45803508895832
+IDB,"IDA blend",2018,lending_deposit_spread,6.49405358333333
+IDB,"IDA blend",2017,lending_deposit_spread,6.77375
+IDB,"IDA blend",2016,lending_deposit_spread,6.9728834799932
+IDB,"IDA blend",2015,lending_deposit_spread,6.77166666666666
+IDX,"IDA only",2019,lending_deposit_spread,9.38495672446344
+IDX,"IDA only",2018,lending_deposit_spread,9.43989252324663
+IDX,"IDA only",2017,lending_deposit_spread,9.49073071610415
+IDX,"IDA only",2016,lending_deposit_spread,9.04824475982836
+IDX,"IDA only",2015,lending_deposit_spread,8.43666666666666
+IDA,"IDA total",2021,lending_deposit_spread,7.57571998024539
+IDA,"IDA total",2020,lending_deposit_spread,8.61805555555557
+IDA,"IDA total",2019,lending_deposit_spread,8.04923672871608
+IDA,"IDA total",2018,lending_deposit_spread,8
+IDA,"IDA total",2017,lending_deposit_spread,7.93567361473976
+IDA,"IDA total",2016,lending_deposit_spread,7.54314787401048
+IDA,"IDA total",2015,lending_deposit_spread,7.41583333333333
+LTE,"Late-demographic dividend",2024,lending_deposit_spread,5.00097610573182
+LTE,"Late-demographic dividend",2023,lending_deposit_spread,4.5513220283942
+LTE,"Late-demographic dividend",2022,lending_deposit_spread,4.3
+LTE,"Late-demographic dividend",2021,lending_deposit_spread,4.436
+LTE,"Late-demographic dividend",2020,lending_deposit_spread,5.055
+LTE,"Late-demographic dividend",2019,lending_deposit_spread,4.11104245367396
+LTE,"Late-demographic dividend",2018,lending_deposit_spread,4.97833333333334
+LTE,"Late-demographic dividend",2017,lending_deposit_spread,4.94225
+LTE,"Late-demographic dividend",2016,lending_deposit_spread,5.0294173
+LTE,"Late-demographic dividend",2015,lending_deposit_spread,4.98958333333333
+LCN,"Latin America & Caribbean",2024,lending_deposit_spread,5.89050008333334
+LCN,"Latin America & Caribbean",2023,lending_deposit_spread,5.83499999999994
+LCN,"Latin America & Caribbean",2022,lending_deposit_spread,5.98958333333333
+LCN,"Latin America & Caribbean",2021,lending_deposit_spread,6.07333333333334
+LCN,"Latin America & Caribbean",2020,lending_deposit_spread,6.38444669582005
+LCN,"Latin America & Caribbean",2019,lending_deposit_spread,6.791108125
+LCN,"Latin America & Caribbean",2018,lending_deposit_spread,7.10756301908446
+LCN,"Latin America & Caribbean",2017,lending_deposit_spread,7.5275
+LCN,"Latin America & Caribbean",2016,lending_deposit_spread,7.57032393700524
+LCN,"Latin America & Caribbean",2015,lending_deposit_spread,7.159125
+LAC,"Latin America & Caribbean (excluding high income)",2024,lending_deposit_spread,6.2017997478245
+LAC,"Latin America & Caribbean (excluding high income)",2023,lending_deposit_spread,6.0310825
+LAC,"Latin America & Caribbean (excluding high income)",2022,lending_deposit_spread,6.80424577542941
+LAC,"Latin America & Caribbean (excluding high income)",2021,lending_deposit_spread,7.26519874767552
+LAC,"Latin America & Caribbean (excluding high income)",2020,lending_deposit_spread,6.55416666666666
+LAC,"Latin America & Caribbean (excluding high income)",2019,lending_deposit_spread,7.11583333333333
+LAC,"Latin America & Caribbean (excluding high income)",2018,lending_deposit_spread,7.11583333333334
+LAC,"Latin America & Caribbean (excluding high income)",2017,lending_deposit_spread,7.46208093367019
+LAC,"Latin America & Caribbean (excluding high income)",2016,lending_deposit_spread,7.57032393700524
+LAC,"Latin America & Caribbean (excluding high income)",2015,lending_deposit_spread,7.4515081198218
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2024,lending_deposit_spread,5.9333225
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2023,lending_deposit_spread,5.924214
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2022,lending_deposit_spread,6.03290525
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2021,lending_deposit_spread,6.66615
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2020,lending_deposit_spread,6.4545389603258
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2019,lending_deposit_spread,7.07533641666666
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2018,lending_deposit_spread,7.11583333333334
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2017,lending_deposit_spread,7.5680453848254
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2016,lending_deposit_spread,7.6120833333333
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2015,lending_deposit_spread,7.276125
+LDC,"Least developed countries: UN classification",2017,lending_deposit_spread,9.4595183479638
+LDC,"Least developed countries: UN classification",2016,lending_deposit_spread,9.04824475982836
+LDC,"Least developed countries: UN classification",2015,lending_deposit_spread,8.43666666666666
+LMY,"Low & middle income",2024,lending_deposit_spread,6.0791794898274
+LMY,"Low & middle income",2023,lending_deposit_spread,6.1246136915208
+LMY,"Low & middle income",2022,lending_deposit_spread,6.22926163675276
+LMY,"Low & middle income",2021,lending_deposit_spread,6.1875
+LMY,"Low & middle income",2020,lending_deposit_spread,6.33224999999994
+LMY,"Low & middle income",2019,lending_deposit_spread,6.36355833333327
+LMY,"Low & middle income",2018,lending_deposit_spread,6.52473333333334
+LMY,"Low & middle income",2017,lending_deposit_spread,6.6825
+LMY,"Low & middle income",2016,lending_deposit_spread,6.50823887427804
+LMY,"Low & middle income",2015,lending_deposit_spread,6.58290432823892
+,"Lower middle income",2021,lending_deposit_spread,6.54682017543861
+,"Lower middle income",2020,lending_deposit_spread,7.97156067251459
+,"Lower middle income",2019,lending_deposit_spread,7.88541666666666
+,"Lower middle income",2018,lending_deposit_spread,7.60159244122955
+,"Lower middle income",2017,lending_deposit_spread,7.71125
+,"Lower middle income",2016,lending_deposit_spread,7.5975
+,"Lower middle income",2015,lending_deposit_spread,6.89766857500807
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2015,lending_deposit_spread,4.1675
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2015,lending_deposit_spread,4.84708333333333
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2015,lending_deposit_spread,4.71666666666667
+MIC,"Middle income",2024,lending_deposit_spread,5.84767766666667
+MIC,"Middle income",2023,lending_deposit_spread,5.68728266964236
+MIC,"Middle income",2022,lending_deposit_spread,5.86666666666666
+MIC,"Middle income",2021,lending_deposit_spread,5.86309853647057
+MIC,"Middle income",2020,lending_deposit_spread,6.03586500324203
+MIC,"Middle income",2019,lending_deposit_spread,6.2330539583333
+MIC,"Middle income",2018,lending_deposit_spread,6.17742708333333
+MIC,"Middle income",2017,lending_deposit_spread,6.32
+MIC,"Middle income",2016,lending_deposit_spread,6.43774166666667
+MIC,"Middle income",2015,lending_deposit_spread,6.533
+OSS,"Other small states",2024,lending_deposit_spread,6.34743333333333
+OSS,"Other small states",2023,lending_deposit_spread,6.76837099243853
+OSS,"Other small states",2022,lending_deposit_spread,6.57456724550312
+OSS,"Other small states",2021,lending_deposit_spread,6.26639833213003
+OSS,"Other small states",2020,lending_deposit_spread,6.82724083395319
+OSS,"Other small states",2019,lending_deposit_spread,7.86274707871168
+OSS,"Other small states",2018,lending_deposit_spread,7.06759152467717
+OSS,"Other small states",2017,lending_deposit_spread,7.25404682300368
+OSS,"Other small states",2016,lending_deposit_spread,7.14534148041269
+OSS,"Other small states",2015,lending_deposit_spread,7.50659576841476
+PSS,"Pacific island small states",2021,lending_deposit_spread,6.13342426823528
+PSS,"Pacific island small states",2020,lending_deposit_spread,7.5775
+PSS,"Pacific island small states",2019,lending_deposit_spread,7.61291666666665
+PSS,"Pacific island small states",2018,lending_deposit_spread,7.51270826921075
+PSS,"Pacific island small states",2017,lending_deposit_spread,7.32546007464838
+PSS,"Pacific island small states",2016,lending_deposit_spread,7.4275
+PSS,"Pacific island small states",2015,lending_deposit_spread,7.39883837014215
+PRE,"Pre-demographic dividend",2016,lending_deposit_spread,8.75
+PRE,"Pre-demographic dividend",2015,lending_deposit_spread,7.1667509541707
+SST,"Small states",2024,lending_deposit_spread,6.02
+SST,"Small states",2023,lending_deposit_spread,6.05415791666667
+SST,"Small states",2022,lending_deposit_spread,6.12071426175276
+SST,"Small states",2021,lending_deposit_spread,6.03125
+SST,"Small states",2020,lending_deposit_spread,6.21563795833333
+SST,"Small states",2019,lending_deposit_spread,6.791108125
+SST,"Small states",2018,lending_deposit_spread,6.89946442051368
+SST,"Small states",2017,lending_deposit_spread,6.92279682300368
+SST,"Small states",2016,lending_deposit_spread,7.15875
+SST,"Small states",2015,lending_deposit_spread,7.08079166666667
+SAS,"South Asia",2024,lending_deposit_spread,6.04
+SAS,"South Asia",2023,lending_deposit_spread,7.68522228367386
+SAS,"South Asia",2022,lending_deposit_spread,7.20095319412357
+SAS,"South Asia",2021,lending_deposit_spread,7.87515519223316
+SAS,"South Asia",2020,lending_deposit_spread,7.88145213372806
+SAS,"South Asia",2019,lending_deposit_spread,5.41503503102471
+SAS,"South Asia",2018,lending_deposit_spread,5.00555442051368
+SAS,"South Asia",2017,lending_deposit_spread,5.25697029526233
+SAS,"South Asia",2016,lending_deposit_spread,5.59534148041266
+SAS,"South Asia",2015,lending_deposit_spread,5.22458156023673
+TSA,"South Asia (IDA & IBRD)",2024,lending_deposit_spread,6.04
+TSA,"South Asia (IDA & IBRD)",2023,lending_deposit_spread,7.68522228367386
+TSA,"South Asia (IDA & IBRD)",2022,lending_deposit_spread,7.20095319412357
+TSA,"South Asia (IDA & IBRD)",2021,lending_deposit_spread,7.87515519223316
+TSA,"South Asia (IDA & IBRD)",2020,lending_deposit_spread,7.88145213372806
+TSA,"South Asia (IDA & IBRD)",2019,lending_deposit_spread,5.41503503102471
+TSA,"South Asia (IDA & IBRD)",2018,lending_deposit_spread,5.00555442051368
+TSA,"South Asia (IDA & IBRD)",2017,lending_deposit_spread,5.25697029526233
+TSA,"South Asia (IDA & IBRD)",2016,lending_deposit_spread,5.59534148041266
+TSA,"South Asia (IDA & IBRD)",2015,lending_deposit_spread,5.22458156023673
+SSF,"Sub-Saharan Africa",2021,lending_deposit_spread,7.11320207150279
+SSF,"Sub-Saharan Africa",2020,lending_deposit_spread,8.42146064525052
+SSF,"Sub-Saharan Africa",2019,lending_deposit_spread,8.90049815507011
+SSF,"Sub-Saharan Africa",2018,lending_deposit_spread,9.01804607905584
+SSF,"Sub-Saharan Africa",2017,lending_deposit_spread,8.42933940733608
+SSF,"Sub-Saharan Africa",2016,lending_deposit_spread,7.31
+SSF,"Sub-Saharan Africa",2015,lending_deposit_spread,6.77166666666666
+SSA,"Sub-Saharan Africa (excluding high income)",2020,lending_deposit_spread,8.70275
+SSA,"Sub-Saharan Africa (excluding high income)",2019,lending_deposit_spread,8.88432964347361
+SSA,"Sub-Saharan Africa (excluding high income)",2018,lending_deposit_spread,8.97916666666661
+SSA,"Sub-Saharan Africa (excluding high income)",2017,lending_deposit_spread,8.22483796296298
+SSA,"Sub-Saharan Africa (excluding high income)",2016,lending_deposit_spread,7.1414417399966
+SSA,"Sub-Saharan Africa (excluding high income)",2015,lending_deposit_spread,6.55314257785744
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2021,lending_deposit_spread,7.11320207150279
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2020,lending_deposit_spread,8.42146064525052
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2019,lending_deposit_spread,8.90049815507011
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2018,lending_deposit_spread,9.01804607905584
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2017,lending_deposit_spread,8.42933940733608
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2016,lending_deposit_spread,7.31
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2015,lending_deposit_spread,6.77166666666666
+,"Upper middle income",2024,lending_deposit_spread,5.48245833333334
+,"Upper middle income",2023,lending_deposit_spread,5.22294237499997
+,"Upper middle income",2022,lending_deposit_spread,5.34999166666666
+,"Upper middle income",2021,lending_deposit_spread,5.46640416666666
+,"Upper middle income",2020,lending_deposit_spread,5.63466191666667
+,"Upper middle income",2019,lending_deposit_spread,5.78141859927476
+,"Upper middle income",2018,lending_deposit_spread,5.2781065866418
+,"Upper middle income",2017,lending_deposit_spread,5.797575
+,"Upper middle income",2016,lending_deposit_spread,6.07666666666666
+,"Upper middle income",2015,lending_deposit_spread,6.21775
+WLD,"World",2019,lending_deposit_spread,5.97599893347553
+WLD,"World",2018,lending_deposit_spread,5.7101207583051
+WLD,"World",2017,lending_deposit_spread,6.0833333333334
+WLD,"World",2016,lending_deposit_spread,5.7410489146789
+WLD,"World",2015,lending_deposit_spread,5.8437414093405
+ALB,"Albania",2024,lending_deposit_spread,4.57916666666667
+ALB,"Albania",2023,lending_deposit_spread,5.00416666666666
+ALB,"Albania",2022,lending_deposit_spread,5.77583333333333
+ALB,"Albania",2021,lending_deposit_spread,5.54333333333333
+ALB,"Albania",2020,lending_deposit_spread,5.70583333333333
+ALB,"Albania",2019,lending_deposit_spread,5.78333333333333
+ALB,"Albania",2018,lending_deposit_spread,5.18083333333333
+ALB,"Albania",2017,lending_deposit_spread,5.45333333333333
+ALB,"Albania",2016,lending_deposit_spread,5.90333333333333
+ALB,"Albania",2015,lending_deposit_spread,6.48416666666667
+DZA,"Algeria",2024,lending_deposit_spread,6.25
+DZA,"Algeria",2023,lending_deposit_spread,6.25
+DZA,"Algeria",2022,lending_deposit_spread,6.25
+DZA,"Algeria",2021,lending_deposit_spread,6.25
+DZA,"Algeria",2020,lending_deposit_spread,6.25
+DZA,"Algeria",2019,lending_deposit_spread,6.25
+DZA,"Algeria",2018,lending_deposit_spread,6.25
+DZA,"Algeria",2017,lending_deposit_spread,6.25
+DZA,"Algeria",2016,lending_deposit_spread,6.25
+DZA,"Algeria",2015,lending_deposit_spread,6.25
+AGO,"Angola",2024,lending_deposit_spread,11.9991418916355
+AGO,"Angola",2023,lending_deposit_spread,10.0424174698288
+AGO,"Angola",2022,lending_deposit_spread,13.013624314816
+AGO,"Angola",2021,lending_deposit_spread,12.3572465091708
+AGO,"Angola",2020,lending_deposit_spread,13.4541664894194
+AGO,"Angola",2019,lending_deposit_spread,12.8799653762688
+AGO,"Angola",2018,lending_deposit_spread,13.8003469577252
+AGO,"Angola",2017,lending_deposit_spread,9.46390715006161
+AGO,"Angola",2016,lending_deposit_spread,10.2361858142292
+AGO,"Angola",2015,lending_deposit_spread,13.5672422196748
+ATG,"Antigua and Barbuda",2024,lending_deposit_spread,5.173099
+ATG,"Antigua and Barbuda",2023,lending_deposit_spread,5.260599
+ATG,"Antigua and Barbuda",2022,lending_deposit_spread,5.75962625
+ATG,"Antigua and Barbuda",2021,lending_deposit_spread,5.80990625
+ATG,"Antigua and Barbuda",2020,lending_deposit_spread,6.16923325
+ATG,"Antigua and Barbuda",2019,lending_deposit_spread,7.0348395
+ATG,"Antigua and Barbuda",2018,lending_deposit_spread,7.32444608333334
+ATG,"Antigua and Barbuda",2017,lending_deposit_spread,7.555
+ATG,"Antigua and Barbuda",2016,lending_deposit_spread,7.6475
+ATG,"Antigua and Barbuda",2015,lending_deposit_spread,7.36891666666667
+ARG,"Argentina",2024,lending_deposit_spread,7.4594669376246
+ARG,"Argentina",2023,lending_deposit_spread,0.897421188356105
+ARG,"Argentina",2022,lending_deposit_spread,-0.0175007827835998
+ARG,"Argentina",2021,lending_deposit_spread,2.0130065072791
+ARG,"Argentina",2020,lending_deposit_spread,0.0673620839583009
+ARG,"Argentina",2019,lending_deposit_spread,19.9673733621434
+ARG,"Argentina",2018,lending_deposit_spread,16.5952652565271
+ARG,"Argentina",2017,lending_deposit_spread,7.5810907696508
+ARG,"Argentina",2016,lending_deposit_spread,6.9525378630483
+ARG,"Argentina",2015,lending_deposit_spread,3.7466847946883
+ARM,"Armenia",2024,lending_deposit_spread,5.00097610573182
+ARM,"Armenia",2023,lending_deposit_spread,4.02257380704685
+ARM,"Armenia",2022,lending_deposit_spread,3.24521114428282
+ARM,"Armenia",2021,lending_deposit_spread,3.52038219760129
+ARM,"Armenia",2020,lending_deposit_spread,3.50195095111197
+ARM,"Armenia",2019,lending_deposit_spread,3.65503785000689
+ARM,"Armenia",2018,lending_deposit_spread,4.12931133344314
+ARM,"Armenia",2017,lending_deposit_spread,5.39266669635968
+ARM,"Armenia",2016,lending_deposit_spread,5.7410489146789
+ARM,"Armenia",2015,lending_deposit_spread,3.4421711434096
+ABW,"Aruba",2023,lending_deposit_spread,3
+ABW,"Aruba",2022,lending_deposit_spread,4.3
+ABW,"Aruba",2021,lending_deposit_spread,4.7
+ABW,"Aruba",2020,lending_deposit_spread,5.5
+ABW,"Aruba",2019,lending_deposit_spread,3.5
+ABW,"Aruba",2018,lending_deposit_spread,4.8
+ABW,"Aruba",2017,lending_deposit_spread,4.7
+ABW,"Aruba",2016,lending_deposit_spread,4.9
+ABW,"Aruba",2015,lending_deposit_spread,5.1
+AUS,"Australia",2019,lending_deposit_spread,3.54266666666667
+AUS,"Australia",2018,lending_deposit_spread,3.28166666666667
+AUS,"Australia",2017,lending_deposit_spread,3.23716666666667
+AUS,"Australia",2016,lending_deposit_spread,3.27916666666667
+AUS,"Australia",2015,lending_deposit_spread,3.27083333333334
+AZE,"Azerbaijan",2024,lending_deposit_spread,6.0791794898274
+AZE,"Azerbaijan",2023,lending_deposit_spread,5.31192049946286
+AZE,"Azerbaijan",2022,lending_deposit_spread,5.61410674888081
+AZE,"Azerbaijan",2021,lending_deposit_spread,7.71833324707984
+AZE,"Azerbaijan",2020,lending_deposit_spread,8.48749424167902
+AZE,"Azerbaijan",2019,lending_deposit_spread,7.58704850785954
+AZE,"Azerbaijan",2018,lending_deposit_spread,7.1725
+AZE,"Azerbaijan",2017,lending_deposit_spread,8.11416666666667
+AZE,"Azerbaijan",2016,lending_deposit_spread,8.64233644907122
+AZE,"Azerbaijan",2015,lending_deposit_spread,8.53583333333327
+BHS,"Bahamas, The",2024,lending_deposit_spread,3.70729166666667
+BHS,"Bahamas, The",2023,lending_deposit_spread,3.71166666666667
+BHS,"Bahamas, The",2022,lending_deposit_spread,3.7325
+BHS,"Bahamas, The",2021,lending_deposit_spread,3.72804166666667
+BHS,"Bahamas, The",2020,lending_deposit_spread,3.79770833333333
+BHS,"Bahamas, The",2019,lending_deposit_spread,3.66166666666667
+BHS,"Bahamas, The",2018,lending_deposit_spread,3.40916666666667
+BHS,"Bahamas, The",2017,lending_deposit_spread,3.25583333333333
+BHS,"Bahamas, The",2016,lending_deposit_spread,3.50833333333334
+BHS,"Bahamas, The",2015,lending_deposit_spread,3.345
+BHR,"Bahrain",2015,lending_deposit_spread,4.1675
+BGD,"Bangladesh",2024,lending_deposit_spread,1.33341898286261
+BGD,"Bangladesh",2023,lending_deposit_spread,1.05166666666667
+BGD,"Bangladesh",2022,lending_deposit_spread,1.56586403535338
+BGD,"Bangladesh",2021,lending_deposit_spread,2.27916666666666
+BGD,"Bangladesh",2020,lending_deposit_spread,2.2275
+BGD,"Bangladesh",2019,lending_deposit_spread,2.78083333333333
+BGD,"Bangladesh",2018,lending_deposit_spread,2.99333333333333
+BGD,"Bangladesh",2017,lending_deposit_spread,3.93416666666667
+BGD,"Bangladesh",2016,lending_deposit_spread,4.20999999999994
+BGD,"Bangladesh",2015,lending_deposit_spread,3.46499999999994
+BRB,"Barbados",2022,lending_deposit_spread,7.90666666666667
+BRB,"Barbados",2021,lending_deposit_spread,7.9
+BRB,"Barbados",2020,lending_deposit_spread,7.9
+BRB,"Barbados",2019,lending_deposit_spread,7.9
+BRB,"Barbados",2018,lending_deposit_spread,7.89972206258252
+BRB,"Barbados",2017,lending_deposit_spread,7.85511080021453
+BRB,"Barbados",2016,lending_deposit_spread,7.7025
+BRB,"Barbados",2015,lending_deposit_spread,6.73583333333333
+BLR,"Belarus",2024,lending_deposit_spread,4.42916666666666
+BLR,"Belarus",2023,lending_deposit_spread,5.11001895110607
+BLR,"Belarus",2022,lending_deposit_spread,4.29499999999997
+BLR,"Belarus",2021,lending_deposit_spread,1.76333333333334
+BLR,"Belarus",2020,lending_deposit_spread,2.42416666666666
+BLR,"Belarus",2019,lending_deposit_spread,2.51583333333333
+BLR,"Belarus",2018,lending_deposit_spread,2.775
+BLR,"Belarus",2017,lending_deposit_spread,2.65960328547397
+BLR,"Belarus",2016,lending_deposit_spread,-0.2416666666666
+BLR,"Belarus",2015,lending_deposit_spread,-1.825
+BLZ,"Belize",2024,lending_deposit_spread,6.349319549118
+BLZ,"Belize",2023,lending_deposit_spread,6.355
+BLZ,"Belize",2022,lending_deposit_spread,6.3011062479178
+BLZ,"Belize",2021,lending_deposit_spread,6.20916666666667
+BLZ,"Belize",2020,lending_deposit_spread,6.55416666666666
+BLZ,"Belize",2019,lending_deposit_spread,7.11583333333333
+BLZ,"Belize",2018,lending_deposit_spread,7.11583333333334
+BLZ,"Belize",2017,lending_deposit_spread,7.34307109768959
+BLZ,"Belize",2016,lending_deposit_spread,7.54314787401048
+BLZ,"Belize",2015,lending_deposit_spread,7.71968290631027
+BEN,"Benin",2021,lending_deposit_spread,0.95
+BEN,"Benin",2020,lending_deposit_spread,1.4425
+BEN,"Benin",2019,lending_deposit_spread,1.37666666666666
+BEN,"Benin",2018,lending_deposit_spread,1.37
+BEN,"Benin",2017,lending_deposit_spread,1.6675
+BEN,"Benin",2016,lending_deposit_spread,-1.63
+BEN,"Benin",2015,lending_deposit_spread,-1.84416666666666
+BTN,"Bhutan",2024,lending_deposit_spread,6.04
+BTN,"Bhutan",2023,lending_deposit_spread,8.52
+BTN,"Bhutan",2022,lending_deposit_spread,11
+BTN,"Bhutan",2021,lending_deposit_spread,11
+BTN,"Bhutan",2020,lending_deposit_spread,11
+BTN,"Bhutan",2019,lending_deposit_spread,11.75
+BTN,"Bhutan",2018,lending_deposit_spread,12
+BTN,"Bhutan",2017,lending_deposit_spread,11.4166666666667
+BTN,"Bhutan",2016,lending_deposit_spread,10.15
+BTN,"Bhutan",2015,lending_deposit_spread,10.8958333333333
+BOL,"Bolivia",2024,lending_deposit_spread,5.60141979489645
+BOL,"Bolivia",2023,lending_deposit_spread,5.53956533928479
+BOL,"Bolivia",2022,lending_deposit_spread,4.55733195358567
+BOL,"Bolivia",2021,lending_deposit_spread,4.85998419612859
+BOL,"Bolivia",2020,lending_deposit_spread,4.05100291316773
+BOL,"Bolivia",2019,lending_deposit_spread,5.22063834065717
+BOL,"Bolivia",2018,lending_deposit_spread,5.0034364375281
+BOL,"Bolivia",2017,lending_deposit_spread,5.64086772955857
+BOL,"Bolivia",2016,lending_deposit_spread,6.50823887427804
+BOL,"Bolivia",2015,lending_deposit_spread,6.6593562579627
+BIH,"Bosnia and Herzegovina",2024,lending_deposit_spread,2.59725621748491
+BIH,"Bosnia and Herzegovina",2023,lending_deposit_spread,2.66723835439037
+BIH,"Bosnia and Herzegovina",2022,lending_deposit_spread,2.75966055052973
+BIH,"Bosnia and Herzegovina",2021,lending_deposit_spread,2.62488595164006
+BIH,"Bosnia and Herzegovina",2020,lending_deposit_spread,2.27607255150209
+BIH,"Bosnia and Herzegovina",2019,lending_deposit_spread,2.37433451346327
+BIH,"Bosnia and Herzegovina",2018,lending_deposit_spread,2.80854564611638
+BIH,"Bosnia and Herzegovina",2017,lending_deposit_spread,3.17059185653536
+BIH,"Bosnia and Herzegovina",2016,lending_deposit_spread,3.65560133051607
+BIH,"Bosnia and Herzegovina",2015,lending_deposit_spread,3.72922447158094
+BWA,"Botswana",2024,lending_deposit_spread,3.90884027777778
+BWA,"Botswana",2023,lending_deposit_spread,3.78987037037037
+BWA,"Botswana",2022,lending_deposit_spread,4.6399625
+BWA,"Botswana",2021,lending_deposit_spread,3.81703333333334
+BWA,"Botswana",2020,lending_deposit_spread,4.19323333333334
+BWA,"Botswana",2019,lending_deposit_spread,4.80347222222222
+BWA,"Botswana",2018,lending_deposit_spread,4.97989166666667
+BWA,"Botswana",2017,lending_deposit_spread,5.43081666666667
+BWA,"Botswana",2016,lending_deposit_spread,5.17699166666667
+BWA,"Botswana",2015,lending_deposit_spread,5.44770833333334
+BRA,"Brazil",2024,lending_deposit_spread,32.5213151440467
+BRA,"Brazil",2023,lending_deposit_spread,31.4612343268322
+BRA,"Brazil",2022,lending_deposit_spread,27.4005919751935
+BRA,"Brazil",2021,lending_deposit_spread,25.6686127831616
+BRA,"Brazil",2020,lending_deposit_spread,26.8452393369825
+BRA,"Brazil",2019,lending_deposit_spread,32.0448247167285
+BRA,"Brazil",2018,lending_deposit_spread,32.2111744207218
+BRA,"Brazil",2017,lending_deposit_spread,38.4031334681183
+BRA,"Brazil",2016,lending_deposit_spread,39.6542356205414
+BRA,"Brazil",2015,lending_deposit_spread,31.3358744943784
+BRN,"Brunei Darussalam",2024,lending_deposit_spread,5.112
+BRN,"Brunei Darussalam",2023,lending_deposit_spread,5.30772916666667
+BRN,"Brunei Darussalam",2022,lending_deposit_spread,5.35858333333333
+BRN,"Brunei Darussalam",2021,lending_deposit_spread,5.3615
+BRN,"Brunei Darussalam",2020,lending_deposit_spread,5.27
+BRN,"Brunei Darussalam",2019,lending_deposit_spread,5.13225
+BRN,"Brunei Darussalam",2018,lending_deposit_spread,5.18783333333333
+BRN,"Brunei Darussalam",2017,lending_deposit_spread,5.1845
+BRN,"Brunei Darussalam",2016,lending_deposit_spread,5.1588346
+BRN,"Brunei Darussalam",2015,lending_deposit_spread,5.16422566666667
+BGR,"Bulgaria",2024,lending_deposit_spread,4.210475
+BGR,"Bulgaria",2023,lending_deposit_spread,4.33235
+BGR,"Bulgaria",2022,lending_deposit_spread,3.726075
+BGR,"Bulgaria",2021,lending_deposit_spread,4.10041666666666
+BGR,"Bulgaria",2020,lending_deposit_spread,4.323325
+BGR,"Bulgaria",2019,lending_deposit_spread,4.52424166666666
+BGR,"Bulgaria",2018,lending_deposit_spread,4.93576666666667
+BGR,"Bulgaria",2017,lending_deposit_spread,5.39325
+BGR,"Bulgaria",2016,lending_deposit_spread,6.21963333333333
+BGR,"Bulgaria",2015,lending_deposit_spread,6.83497499999999
+BFA,"Burkina Faso",2021,lending_deposit_spread,0.95
+BFA,"Burkina Faso",2020,lending_deposit_spread,1.4425
+BFA,"Burkina Faso",2019,lending_deposit_spread,1.37666666666666
+BFA,"Burkina Faso",2018,lending_deposit_spread,1.37
+BFA,"Burkina Faso",2017,lending_deposit_spread,0.930000000000001
+BFA,"Burkina Faso",2016,lending_deposit_spread,-1.63
+BFA,"Burkina Faso",2015,lending_deposit_spread,-1.84416666666666
+CPV,"Cabo Verde",2024,lending_deposit_spread,6.11571735929609
+CPV,"Cabo Verde",2023,lending_deposit_spread,6.76837099243853
+CPV,"Cabo Verde",2022,lending_deposit_spread,6.86163449100623
+CPV,"Cabo Verde",2021,lending_deposit_spread,6.95011937474795
+CPV,"Cabo Verde",2020,lending_deposit_spread,7.31073166790637
+CPV,"Cabo Verde",2019,lending_deposit_spread,7.67625742870728
+CPV,"Cabo Verde",2018,lending_deposit_spread,7.1174075416603
+CPV,"Cabo Verde",2017,lending_deposit_spread,6.95809364600736
+CPV,"Cabo Verde",2016,lending_deposit_spread,6.9728834799932
+CPV,"Cabo Verde",2015,lending_deposit_spread,7.53794153682952
+CAN,"Canada",2017,lending_deposit_spread,2.6
+CAN,"Canada",2016,lending_deposit_spread,2.6
+CAN,"Canada",2015,lending_deposit_spread,2.7
+CHL,"Chile",2018,lending_deposit_spread,1.47505517497305
+CHL,"Chile",2017,lending_deposit_spread,1.6136042386264
+CHL,"Chile",2016,lending_deposit_spread,1.77323184892095
+CHL,"Chile",2015,lending_deposit_spread,1.90638327754266
+CHN,"China",2024,lending_deposit_spread,2.85
+CHN,"China",2023,lending_deposit_spread,2.85
+CHN,"China",2022,lending_deposit_spread,2.85
+CHN,"China",2021,lending_deposit_spread,2.85
+CHN,"China",2020,lending_deposit_spread,2.85
+CHN,"China",2019,lending_deposit_spread,2.85
+CHN,"China",2018,lending_deposit_spread,2.85
+CHN,"China",2017,lending_deposit_spread,2.85
+CHN,"China",2016,lending_deposit_spread,2.85
+CHN,"China",2015,lending_deposit_spread,2.85
+COL,"Colombia",2024,lending_deposit_spread,6.2017997478245
+COL,"Colombia",2023,lending_deposit_spread,7.8172573768666
+COL,"Colombia",2022,lending_deposit_spread,7.30738530294101
+COL,"Colombia",2021,lending_deposit_spread,7.26519874767552
+COL,"Colombia",2020,lending_deposit_spread,6.47243452901143
+COL,"Colombia",2019,lending_deposit_spread,7.27113300522214
+COL,"Colombia",2018,lending_deposit_spread,7.40632595659697
+COL,"Colombia",2017,lending_deposit_spread,7.69643143271441
+COL,"Colombia",2016,lending_deposit_spread,7.86199921781088
+COL,"Colombia",2015,lending_deposit_spread,6.87074807544698
+COM,"Comoros",2022,lending_deposit_spread,5.97125
+COM,"Comoros",2021,lending_deposit_spread,6.125
+COM,"Comoros",2020,lending_deposit_spread,6.34375
+COM,"Comoros",2019,lending_deposit_spread,8.75
+COM,"Comoros",2018,lending_deposit_spread,8.75
+COM,"Comoros",2017,lending_deposit_spread,8.75
+COM,"Comoros",2016,lending_deposit_spread,8.75
+COM,"Comoros",2015,lending_deposit_spread,8.75
+COD,"Congo, Dem. Rep.",2024,lending_deposit_spread,20.3033575558877
+COD,"Congo, Dem. Rep.",2023,lending_deposit_spread,18.881634233196
+COD,"Congo, Dem. Rep.",2022,lending_deposit_spread,18.2209502615246
+COD,"Congo, Dem. Rep.",2021,lending_deposit_spread,17.5541850776132
+COD,"Congo, Dem. Rep.",2020,lending_deposit_spread,19.7568270480829
+COD,"Congo, Dem. Rep.",2019,lending_deposit_spread,21.26
+COD,"Congo, Dem. Rep.",2018,lending_deposit_spread,19.8833333333333
+COD,"Congo, Dem. Rep.",2017,lending_deposit_spread,16.4358333333333
+COD,"Congo, Dem. Rep.",2016,lending_deposit_spread,15.6708333333333
+COD,"Congo, Dem. Rep.",2015,lending_deposit_spread,15.7125
+CRI,"Costa Rica",2024,lending_deposit_spread,3.6430438725
+CRI,"Costa Rica",2023,lending_deposit_spread,4.02184184166666
+CRI,"Costa Rica",2022,lending_deposit_spread,4.28866997
+CRI,"Costa Rica",2021,lending_deposit_spread,3.9050783625
+CRI,"Costa Rica",2020,lending_deposit_spread,4.05486614583333
+CRI,"Costa Rica",2019,lending_deposit_spread,4.11104245367396
+CRI,"Costa Rica",2018,lending_deposit_spread,7.10756301908446
+CRI,"Costa Rica",2017,lending_deposit_spread,8.57080555555547
+CRI,"Costa Rica",2016,lending_deposit_spread,10.4261111111111
+CRI,"Costa Rica",2015,lending_deposit_spread,11.8625
+CIV,"Cote d'Ivoire",2016,lending_deposit_spread,-1.63
+CIV,"Cote d'Ivoire",2015,lending_deposit_spread,-1.84416666666666
+CZE,"Czechia",2024,lending_deposit_spread,2.67057199022772
+CZE,"Czechia",2023,lending_deposit_spread,2.27121134909187
+CZE,"Czechia",2022,lending_deposit_spread,2.82732296829417
+CZE,"Czechia",2021,lending_deposit_spread,2.96872366774119
+CZE,"Czechia",2020,lending_deposit_spread,3.0407488585235
+CZE,"Czechia",2019,lending_deposit_spread,3.29747437417452
+CZE,"Czechia",2018,lending_deposit_spread,3.26571951083025
+CZE,"Czechia",2017,lending_deposit_spread,3.3146190446612
+CZE,"Czechia",2016,lending_deposit_spread,3.53413293915113
+CZE,"Czechia",2015,lending_deposit_spread,3.75320048345524
+DMA,"Dominica",2024,lending_deposit_spread,4.23158775
+DMA,"Dominica",2023,lending_deposit_spread,4.3039785
+DMA,"Dominica",2022,lending_deposit_spread,4.92098475
+DMA,"Dominica",2021,lending_deposit_spread,4.61509525
+DMA,"Dominica",2020,lending_deposit_spread,5.08583708333333
+DMA,"Dominica",2019,lending_deposit_spread,5.7718065
+DMA,"Dominica",2018,lending_deposit_spread,6.17742708333333
+DMA,"Dominica",2017,lending_deposit_spread,6.32
+DMA,"Dominica",2016,lending_deposit_spread,6.3725
+DMA,"Dominica",2015,lending_deposit_spread,6.21775
+DOM,"Dominican Republic",2024,lending_deposit_spread,5.48245833333334
+DOM,"Dominican Republic",2023,lending_deposit_spread,5.27272499999994
+DOM,"Dominican Republic",2022,lending_deposit_spread,5.11088333333334
+DOM,"Dominican Republic",2021,lending_deposit_spread,7.12313333333333
+DOM,"Dominican Republic",2020,lending_deposit_spread,6.33224999999994
+DOM,"Dominican Republic",2019,lending_deposit_spread,6.36355833333327
+DOM,"Dominican Republic",2018,lending_deposit_spread,6.52473333333334
+DOM,"Dominican Republic",2017,lending_deposit_spread,7.90666666666667
+DOM,"Dominican Republic",2016,lending_deposit_spread,8.39083333333327
+DOM,"Dominican Republic",2015,lending_deposit_spread,8.44749999999994
+EGY,"Egypt, Arab Rep.",2024,lending_deposit_spread,5.1333333333333
+EGY,"Egypt, Arab Rep.",2023,lending_deposit_spread,5.1083333333333
+EGY,"Egypt, Arab Rep.",2022,lending_deposit_spread,2.1583333333333
+EGY,"Egypt, Arab Rep.",2021,lending_deposit_spread,2.025
+EGY,"Egypt, Arab Rep.",2020,lending_deposit_spread,3.58333333333327
+EGY,"Egypt, Arab Rep.",2019,lending_deposit_spread,5.1666666666666
+EGY,"Egypt, Arab Rep.",2018,lending_deposit_spread,6
+EGY,"Egypt, Arab Rep.",2017,lending_deposit_spread,6.0833333333334
+EGY,"Egypt, Arab Rep.",2016,lending_deposit_spread,5.74166666666667
+EGY,"Egypt, Arab Rep.",2015,lending_deposit_spread,4.71666666666667
+SWZ,"Eswatini",2024,lending_deposit_spread,6.97083333333334
+SWZ,"Eswatini",2023,lending_deposit_spread,6.39166666666664
+SWZ,"Eswatini",2022,lending_deposit_spread,5.95749999999999
+SWZ,"Eswatini",2021,lending_deposit_spread,5.47
+SWZ,"Eswatini",2020,lending_deposit_spread,5.4925
+SWZ,"Eswatini",2019,lending_deposit_spread,6.44
+SWZ,"Eswatini",2018,lending_deposit_spread,6.5525
+SWZ,"Eswatini",2017,lending_deposit_spread,7.55
+SWZ,"Eswatini",2016,lending_deposit_spread,7.31
+SWZ,"Eswatini",2015,lending_deposit_spread,6.77166666666666
+FJI,"Fiji",2024,lending_deposit_spread,2.85365067593375
+FJI,"Fiji",2023,lending_deposit_spread,3.7669679415771
+FJI,"Fiji",2022,lending_deposit_spread,3.88577384325483
+FJI,"Fiji",2021,lending_deposit_spread,3.36536725234933
+FJI,"Fiji",2020,lending_deposit_spread,3.29004969628775
+FJI,"Fiji",2019,lending_deposit_spread,1.34981814283998
+FJI,"Fiji",2018,lending_deposit_spread,2.23244825603565
+FJI,"Fiji",2017,lending_deposit_spread,2.4899673255723
+FJI,"Fiji",2016,lending_deposit_spread,3.07936650466869
+FJI,"Fiji",2015,lending_deposit_spread,3.33127520155186
+GMB,"Gambia, The",2024,lending_deposit_spread,15.5
+GMB,"Gambia, The",2023,lending_deposit_spread,13.0125
+GMB,"Gambia, The",2022,lending_deposit_spread,14.1666666666667
+GMB,"Gambia, The",2021,lending_deposit_spread,14.6666666666667
+GMB,"Gambia, The",2020,lending_deposit_spread,21.1583333333333
+GMB,"Gambia, The",2019,lending_deposit_spread,19.895
+GMB,"Gambia, The",2018,lending_deposit_spread,19
+GMB,"Gambia, The",2017,lending_deposit_spread,13.225
+GEO,"Georgia",2024,lending_deposit_spread,4.5403580754537
+GEO,"Georgia",2023,lending_deposit_spread,4.5513220283942
+GEO,"Georgia",2022,lending_deposit_spread,2.0184166666667
+GEO,"Georgia",2021,lending_deposit_spread,2.1987583333333
+GEO,"Georgia",2020,lending_deposit_spread,1.5785916666667
+GEO,"Georgia",2019,lending_deposit_spread,2.10952500000001
+GEO,"Georgia",2018,lending_deposit_spread,2.2867916666666
+GEO,"Georgia",2017,lending_deposit_spread,1.8328593278
+GEO,"Georgia",2016,lending_deposit_spread,2.68223523675299
+GEO,"Georgia",2015,lending_deposit_spread,3.57826857182349
+GRD,"Grenada",2024,lending_deposit_spread,5.9333225
+GRD,"Grenada",2023,lending_deposit_spread,6.0310825
+GRD,"Grenada",2022,lending_deposit_spread,5.547816
+GRD,"Grenada",2021,lending_deposit_spread,5.37368475
+GRD,"Grenada",2020,lending_deposit_spread,5.66562491666667
+GRD,"Grenada",2019,lending_deposit_spread,6.23277458333333
+GRD,"Grenada",2018,lending_deposit_spread,6.45036983333334
+GRD,"Grenada",2017,lending_deposit_spread,6.865
+GRD,"Grenada",2016,lending_deposit_spread,7.095
+GRD,"Grenada",2015,lending_deposit_spread,7.13491666666667
+GTM,"Guatemala",2024,lending_deposit_spread,7.46083333333334
+GTM,"Guatemala",2023,lending_deposit_spread,7.7541666666666
+GTM,"Guatemala",2022,lending_deposit_spread,8.01666666666664
+GTM,"Guatemala",2021,lending_deposit_spread,8.05
+GTM,"Guatemala",2020,lending_deposit_spread,7.89749999999997
+GTM,"Guatemala",2019,lending_deposit_spread,7.73249999999997
+GTM,"Guatemala",2018,lending_deposit_spread,7.7508333333333
+GTM,"Guatemala",2017,lending_deposit_spread,7.6841666666666
+GTM,"Guatemala",2016,lending_deposit_spread,7.6266666666666
+GTM,"Guatemala",2015,lending_deposit_spread,7.76166666666667
+GNB,"Guinea-Bissau",2016,lending_deposit_spread,-1.63
+GNB,"Guinea-Bissau",2015,lending_deposit_spread,-1.84416666666666
+GUY,"Guyana",2024,lending_deposit_spread,7.6
+GUY,"Guyana",2023,lending_deposit_spread,7.6
+GUY,"Guyana",2022,lending_deposit_spread,7.64166666666666
+GUY,"Guyana",2021,lending_deposit_spread,8.07986111111111
+GUY,"Guyana",2020,lending_deposit_spread,8.61805555555557
+GUY,"Guyana",2019,lending_deposit_spread,9.60069444444438
+GUY,"Guyana",2018,lending_deposit_spread,12.0055555555556
+GUY,"Guyana",2017,lending_deposit_spread,11.95
+GUY,"Guyana",2016,lending_deposit_spread,11.8333333333333
+GUY,"Guyana",2015,lending_deposit_spread,11.7187472222222
+HTI,"Haiti",2024,lending_deposit_spread,8.72749999999994
+HTI,"Haiti",2023,lending_deposit_spread,9.51833333333327
+HTI,"Haiti",2022,lending_deposit_spread,10.0716666666667
+HTI,"Haiti",2021,lending_deposit_spread,8.40833333333334
+HTI,"Haiti",2020,lending_deposit_spread,9.2666666666666
+HTI,"Haiti",2019,lending_deposit_spread,6.23333333333327
+HTI,"Haiti",2018,lending_deposit_spread,6.97083333333334
+HTI,"Haiti",2017,lending_deposit_spread,7.33999999999994
+HTI,"Haiti",2016,lending_deposit_spread,7.5975
+HTI,"Haiti",2015,lending_deposit_spread,8.63749999999997
+HND,"Honduras",2024,lending_deposit_spread,7.0892431802525
+HND,"Honduras",2023,lending_deposit_spread,8.46336203348917
+HND,"Honduras",2022,lending_deposit_spread,10.3311104831009
+HND,"Honduras",2021,lending_deposit_spread,10.1617952499208
+HND,"Honduras",2020,lending_deposit_spread,8.8791666666666
+HND,"Honduras",2019,lending_deposit_spread,8.92083333333327
+HND,"Honduras",2018,lending_deposit_spread,9.50583333333327
+HND,"Honduras",2017,lending_deposit_spread,11.0042016666666
+HND,"Honduras",2016,lending_deposit_spread,10.6877333333333
+HND,"Honduras",2015,lending_deposit_spread,10.9571474999999
+HKG,"Hong Kong SAR, China",2024,lending_deposit_spread,5.20541666666666
+HKG,"Hong Kong SAR, China",2023,lending_deposit_spread,5.28083333333333
+HKG,"Hong Kong SAR, China",2022,lending_deposit_spread,5.05249999999999
+HKG,"Hong Kong SAR, China",2021,lending_deposit_spread,4.98
+HKG,"Hong Kong SAR, China",2020,lending_deposit_spread,4.94166666666667
+HKG,"Hong Kong SAR, China",2019,lending_deposit_spread,4.96583333333333
+HKG,"Hong Kong SAR, China",2018,lending_deposit_spread,4.99749999999999
+HKG,"Hong Kong SAR, China",2017,lending_deposit_spread,4.99
+HKG,"Hong Kong SAR, China",2016,lending_deposit_spread,4.99
+HKG,"Hong Kong SAR, China",2015,lending_deposit_spread,4.99
+HUN,"Hungary",2024,lending_deposit_spread,2.94623437898333
+HUN,"Hungary",2023,lending_deposit_spread,2.184515733825
+HUN,"Hungary",2022,lending_deposit_spread,2.29175461815827
+HUN,"Hungary",2021,lending_deposit_spread,1.950489643
+HUN,"Hungary",2020,lending_deposit_spread,1.49054335871666
+HUN,"Hungary",2019,lending_deposit_spread,1.68766965223333
+HUN,"Hungary",2018,lending_deposit_spread,1.40664516340833
+HUN,"Hungary",2017,lending_deposit_spread,1.36104706597499
+HUN,"Hungary",2016,lending_deposit_spread,1.50811788551666
+HUN,"Hungary",2015,lending_deposit_spread,1.78998739436666
+IDN,"Indonesia",2024,lending_deposit_spread,3.36940915921717
+IDN,"Indonesia",2023,lending_deposit_spread,4.2925
+IDN,"Indonesia",2022,lending_deposit_spread,5.30999999999999
+IDN,"Indonesia",2021,lending_deposit_spread,5.25666666666667
+IDN,"Indonesia",2020,lending_deposit_spread,4.04
+IDN,"Indonesia",2019,lending_deposit_spread,3.67749999999997
+IDN,"Indonesia",2018,lending_deposit_spread,4.40749999999994
+IDN,"Indonesia",2017,lending_deposit_spread,4.55499999999997
+IDN,"Indonesia",2016,lending_deposit_spread,4.7224397655771
+IDN,"Indonesia",2015,lending_deposit_spread,4.32583333333334
+IRN,"Iran, Islamic Rep.",2016,lending_deposit_spread,5.2
+IRN,"Iran, Islamic Rep.",2015,lending_deposit_spread,-2.09
+IRQ,"Iraq",2015,lending_deposit_spread,7.43583333333333
+ISR,"Israel",2022,lending_deposit_spread,2.52258055408796
+ISR,"Israel",2021,lending_deposit_spread,2.65855414668719
+ISR,"Israel",2020,lending_deposit_spread,2.75940257807573
+ISR,"Israel",2019,lending_deposit_spread,2.88387870291869
+ISR,"Israel",2018,lending_deposit_spread,2.91520017385483
+ISR,"Israel",2017,lending_deposit_spread,2.97819937268893
+ISR,"Israel",2016,lending_deposit_spread,2.93628957867622
+ISR,"Israel",2015,lending_deposit_spread,3.00227943559488
+JAM,"Jamaica",2024,lending_deposit_spread,5.76443980062736
+JAM,"Jamaica",2023,lending_deposit_spread,5.83499999999994
+JAM,"Jamaica",2022,lending_deposit_spread,7.34666666666667
+JAM,"Jamaica",2021,lending_deposit_spread,8.90801167043094
+JAM,"Jamaica",2020,lending_deposit_spread,9.60293289863811
+JAM,"Jamaica",2019,lending_deposit_spread,10.4472298296987
+JAM,"Jamaica",2018,lending_deposit_spread,11.0771664340111
+JAM,"Jamaica",2017,lending_deposit_spread,11.1944269080484
+JAM,"Jamaica",2016,lending_deposit_spread,12.9326990977004
+JAM,"Jamaica",2015,lending_deposit_spread,13.081853858111
+JPN,"Japan",2017,lending_deposit_spread,0.673333333333334
+JPN,"Japan",2016,lending_deposit_spread,0.744333333333334
+JPN,"Japan",2015,lending_deposit_spread,0.73658333333333
+JOR,"Jordan",2024,lending_deposit_spread,2.44416666666667
+JOR,"Jordan",2023,lending_deposit_spread,3.44333333333333
+JOR,"Jordan",2022,lending_deposit_spread,3.53916666666667
+JOR,"Jordan",2021,lending_deposit_spread,3.57916666666667
+JOR,"Jordan",2020,lending_deposit_spread,3.40583333333333
+JOR,"Jordan",2019,lending_deposit_spread,3.73083333333334
+JOR,"Jordan",2018,lending_deposit_spread,4.28333333333333
+JOR,"Jordan",2017,lending_deposit_spread,4.96
+JOR,"Jordan",2016,lending_deposit_spread,5.08833333333334
+JOR,"Jordan",2015,lending_deposit_spread,4.9775
+KEN,"Kenya",2024,lending_deposit_spread,4.6107967919224
+KEN,"Kenya",2023,lending_deposit_spread,4.42081153983733
+KEN,"Kenya",2022,lending_deposit_spread,5.1906654012313
+KEN,"Kenya",2021,lending_deposit_spread,5.39302455919887
+KEN,"Kenya",2020,lending_deposit_spread,5.02708132577991
+KEN,"Kenya",2019,lending_deposit_spread,4.93506258174152
+KEN,"Kenya",2018,lending_deposit_spread,4.76805861880062
+KEN,"Kenya",2017,lending_deposit_spread,5.99344925853891
+KEN,"Kenya",2016,lending_deposit_spread,7.8710050733349
+KEN,"Kenya",2015,lending_deposit_spread,6.89766857500807
+KOR,"Korea, Rep.",2024,lending_deposit_spread,1.245
+KOR,"Korea, Rep.",2023,lending_deposit_spread,1.345
+KOR,"Korea, Rep.",2022,lending_deposit_spread,1.17083333333334
+KOR,"Korea, Rep.",2021,lending_deposit_spread,1.6875
+KOR,"Korea, Rep.",2020,lending_deposit_spread,1.64083333333333
+KOR,"Korea, Rep.",2019,lending_deposit_spread,1.59333333333333
+KOR,"Korea, Rep.",2018,lending_deposit_spread,1.63666666666667
+KOR,"Korea, Rep.",2017,lending_deposit_spread,1.80666666666666
+KOR,"Korea, Rep.",2016,lending_deposit_spread,1.81
+KOR,"Korea, Rep.",2015,lending_deposit_spread,1.72416666666667
+XKX,"Kosovo",2018,lending_deposit_spread,5.34419166666666
+XKX,"Kosovo",2017,lending_deposit_spread,5.797575
+XKX,"Kosovo",2016,lending_deposit_spread,6.43774166666667
+XKX,"Kosovo",2015,lending_deposit_spread,7.41583333333333
+KWT,"Kuwait",2024,lending_deposit_spread,2.46674166666666
+KWT,"Kuwait",2023,lending_deposit_spread,2.42911666666666
+KWT,"Kuwait",2022,lending_deposit_spread,2.30935
+KWT,"Kuwait",2021,lending_deposit_spread,2.30463333333333
+KWT,"Kuwait",2020,lending_deposit_spread,2.51651666666667
+KWT,"Kuwait",2019,lending_deposit_spread,2.92139166666667
+KWT,"Kuwait",2018,lending_deposit_spread,3.15843333333334
+KWT,"Kuwait",2017,lending_deposit_spread,3.075875
+KWT,"Kuwait",2016,lending_deposit_spread,2.85215833333333
+KWT,"Kuwait",2015,lending_deposit_spread,2.3959
+KGZ,"Kyrgyz Republic",2024,lending_deposit_spread,18.1107873956495
+KGZ,"Kyrgyz Republic",2023,lending_deposit_spread,17.8067540619327
+KGZ,"Kyrgyz Republic",2022,lending_deposit_spread,17.262346065976
+KGZ,"Kyrgyz Republic",2021,lending_deposit_spread,15.3343674005371
+KGZ,"Kyrgyz Republic",2020,lending_deposit_spread,15.6677649699086
+KGZ,"Kyrgyz Republic",2019,lending_deposit_spread,17.4529345038075
+KGZ,"Kyrgyz Republic",2018,lending_deposit_spread,17.0935519171733
+KGZ,"Kyrgyz Republic",2017,lending_deposit_spread,17.0659903120695
+KGZ,"Kyrgyz Republic",2016,lending_deposit_spread,22.1103706167147
+KGZ,"Kyrgyz Republic",2015,lending_deposit_spread,21.1717439371826
+LBN,"Lebanon",2019,lending_deposit_spread,0.816666666666629
+LBN,"Lebanon",2018,lending_deposit_spread,1.37166666666667
+LBN,"Lebanon",2017,lending_deposit_spread,2.03083333333333
+LBN,"Lebanon",2016,lending_deposit_spread,2.4225
+LBN,"Lebanon",2015,lending_deposit_spread,1.11333333333333
+LSO,"Lesotho",2024,lending_deposit_spread,8.74811403508769
+LSO,"Lesotho",2023,lending_deposit_spread,8.64794956140348
+LSO,"Lesotho",2022,lending_deposit_spread,7.33320723684211
+LSO,"Lesotho",2021,lending_deposit_spread,6.54682017543861
+LSO,"Lesotho",2020,lending_deposit_spread,7.06395467836257
+LSO,"Lesotho",2019,lending_deposit_spread,9.68389035087716
+LSO,"Lesotho",2018,lending_deposit_spread,9.96020833333327
+LSO,"Lesotho",2017,lending_deposit_spread,10.3633333333333
+LSO,"Lesotho",2016,lending_deposit_spread,10.4691666666666
+LSO,"Lesotho",2015,lending_deposit_spread,8.23583333333334
+LBR,"Liberia",2024,lending_deposit_spread,9.3814166666666
+LBR,"Liberia",2023,lending_deposit_spread,9.91
+LBR,"Liberia",2022,lending_deposit_spread,9.08166666666657
+LBR,"Liberia",2021,lending_deposit_spread,8.91666666666662
+LBR,"Liberia",2020,lending_deposit_spread,8.91666666666662
+LBR,"Liberia",2019,lending_deposit_spread,8.91666666666662
+LBR,"Liberia",2018,lending_deposit_spread,9.20833333333323
+LBR,"Liberia",2017,lending_deposit_spread,8.22483796296298
+LBR,"Liberia",2016,lending_deposit_spread,9.74166666666667
+LBR,"Liberia",2015,lending_deposit_spread,9.55583333333327
+MAC,"Macao SAR, China",2024,lending_deposit_spread,5.35666898630776
+MAC,"Macao SAR, China",2023,lending_deposit_spread,5.37440261113413
+MAC,"Macao SAR, China",2022,lending_deposit_spread,5.08548343511578
+MAC,"Macao SAR, China",2021,lending_deposit_spread,5.09618567149394
+MAC,"Macao SAR, China",2020,lending_deposit_spread,5.05328678619314
+MAC,"Macao SAR, China",2019,lending_deposit_spread,5.11603166828068
+MAC,"Macao SAR, China",2018,lending_deposit_spread,5.18677737952743
+MAC,"Macao SAR, China",2017,lending_deposit_spread,5.20447868194037
+MAC,"Macao SAR, China",2016,lending_deposit_spread,5.21172414800285
+MAC,"Macao SAR, China",2015,lending_deposit_spread,5.21080433609974
+MDG,"Madagascar",2024,lending_deposit_spread,47.4166666666667
+MDG,"Madagascar",2023,lending_deposit_spread,40.5833333333333
+MDG,"Madagascar",2022,lending_deposit_spread,35.4583333333333
+MDG,"Madagascar",2021,lending_deposit_spread,34.5333333333333
+MDG,"Madagascar",2020,lending_deposit_spread,35.6791666666666
+MDG,"Madagascar",2019,lending_deposit_spread,36
+MDG,"Madagascar",2018,lending_deposit_spread,42.6395833333333
+MDG,"Madagascar",2017,lending_deposit_spread,45
+MDG,"Madagascar",2016,lending_deposit_spread,45
+MDG,"Madagascar",2015,lending_deposit_spread,42.05
+MYS,"Malaysia",2024,lending_deposit_spread,2.63556554106281
+MYS,"Malaysia",2023,lending_deposit_spread,2.66695833974359
+MYS,"Malaysia",2022,lending_deposit_spread,1.95897666666667
+MYS,"Malaysia",2021,lending_deposit_spread,1.8823852232906
+MYS,"Malaysia",2020,lending_deposit_spread,1.98923095623504
+MYS,"Malaysia",2019,lending_deposit_spread,1.89350232371794
+MYS,"Malaysia",2018,lending_deposit_spread,1.78499666239316
+MYS,"Malaysia",2017,lending_deposit_spread,1.68355941975309
+MYS,"Malaysia",2016,lending_deposit_spread,1.50303103632478
+MYS,"Malaysia",2015,lending_deposit_spread,1.43088782051283
+MDV,"Maldives",2024,lending_deposit_spread,7.82996485301768
+MDV,"Maldives",2023,lending_deposit_spread,7.68522228367386
+MDV,"Maldives",2022,lending_deposit_spread,7.20095319412357
+MDV,"Maldives",2021,lending_deposit_spread,7.87515519223316
+MDV,"Maldives",2020,lending_deposit_spread,7.88145213372806
+MDV,"Maldives",2019,lending_deposit_spread,8.04923672871608
+MDV,"Maldives",2018,lending_deposit_spread,7.01777550769404
+MDV,"Maldives",2017,lending_deposit_spread,6.579773923858
+MDV,"Maldives",2016,lending_deposit_spread,6.98068296082538
+MDV,"Maldives",2015,lending_deposit_spread,6.98416312047351
+MLI,"Mali",2016,lending_deposit_spread,-1.63
+MLI,"Mali",2015,lending_deposit_spread,-1.84416666666666
+MRT,"Mauritania",2017,lending_deposit_spread,11.3307979429257
+MRT,"Mauritania",2016,lending_deposit_spread,11.6660331504729
+MRT,"Mauritania",2015,lending_deposit_spread,12.3434038636239
+MUS,"Mauritius",2024,lending_deposit_spread,5.2375
+MUS,"Mauritius",2023,lending_deposit_spread,4.92083333333334
+MUS,"Mauritius",2022,lending_deposit_spread,6.2875
+MUS,"Mauritius",2021,lending_deposit_spread,6.16583333333333
+MUS,"Mauritius",2020,lending_deposit_spread,5.50416666666667
+MUS,"Mauritius",2019,lending_deposit_spread,4.70416666666667
+MUS,"Mauritius",2018,lending_deposit_spread,5.15666666666667
+MUS,"Mauritius",2017,lending_deposit_spread,5.44583333333334
+MUS,"Mauritius",2016,lending_deposit_spread,3.34583333333334
+MUS,"Mauritius",2015,lending_deposit_spread,2.41416666666667
+MEX,"Mexico",2024,lending_deposit_spread,6.6783333333333
+MEX,"Mexico",2023,lending_deposit_spread,6.81499999999994
+MEX,"Mexico",2022,lending_deposit_spread,5.60583333333333
+MEX,"Mexico",2021,lending_deposit_spread,4.24666666666666
+MEX,"Mexico",2020,lending_deposit_spread,4.87833333333333
+MEX,"Mexico",2019,lending_deposit_spread,4.9025
+MEX,"Mexico",2018,lending_deposit_spread,4.76916666666667
+MEX,"Mexico",2017,lending_deposit_spread,4.63666666666667
+MEX,"Mexico",2016,lending_deposit_spread,3.46666666666666
+MEX,"Mexico",2015,lending_deposit_spread,2.84999999999999
+FSM,"Micronesia, Fed. Sts.",2021,lending_deposit_spread,12.58
+FSM,"Micronesia, Fed. Sts.",2020,lending_deposit_spread,14.4
+FSM,"Micronesia, Fed. Sts.",2019,lending_deposit_spread,14.39
+FSM,"Micronesia, Fed. Sts.",2018,lending_deposit_spread,15.26
+FSM,"Micronesia, Fed. Sts.",2017,lending_deposit_spread,15.63
+FSM,"Micronesia, Fed. Sts.",2016,lending_deposit_spread,15.32
+FSM,"Micronesia, Fed. Sts.",2015,lending_deposit_spread,15.32
+MDA,"Moldova",2024,lending_deposit_spread,5.57065848078416
+MDA,"Moldova",2023,lending_deposit_spread,5.36553811840753
+MDA,"Moldova",2022,lending_deposit_spread,2.48083333333327
+MDA,"Moldova",2021,lending_deposit_spread,3.94166666666666
+MDA,"Moldova",2020,lending_deposit_spread,4.35083333333334
+MDA,"Moldova",2019,lending_deposit_spread,3.64583333333334
+MDA,"Moldova",2018,lending_deposit_spread,4.35666666666667
+MDA,"Moldova",2017,lending_deposit_spread,4.59010100955182
+MDA,"Moldova",2016,lending_deposit_spread,3.5500098553271
+MDA,"Moldova",2015,lending_deposit_spread,2.1785352421483
+MNG,"Mongolia",2021,lending_deposit_spread,9.40703968540255
+MNG,"Mongolia",2020,lending_deposit_spread,6.673607036651
+MNG,"Mongolia",2019,lending_deposit_spread,6.0389708921701
+MNG,"Mongolia",2018,lending_deposit_spread,5.2781065866418
+MNG,"Mongolia",2017,lending_deposit_spread,7.0510640895578
+MNG,"Mongolia",2016,lending_deposit_spread,6.4698699587002
+MNG,"Mongolia",2015,lending_deposit_spread,6.5839753231445
+MNE,"Montenegro",2024,lending_deposit_spread,6.34743333333333
+MNE,"Montenegro",2023,lending_deposit_spread,6.07723333333333
+MNE,"Montenegro",2022,lending_deposit_spread,5.34999166666666
+MNE,"Montenegro",2021,lending_deposit_spread,5.389475
+MNE,"Montenegro",2020,lending_deposit_spread,5.50211666666666
+MNE,"Montenegro",2019,lending_deposit_spread,5.71455
+MNE,"Montenegro",2018,lending_deposit_spread,5.92094999999999
+MNE,"Montenegro",2017,lending_deposit_spread,6.31749999999999
+MNE,"Montenegro",2016,lending_deposit_spread,6.9064
+MNE,"Montenegro",2015,lending_deposit_spread,7.47525
+MOZ,"Mozambique",2024,lending_deposit_spread,13.4824441828681
+MOZ,"Mozambique",2023,lending_deposit_spread,14.3609120163502
+MOZ,"Mozambique",2022,lending_deposit_spread,12.345744515429
+MOZ,"Mozambique",2021,lending_deposit_spread,11.1514230544811
+MOZ,"Mozambique",2020,lending_deposit_spread,10.289684310379
+MOZ,"Mozambique",2019,lending_deposit_spread,9.90253039032298
+MOZ,"Mozambique",2018,lending_deposit_spread,9.4303748693825
+MOZ,"Mozambique",2017,lending_deposit_spread,10.7656964015226
+MOZ,"Mozambique",2016,lending_deposit_spread,10.4246381118507
+MOZ,"Mozambique",2015,lending_deposit_spread,6.33461848904821
+MMR,"Myanmar",2020,lending_deposit_spread,8.99999999999997
+MMR,"Myanmar",2019,lending_deposit_spread,8
+MMR,"Myanmar",2018,lending_deposit_spread,8
+MMR,"Myanmar",2017,lending_deposit_spread,8
+MMR,"Myanmar",2016,lending_deposit_spread,8
+MMR,"Myanmar",2015,lending_deposit_spread,8
+NAM,"Namibia",2024,lending_deposit_spread,5.57952403952365
+NAM,"Namibia",2023,lending_deposit_spread,5.53352791463732
+NAM,"Namibia",2022,lending_deposit_spread,4.89029479179969
+NAM,"Namibia",2021,lending_deposit_spread,3.9218096398205
+NAM,"Namibia",2020,lending_deposit_spread,3.70789931666521
+NAM,"Namibia",2019,lending_deposit_spread,4.17055526297642
+NAM,"Namibia",2018,lending_deposit_spread,4.2750332966374
+NAM,"Namibia",2017,lending_deposit_spread,4.14155660048917
+NAM,"Namibia",2016,lending_deposit_spread,4.19783992512912
+NAM,"Namibia",2015,lending_deposit_spread,4.61083333333333
+NZL,"New Zealand",2024,lending_deposit_spread,-5.73083333333333
+NZL,"New Zealand",2018,lending_deposit_spread,-3.26166666666666
+NZL,"New Zealand",2017,lending_deposit_spread,1.46333333333334
+NZL,"New Zealand",2016,lending_deposit_spread,1.78916666666667
+NZL,"New Zealand",2015,lending_deposit_spread,2.03166666666667
+NIC,"Nicaragua",2024,lending_deposit_spread,8.99000476358429
+NIC,"Nicaragua",2023,lending_deposit_spread,7.36097227121239
+NIC,"Nicaragua",2022,lending_deposit_spread,8.0597347079606
+NIC,"Nicaragua",2021,lending_deposit_spread,8.12560431111851
+NIC,"Nicaragua",2020,lending_deposit_spread,9.03009491576502
+NIC,"Nicaragua",2019,lending_deposit_spread,9.38495672446344
+NIC,"Nicaragua",2018,lending_deposit_spread,9.57881010141467
+NIC,"Nicaragua",2017,lending_deposit_spread,9.52633188634232
+NIC,"Nicaragua",2016,lending_deposit_spread,10.3360304948888
+NIC,"Nicaragua",2015,lending_deposit_spread,11.0050489902418
+NER,"Niger",2016,lending_deposit_spread,-1.63
+NER,"Niger",2015,lending_deposit_spread,-1.84416666666666
+NGA,"Nigeria",2024,lending_deposit_spread,4.6654820432952
+NGA,"Nigeria",2023,lending_deposit_spread,6.17199404970827
+NGA,"Nigeria",2022,lending_deposit_spread,6.37118674584939
+NGA,"Nigeria",2021,lending_deposit_spread,7.27628476825762
+NGA,"Nigeria",2020,lending_deposit_spread,8.99539418622945
+NGA,"Nigeria",2019,lending_deposit_spread,6.47607017791664
+NGA,"Nigeria",2018,lending_deposit_spread,7.20318488245911
+NGA,"Nigeria",2017,lending_deposit_spread,7.99884722947953
+NGA,"Nigeria",2016,lending_deposit_spread,9.37281483007439
+NGA,"Nigeria",2015,lending_deposit_spread,7.70083333333327
+MKD,"North Macedonia",2024,lending_deposit_spread,3.43839471044589
+MKD,"North Macedonia",2023,lending_deposit_spread,3.62688461840032
+MKD,"North Macedonia",2022,lending_deposit_spread,3.5629456010577
+MKD,"North Macedonia",2021,lending_deposit_spread,3.67252681422048
+MKD,"North Macedonia",2020,lending_deposit_spread,3.71885742744035
+MKD,"North Macedonia",2019,lending_deposit_spread,3.73623782123024
+MKD,"North Macedonia",2018,lending_deposit_spread,4.06715452337945
+MKD,"North Macedonia",2017,lending_deposit_spread,4.39117143513192
+MKD,"North Macedonia",2016,lending_deposit_spread,4.51447278818233
+MKD,"North Macedonia",2015,lending_deposit_spread,4.55599160479175
+NOR,"Norway",2024,lending_deposit_spread,2.89
+NOR,"Norway",2023,lending_deposit_spread,2.91416666666667
+NOR,"Norway",2022,lending_deposit_spread,2.36
+NOR,"Norway",2021,lending_deposit_spread,1.97249999999999
+NOR,"Norway",2020,lending_deposit_spread,2.1
+NOR,"Norway",2019,lending_deposit_spread,2.3075
+NOR,"Norway",2018,lending_deposit_spread,2.195
+NOR,"Norway",2017,lending_deposit_spread,2.2825
+NOR,"Norway",2016,lending_deposit_spread,2.30833333333333
+NOR,"Norway",2015,lending_deposit_spread,2.18666666666667
+OMN,"Oman",2021,lending_deposit_spread,1.34631498520149
+OMN,"Oman",2020,lending_deposit_spread,1.43161474468976
+OMN,"Oman",2019,lending_deposit_spread,1.5365732811854
+OMN,"Oman",2018,lending_deposit_spread,1.67469594255588
+OMN,"Oman",2017,lending_deposit_spread,1.70835485521341
+OMN,"Oman",2016,lending_deposit_spread,2.35375
+OMN,"Oman",2015,lending_deposit_spread,2.9795
+PAK,"Pakistan",2021,lending_deposit_spread,2.91444233869291
+PAK,"Pakistan",2020,lending_deposit_spread,3.28321499111099
+PAK,"Pakistan",2019,lending_deposit_spread,3.10106467492238
+PAK,"Pakistan",2018,lending_deposit_spread,3.30583333333334
+PAK,"Pakistan",2017,lending_deposit_spread,3.7325
+PAK,"Pakistan",2016,lending_deposit_spread,3.92083333333333
+PAK,"Pakistan",2015,lending_deposit_spread,4.1833333333333
+PNG,"Papua New Guinea",2024,lending_deposit_spread,8.0275
+PNG,"Papua New Guinea",2023,lending_deposit_spread,8.04999999999999
+PNG,"Papua New Guinea",2022,lending_deposit_spread,7.74
+PNG,"Papua New Guinea",2021,lending_deposit_spread,7.1925
+PNG,"Papua New Guinea",2020,lending_deposit_spread,6.8075
+PNG,"Papua New Guinea",2019,lending_deposit_spread,7.77083333333333
+PNG,"Papua New Guinea",2018,lending_deposit_spread,8.395
+PNG,"Papua New Guinea",2017,lending_deposit_spread,7.8725
+PNG,"Papua New Guinea",2016,lending_deposit_spread,7.72954612617016
+PNG,"Papua New Guinea",2015,lending_deposit_spread,8.3075
+PRY,"Paraguay",2021,lending_deposit_spread,9.08529442133996
+PRY,"Paraguay",2020,lending_deposit_spread,10.1698144065709
+PRY,"Paraguay",2019,lending_deposit_spread,12.0459305029871
+PRY,"Paraguay",2018,lending_deposit_spread,12.2360397250848
+PRY,"Paraguay",2017,lending_deposit_spread,13.389385972602
+PRY,"Paraguay",2016,lending_deposit_spread,14.3190231860824
+PRY,"Paraguay",2015,lending_deposit_spread,16.2233561814464
+PER,"Peru",2022,lending_deposit_spread,7.7761833333333
+PER,"Peru",2021,lending_deposit_spread,10.282925
+PER,"Peru",2020,lending_deposit_spread,11.0777416666666
+PER,"Peru",2019,lending_deposit_spread,10.7155
+PER,"Peru",2018,lending_deposit_spread,11.197575
+PER,"Peru",2017,lending_deposit_spread,12.3329083333334
+PER,"Peru",2016,lending_deposit_spread,11.551775
+PER,"Peru",2015,lending_deposit_spread,11.9946527777778
+PHL,"Philippines",2019,lending_deposit_spread,3.0121813914182
+PHL,"Philippines",2018,lending_deposit_spread,3.00178996401533
+PHL,"Philippines",2017,lending_deposit_spread,3.74874999999999
+PHL,"Philippines",2016,lending_deposit_spread,4.04583333333334
+PHL,"Philippines",2015,lending_deposit_spread,3.98625
+QAT,"Qatar",2024,lending_deposit_spread,0.97717500000001
+QAT,"Qatar",2023,lending_deposit_spread,1.44108333333333
+QAT,"Qatar",2022,lending_deposit_spread,1.93942135911603
+QAT,"Qatar",2021,lending_deposit_spread,1.97277405951971
+QAT,"Qatar",2020,lending_deposit_spread,1.57178223189463
+QAT,"Qatar",2019,lending_deposit_spread,1.4126016352743
+QAT,"Qatar",2018,lending_deposit_spread,1.52870314893886
+QAT,"Qatar",2017,lending_deposit_spread,1.79035658230406
+QAT,"Qatar",2016,lending_deposit_spread,1.59265551463574
+QAT,"Qatar",2015,lending_deposit_spread,2.82397196385228
+ROU,"Romania",2024,lending_deposit_spread,3.22857934086257
+ROU,"Romania",2023,lending_deposit_spread,2.88424371849742
+ROU,"Romania",2022,lending_deposit_spread,3.57153501799787
+ROU,"Romania",2021,lending_deposit_spread,4.03335797004169
+ROU,"Romania",2020,lending_deposit_spread,4.55833040329501
+ROU,"Romania",2019,lending_deposit_spread,5.37583333333333
+ROU,"Romania",2018,lending_deposit_spread,5.50367633376447
+ROU,"Romania",2017,lending_deposit_spread,4.67684541385256
+ROU,"Romania",2016,lending_deposit_spread,4.59583333333333
+ROU,"Romania",2015,lending_deposit_spread,4.87916666666667
+RUS,"Russian Federation",2024,lending_deposit_spread,2.4733333333334
+RUS,"Russian Federation",2023,lending_deposit_spread,4.05416666666667
+RUS,"Russian Federation",2022,lending_deposit_spread,3.85749999999994
+RUS,"Russian Federation",2021,lending_deposit_spread,3.39275
+RUS,"Russian Federation",2020,lending_deposit_spread,3.00666666666667
+RUS,"Russian Federation",2019,lending_deposit_spread,3.34916666666667
+RUS,"Russian Federation",2018,lending_deposit_spread,3.5025
+RUS,"Russian Federation",2017,lending_deposit_spread,4.69916666666667
+RUS,"Russian Federation",2016,lending_deposit_spread,5.62916666666664
+RUS,"Russian Federation",2015,lending_deposit_spread,6.52083333333327
+RWA,"Rwanda",2024,lending_deposit_spread,5.6859166666666
+RWA,"Rwanda",2023,lending_deposit_spread,6.40659458621466
+RWA,"Rwanda",2022,lending_deposit_spread,8.7215
+RWA,"Rwanda",2021,lending_deposit_spread,8.1255833333333
+RWA,"Rwanda",2020,lending_deposit_spread,8.70275
+RWA,"Rwanda",2019,lending_deposit_spread,8.88432964347361
+RWA,"Rwanda",2018,lending_deposit_spread,9.43989252324663
+RWA,"Rwanda",2017,lending_deposit_spread,9.45512954586599
+RWA,"Rwanda",2016,lending_deposit_spread,9.3772698542348
+RWA,"Rwanda",2015,lending_deposit_spread,9.09489666882497
+WSM,"Samoa",2024,lending_deposit_spread,6.83639187414592
+WSM,"Samoa",2023,lending_deposit_spread,6.52758763699536
+WSM,"Samoa",2022,lending_deposit_spread,6.48583596807538
+WSM,"Samoa",2021,lending_deposit_spread,6.40375
+WSM,"Samoa",2020,lending_deposit_spread,6.04166666666667
+WSM,"Samoa",2019,lending_deposit_spread,6.24416666666666
+WSM,"Samoa",2018,lending_deposit_spread,6.1937498717549
+WSM,"Samoa",2017,lending_deposit_spread,6.15508681596341
+WSM,"Samoa",2016,lending_deposit_spread,6.72083333333333
+WSM,"Samoa",2015,lending_deposit_spread,7.02666666666667
+SMR,"San Marino",2024,lending_deposit_spread,3.19893333333333
+SMR,"San Marino",2023,lending_deposit_spread,3.63349166666667
+SMR,"San Marino",2022,lending_deposit_spread,3.18049166666666
+SMR,"San Marino",2021,lending_deposit_spread,2.92035
+SMR,"San Marino",2020,lending_deposit_spread,2.961025
+SMR,"San Marino",2019,lending_deposit_spread,2.97090833333333
+SMR,"San Marino",2018,lending_deposit_spread,2.99665
+SMR,"San Marino",2017,lending_deposit_spread,3.00126666666667
+SMR,"San Marino",2016,lending_deposit_spread,1.13703333333333
+SMR,"San Marino",2015,lending_deposit_spread,0.0556002505147801
+STP,"Sao Tome and Principe",2024,lending_deposit_spread,15.2259258076131
+STP,"Sao Tome and Principe",2023,lending_deposit_spread,15.5236141975308
+STP,"Sao Tome and Principe",2022,lending_deposit_spread,15.416092150762
+STP,"Sao Tome and Principe",2021,lending_deposit_spread,16.1079599439872
+STP,"Sao Tome and Principe",2020,lending_deposit_spread,15.8946262345678
+STP,"Sao Tome and Principe",2019,lending_deposit_spread,15.6810787037037
+STP,"Sao Tome and Principe",2018,lending_deposit_spread,16.0770694463333
+STP,"Sao Tome and Principe",2017,lending_deposit_spread,15.4399999990833
+STP,"Sao Tome and Principe",2016,lending_deposit_spread,15.4508333333333
+STP,"Sao Tome and Principe",2015,lending_deposit_spread,16.4091666666666
+SEN,"Senegal",2016,lending_deposit_spread,-1.63
+SEN,"Senegal",2015,lending_deposit_spread,-1.84416666666666
+SYC,"Seychelles",2024,lending_deposit_spread,7.42074768825209
+SYC,"Seychelles",2023,lending_deposit_spread,7.62650238344657
+SYC,"Seychelles",2022,lending_deposit_spread,7.43121206130876
+SYC,"Seychelles",2021,lending_deposit_spread,6.36696333092673
+SYC,"Seychelles",2020,lending_deposit_spread,8.14017129050105
+SYC,"Seychelles",2019,lending_deposit_spread,9.0224385164423
+SYC,"Seychelles",2018,lending_deposit_spread,9.01804607905584
+SYC,"Seychelles",2017,lending_deposit_spread,8.63384085170919
+SYC,"Seychelles",2016,lending_deposit_spread,8.8699022165746
+SYC,"Seychelles",2015,lending_deposit_spread,9.19690901490454
+SLE,"Sierra Leone",2024,lending_deposit_spread,13.7867574786324
+SLE,"Sierra Leone",2023,lending_deposit_spread,13.9422619047618
+SLE,"Sierra Leone",2022,lending_deposit_spread,13.9348809523809
+SLE,"Sierra Leone",2021,lending_deposit_spread,13.4912301587301
+SLE,"Sierra Leone",2020,lending_deposit_spread,12.2981313131313
+SLE,"Sierra Leone",2019,lending_deposit_spread,11.5621527777777
+SLE,"Sierra Leone",2018,lending_deposit_spread,9.88357323232317
+SLE,"Sierra Leone",2017,lending_deposit_spread,10.1276515151515
+SLE,"Sierra Leone",2016,lending_deposit_spread,10.855303030303
+SLE,"Sierra Leone",2015,lending_deposit_spread,14.2441666666667
+SGP,"Singapore",2021,lending_deposit_spread,5.12833333333333
+SGP,"Singapore",2020,lending_deposit_spread,5.06666666666667
+SGP,"Singapore",2019,lending_deposit_spread,5.0525
+SGP,"Singapore",2018,lending_deposit_spread,5.17333333333333
+SGP,"Singapore",2017,lending_deposit_spread,5.13833333333333
+SGP,"Singapore",2016,lending_deposit_spread,5.16
+SGP,"Singapore",2015,lending_deposit_spread,5.18333333333333
+SLB,"Solomon Islands",2021,lending_deposit_spread,4.71303053291601
+SLB,"Solomon Islands",2020,lending_deposit_spread,10.1869397749064
+SLB,"Solomon Islands",2019,lending_deposit_spread,10.2478558452133
+SLB,"Solomon Islands",2018,lending_deposit_spread,10.4080171744501
+SLB,"Solomon Islands",2017,lending_deposit_spread,10.3884107640515
+SLB,"Solomon Islands",2016,lending_deposit_spread,9.8900901187231
+SLB,"Solomon Islands",2015,lending_deposit_spread,10.1716666666666
+ZAF,"South Africa",2024,lending_deposit_spread,3.705
+ZAF,"South Africa",2023,lending_deposit_spread,4.84833333333334
+ZAF,"South Africa",2022,lending_deposit_spread,3.725
+ZAF,"South Africa",2021,lending_deposit_spread,3.22666666666666
+ZAF,"South Africa",2020,lending_deposit_spread,2.8275
+ZAF,"South Africa",2019,lending_deposit_spread,3.11666666666667
+ZAF,"South Africa",2018,lending_deposit_spread,3.08499999999997
+ZAF,"South Africa",2017,lending_deposit_spread,3.12916666666667
+ZAF,"South Africa",2016,lending_deposit_spread,3.28666666666664
+ZAF,"South Africa",2015,lending_deposit_spread,3.26333333333333
+SSD,"South Sudan",2024,lending_deposit_spread,14.5447282509441
+SSD,"South Sudan",2023,lending_deposit_spread,16.2339485191337
+SSD,"South Sudan",2022,lending_deposit_spread,16.2332692040659
+SSD,"South Sudan",2021,lending_deposit_spread,16.0511004447118
+SSD,"South Sudan",2020,lending_deposit_spread,16.0137877643259
+SSD,"South Sudan",2019,lending_deposit_spread,15.5945843609565
+SSD,"South Sudan",2018,lending_deposit_spread,15.9984829650724
+SSD,"South Sudan",2017,lending_deposit_spread,9.41965270126767
+SSD,"South Sudan",2016,lending_deposit_spread,9.34648951965673
+SSD,"South Sudan",2015,lending_deposit_spread,12.5837305070766
+LKA,"Sri Lanka",2019,lending_deposit_spread,2.52954247693155
+LKA,"Sri Lanka",2018,lending_deposit_spread,2.70091710460816
+LKA,"Sri Lanka",2017,lending_deposit_spread,2.5675
+LKA,"Sri Lanka",2016,lending_deposit_spread,3.3983333333333
+LKA,"Sri Lanka",2015,lending_deposit_spread,0.97083333333333
+KNA,"St. Kitts and Nevis",2024,lending_deposit_spread,4.35429875
+KNA,"St. Kitts and Nevis",2023,lending_deposit_spread,4.6678865
+KNA,"St. Kitts and Nevis",2022,lending_deposit_spread,4.99693741666666
+KNA,"St. Kitts and Nevis",2021,lending_deposit_spread,4.88934125
+KNA,"St. Kitts and Nevis",2020,lending_deposit_spread,5.42633433333334
+KNA,"St. Kitts and Nevis",2019,lending_deposit_spread,6.51415691666667
+KNA,"St. Kitts and Nevis",2018,lending_deposit_spread,6.78115333333333
+KNA,"St. Kitts and Nevis",2017,lending_deposit_spread,6.825
+KNA,"St. Kitts and Nevis",2016,lending_deposit_spread,6.73
+KNA,"St. Kitts and Nevis",2015,lending_deposit_spread,6.57391666666666
+LCA,"St. Lucia",2024,lending_deposit_spread,5.07949575
+LCA,"St. Lucia",2023,lending_deposit_spread,5.17315975
+LCA,"St. Lucia",2022,lending_deposit_spread,5.31147208333334
+LCA,"St. Lucia",2021,lending_deposit_spread,5.36490466666666
+LCA,"St. Lucia",2020,lending_deposit_spread,5.60369891666667
+LCA,"St. Lucia",2019,lending_deposit_spread,6.21814691666667
+LCA,"St. Lucia",2018,lending_deposit_spread,6.53773733333333
+LCA,"St. Lucia",2017,lending_deposit_spread,6.6825
+LCA,"St. Lucia",2016,lending_deposit_spread,6.605
+LCA,"St. Lucia",2015,lending_deposit_spread,6.58183333333333
+VCT,"St. Vincent and the Grenadines",2024,lending_deposit_spread,5.84767766666667
+VCT,"St. Vincent and the Grenadines",2023,lending_deposit_spread,5.924214
+VCT,"St. Vincent and the Grenadines",2022,lending_deposit_spread,6.03290525
+VCT,"St. Vincent and the Grenadines",2021,lending_deposit_spread,5.92469625
+VCT,"St. Vincent and the Grenadines",2020,lending_deposit_spread,6.26204266666666
+VCT,"St. Vincent and the Grenadines",2019,lending_deposit_spread,6.54737675
+VCT,"St. Vincent and the Grenadines",2018,lending_deposit_spread,6.66151633333334
+VCT,"St. Vincent and the Grenadines",2017,lending_deposit_spread,6.8875
+VCT,"St. Vincent and the Grenadines",2016,lending_deposit_spread,7.2225
+VCT,"St. Vincent and the Grenadines",2015,lending_deposit_spread,7.18333333333334
+SUR,"Suriname",2024,lending_deposit_spread,5.18111015481689
+SUR,"Suriname",2023,lending_deposit_spread,5.50074412743176
+SUR,"Suriname",2022,lending_deposit_spread,7.4533683625333
+SUR,"Suriname",2021,lending_deposit_spread,8.02460133475554
+SUR,"Suriname",2020,lending_deposit_spread,6.85516719109692
+SUR,"Suriname",2019,lending_deposit_spread,5.97599893347553
+SUR,"Suriname",2018,lending_deposit_spread,5.05981805574449
+SUR,"Suriname",2017,lending_deposit_spread,5.375
+SUR,"Suriname",2016,lending_deposit_spread,5.4083333333333
+SUR,"Suriname",2015,lending_deposit_spread,5.08333333333327
+CHE,"Switzerland",2024,lending_deposit_spread,2.17299665833333
+CHE,"Switzerland",2023,lending_deposit_spread,1.77207040916667
+CHE,"Switzerland",2022,lending_deposit_spread,2.79897989333333
+CHE,"Switzerland",2021,lending_deposit_spread,3.05838801666666
+CHE,"Switzerland",2020,lending_deposit_spread,3.01850410999999
+CHE,"Switzerland",2019,lending_deposit_spread,2.98400407666667
+CHE,"Switzerland",2018,lending_deposit_spread,2.94324106916666
+CHE,"Switzerland",2017,lending_deposit_spread,2.89919913916666
+CHE,"Switzerland",2016,lending_deposit_spread,2.84749999999999
+CHE,"Switzerland",2015,lending_deposit_spread,2.82333333333333
+TJK,"Tajikistan",2019,lending_deposit_spread,18.3745239755358
+TJK,"Tajikistan",2018,lending_deposit_spread,23.3516814220709
+TJK,"Tajikistan",2017,lending_deposit_spread,25.9671006582765
+TJK,"Tajikistan",2016,lending_deposit_spread,21.4097320648059
+TJK,"Tajikistan",2015,lending_deposit_spread,21.6100637080395
+TZA,"Tanzania",2020,lending_deposit_spread,9.99760954928619
+TZA,"Tanzania",2019,lending_deposit_spread,9.86666666666663
+TZA,"Tanzania",2018,lending_deposit_spread,9.2141666666667
+TZA,"Tanzania",2017,lending_deposit_spread,6.5891666666667
+TZA,"Tanzania",2016,lending_deposit_spread,5.4625
+TZA,"Tanzania",2015,lending_deposit_spread,6.2075
+THA,"Thailand",2024,lending_deposit_spread,2.88083333333333
+THA,"Thailand",2023,lending_deposit_spread,2.91166666666667
+THA,"Thailand",2022,lending_deposit_spread,2.62833333333333
+THA,"Thailand",2021,lending_deposit_spread,2.65416666666667
+THA,"Thailand",2020,lending_deposit_spread,2.67083333333333
+THA,"Thailand",2019,lending_deposit_spread,2.6675
+THA,"Thailand",2018,lending_deposit_spread,2.85916666666666
+THA,"Thailand",2017,lending_deposit_spread,3.12742095610568
+THA,"Thailand",2016,lending_deposit_spread,3.1680031413675
+THA,"Thailand",2015,lending_deposit_spread,3.29845939323899
+TLS,"Timor-Leste",2024,lending_deposit_spread,10.0726385867178
+TLS,"Timor-Leste",2023,lending_deposit_spread,10.1254104070957
+TLS,"Timor-Leste",2022,lending_deposit_spread,10.399101605844
+TLS,"Timor-Leste",2021,lending_deposit_spread,10.5209883673058
+TLS,"Timor-Leste",2020,lending_deposit_spread,13.4775657236962
+TLS,"Timor-Leste",2019,lending_deposit_spread,14.720400754093
+TLS,"Timor-Leste",2018,lending_deposit_spread,12.8144553083137
+TLS,"Timor-Leste",2017,lending_deposit_spread,12.5933333333333
+TLS,"Timor-Leste",2016,lending_deposit_spread,13.2883333333333
+TLS,"Timor-Leste",2015,lending_deposit_spread,12.7193799890159
+TGO,"Togo",2016,lending_deposit_spread,-1.63
+TGO,"Togo",2015,lending_deposit_spread,-1.84416666666666
+TON,"Tonga",2024,lending_deposit_spread,6.20780780572699
+TON,"Tonga",2023,lending_deposit_spread,6.19258460547102
+TON,"Tonga",2022,lending_deposit_spread,6.20852327350552
+TON,"Tonga",2021,lending_deposit_spread,5.86309853647057
+TON,"Tonga",2020,lending_deposit_spread,5.75656433565778
+TON,"Tonga",2019,lending_deposit_spread,5.77950386521619
+TON,"Tonga",2018,lending_deposit_spread,5.19631455125881
+TON,"Tonga",2017,lending_deposit_spread,4.85685192319737
+TON,"Tonga",2016,lending_deposit_spread,4.79213449891971
+TON,"Tonga",2015,lending_deposit_spread,5.21547210309444
+TTO,"Trinidad and Tobago",2024,lending_deposit_spread,6
+TTO,"Trinidad and Tobago",2023,lending_deposit_spread,6.02083333333333
+TTO,"Trinidad and Tobago",2022,lending_deposit_spread,5.98958333333333
+TTO,"Trinidad and Tobago",2021,lending_deposit_spread,5.9375
+TTO,"Trinidad and Tobago",2020,lending_deposit_spread,5.055
+TTO,"Trinidad and Tobago",2019,lending_deposit_spread,7.75
+TTO,"Trinidad and Tobago",2018,lending_deposit_spread,7.59375
+TTO,"Trinidad and Tobago",2017,lending_deposit_spread,7.5
+TTO,"Trinidad and Tobago",2016,lending_deposit_spread,7.5
+TTO,"Trinidad and Tobago",2015,lending_deposit_spread,6.6825
+UGA,"Uganda",2018,lending_deposit_spread,10.4616059920145
+UGA,"Uganda",2017,lending_deposit_spread,11.5814372902421
+UGA,"Uganda",2016,lending_deposit_spread,10.6481773989252
+UGA,"Uganda",2015,lending_deposit_spread,9.8337328650804
+UKR,"Ukraine",2024,lending_deposit_spread,10.4783083333333
+UKR,"Ukraine",2023,lending_deposit_spread,9.7710583333333
+UKR,"Ukraine",2022,lending_deposit_spread,11.1937416666666
+UKR,"Ukraine",2021,lending_deposit_spread,8.65716666666664
+UKR,"Ukraine",2020,lending_deposit_spread,8.20650833333334
+UKR,"Ukraine",2019,lending_deposit_spread,6.9293916666667
+UKR,"Ukraine",2018,lending_deposit_spread,7.2271166666667
+UKR,"Ukraine",2017,lending_deposit_spread,7.25656666666667
+UKR,"Ukraine",2016,lending_deposit_spread,7.7514083333333
+UKR,"Ukraine",2015,lending_deposit_spread,8.8124583333333
+URY,"Uruguay",2024,lending_deposit_spread,2.60523991813592
+URY,"Uruguay",2023,lending_deposit_spread,3.79407225764697
+URY,"Uruguay",2022,lending_deposit_spread,4.6303579936837
+URY,"Uruguay",2021,lending_deposit_spread,3.65160982946297
+URY,"Uruguay",2020,lending_deposit_spread,6.43664339164017
+URY,"Uruguay",2019,lending_deposit_spread,6.49000651199656
+URY,"Uruguay",2018,lending_deposit_spread,7.07934111402623
+URY,"Uruguay",2017,lending_deposit_spread,8.76732632635173
+URY,"Uruguay",2016,lending_deposit_spread,10.6045172630839
+URY,"Uruguay",2015,lending_deposit_spread,10.2387772945712
+UZB,"Uzbekistan",2024,lending_deposit_spread,5.012341068395
+UZB,"Uzbekistan",2023,lending_deposit_spread,4.1329918492035
+UZB,"Uzbekistan",2022,lending_deposit_spread,4.0201682284679
+UZB,"Uzbekistan",2021,lending_deposit_spread,5.1053302086613
+UZB,"Uzbekistan",2020,lending_deposit_spread,6.0300633398174
+UZB,"Uzbekistan",2019,lending_deposit_spread,7.4500863041436
+UZB,"Uzbekistan",2018,lending_deposit_spread,5.7101207583051
+UZB,"Uzbekistan",2017,lending_deposit_spread,0.703891150391399
+UZB,"Uzbekistan",2016,lending_deposit_spread,-1.2271550088956
+UZB,"Uzbekistan",2015,lending_deposit_spread,0.186021639183201
+VUT,"Vanuatu",2024,lending_deposit_spread,8.01666666666666
+VUT,"Vanuatu",2023,lending_deposit_spread,8.5375
+VUT,"Vanuatu",2022,lending_deposit_spread,8.36166666666666
+VUT,"Vanuatu",2021,lending_deposit_spread,8.81583333333333
+VUT,"Vanuatu",2020,lending_deposit_spread,9.11333333333333
+VUT,"Vanuatu",2019,lending_deposit_spread,8.98166666666664
+VUT,"Vanuatu",2018,lending_deposit_spread,8.8316666666666
+VUT,"Vanuatu",2017,lending_deposit_spread,8.49583333333334
+VUT,"Vanuatu",2016,lending_deposit_spread,8.13416666666667
+VUT,"Vanuatu",2015,lending_deposit_spread,7.77101007361763
+VEN,"Venezuela, RB",2017,lending_deposit_spread,6.3266666666667
+VEN,"Venezuela, RB",2016,lending_deposit_spread,5.69
+VEN,"Venezuela, RB",2015,lending_deposit_spread,4.5083333333333
+VNM,"Viet Nam",2023,lending_deposit_spread,4.542
+VNM,"Viet Nam",2022,lending_deposit_spread,4.19583333333333
+VNM,"Viet Nam",2021,lending_deposit_spread,4.436
+VNM,"Viet Nam",2020,lending_deposit_spread,3.52729166666667
+VNM,"Viet Nam",2019,lending_deposit_spread,2.7325
+VNM,"Viet Nam",2018,lending_deposit_spread,2.633625
+VNM,"Viet Nam",2017,lending_deposit_spread,2.25833333333333
+VNM,"Viet Nam",2016,lending_deposit_spread,1.925
+VNM,"Viet Nam",2015,lending_deposit_spread,2.37
+PSE,"West Bank and Gaza",2021,lending_deposit_spread,3.31709521045322
+PSE,"West Bank and Gaza",2020,lending_deposit_spread,3.08597802952315
+PSE,"West Bank and Gaza",2019,lending_deposit_spread,3.07984314159945
+PSE,"West Bank and Gaza",2018,lending_deposit_spread,3.60661443547213
+PSE,"West Bank and Gaza",2017,lending_deposit_spread,4.39861712980691
+PSE,"West Bank and Gaza",2016,lending_deposit_spread,5.13501647601348
+PSE,"West Bank and Gaza",2015,lending_deposit_spread,5.8437414093405
+ZMB,"Zambia",2020,lending_deposit_spread,0.76323984005214
+ZMB,"Zambia",2019,lending_deposit_spread,2.00583333333337
+ZMB,"Zambia",2018,lending_deposit_spread,2.99166666666667
+ZMB,"Zambia",2017,lending_deposit_spread,3.4875
+ZMB,"Zambia",2016,lending_deposit_spread,4.7158333333333
+ZMB,"Zambia",2015,lending_deposit_spread,4.25666666666667
+ZWE,"Zimbabwe",2024,lending_deposit_spread,50.9525
+ZWE,"Zimbabwe",2023,lending_deposit_spread,107.473
+ZWE,"Zimbabwe",2022,lending_deposit_spread,97.093333333333
+ZWE,"Zimbabwe",2021,lending_deposit_spread,37.4174999999999
+ZWE,"Zimbabwe",2020,lending_deposit_spread,28.49
+ZWE,"Zimbabwe",2019,lending_deposit_spread,13.2066666666666
+ZWE,"Zimbabwe",2018,lending_deposit_spread,4.59916666666666
+ZWE,"Zimbabwe",2017,lending_deposit_spread,3.64
+ZWE,"Zimbabwe",2016,lending_deposit_spread,3.0225
+ZWE,"Zimbabwe",2015,lending_deposit_spread,1.83724168722975
+ALB,"Albania",2020,bank_overhead_costs,26.7647
+ALB,"Albania",2019,bank_overhead_costs,24.00562
+ALB,"Albania",2018,bank_overhead_costs,23.53838
+ALB,"Albania",2017,bank_overhead_costs,24.53494
+ALB,"Albania",2016,bank_overhead_costs,24.6394
+ALB,"Albania",2015,bank_overhead_costs,23.90911
+DZA,"Algeria",2020,bank_overhead_costs,45.65574
+DZA,"Algeria",2019,bank_overhead_costs,38.9275
+DZA,"Algeria",2018,bank_overhead_costs,34.39246
+DZA,"Algeria",2017,bank_overhead_costs,33.82284
+DZA,"Algeria",2016,bank_overhead_costs,37.49484
+DZA,"Algeria",2015,bank_overhead_costs,33.40324
+AGO,"Angola",2020,bank_overhead_costs,20.7012
+AGO,"Angola",2019,bank_overhead_costs,16.92577
+AGO,"Angola",2018,bank_overhead_costs,17.8529
+AGO,"Angola",2017,bank_overhead_costs,18.87967
+AGO,"Angola",2016,bank_overhead_costs,20.13567
+AGO,"Angola",2015,bank_overhead_costs,17.34805
+ATG,"Antigua and Barbuda",2020,bank_overhead_costs,15.79314
+ATG,"Antigua and Barbuda",2019,bank_overhead_costs,12.96834
+ATG,"Antigua and Barbuda",2018,bank_overhead_costs,14.774
+ATG,"Antigua and Barbuda",2017,bank_overhead_costs,15.58815
+ATG,"Antigua and Barbuda",2016,bank_overhead_costs,14.97388
+ATG,"Antigua and Barbuda",2015,bank_overhead_costs,16.83392
+ARG,"Argentina",2017,bank_overhead_costs,8.794333
+ARG,"Argentina",2016,bank_overhead_costs,8.797899
+ARG,"Argentina",2015,bank_overhead_costs,8.637283
+ARM,"Armenia",2020,bank_overhead_costs,14.76592
+ARM,"Armenia",2019,bank_overhead_costs,9.777077
+ARM,"Armenia",2018,bank_overhead_costs,9.563656
+ARM,"Armenia",2017,bank_overhead_costs,9.202452
+ARM,"Armenia",2016,bank_overhead_costs,9.064874
+ARM,"Armenia",2015,bank_overhead_costs,5.645603
+ABW,"Aruba",2020,bank_overhead_costs,10.7687
+ABW,"Aruba",2019,bank_overhead_costs,9.415532
+ABW,"Aruba",2018,bank_overhead_costs,10.34001
+ABW,"Aruba",2017,bank_overhead_costs,9.94719
+ABW,"Aruba",2016,bank_overhead_costs,7.531773
+ABW,"Aruba",2015,bank_overhead_costs,6.974511
+AUS,"Australia",2020,bank_overhead_costs,20.52884
+AUS,"Australia",2019,bank_overhead_costs,15.97972
+AUS,"Australia",2018,bank_overhead_costs,7.18494
+AUS,"Australia",2017,bank_overhead_costs,6.985651
+AUS,"Australia",2016,bank_overhead_costs,6.411894
+AUS,"Australia",2015,bank_overhead_costs,4.127151
+AUT,"Austria",2020,bank_overhead_costs,11.38536
+AUT,"Austria",2019,bank_overhead_costs,11.29583
+AUT,"Austria",2018,bank_overhead_costs,13.01943
+AUT,"Austria",2017,bank_overhead_costs,14.44573
+AUT,"Austria",2016,bank_overhead_costs,17.07428
+AUT,"Austria",2015,bank_overhead_costs,17.89733
+AZE,"Azerbaijan",2020,bank_overhead_costs,3.51905
+AZE,"Azerbaijan",2019,bank_overhead_costs,2.088393
+AZE,"Azerbaijan",2018,bank_overhead_costs,2.703968
+AZE,"Azerbaijan",2017,bank_overhead_costs,4.244483
+AZE,"Azerbaijan",2016,bank_overhead_costs,2.950193
+AZE,"Azerbaijan",2015,bank_overhead_costs,2.572971
+BHS,"Bahamas, The",2020,bank_overhead_costs,26.94732
+BHS,"Bahamas, The",2019,bank_overhead_costs,21.78745
+BHS,"Bahamas, The",2018,bank_overhead_costs,21.28614
+BHS,"Bahamas, The",2017,bank_overhead_costs,23.40347
+BHS,"Bahamas, The",2016,bank_overhead_costs,22.72276
+BHS,"Bahamas, The",2015,bank_overhead_costs,22.47167
+BHR,"Bahrain",2015,bank_overhead_costs,33.42087
+BGD,"Bangladesh",2020,bank_overhead_costs,22.84131
+BGD,"Bangladesh",2019,bank_overhead_costs,20.60188
+BGD,"Bangladesh",2018,bank_overhead_costs,19.38902
+BGD,"Bangladesh",2017,bank_overhead_costs,18.98326
+BGD,"Bangladesh",2016,bank_overhead_costs,18.86758
+BGD,"Bangladesh",2015,bank_overhead_costs,19.06716
+BRB,"Barbados",2019,bank_overhead_costs,21.35205
+BRB,"Barbados",2018,bank_overhead_costs,22.74956
+BRB,"Barbados",2017,bank_overhead_costs,26.39789
+BRB,"Barbados",2016,bank_overhead_costs,26.63265
+BRB,"Barbados",2015,bank_overhead_costs,29.30662
+BLR,"Belarus",2020,bank_overhead_costs,22.42234
+BLR,"Belarus",2019,bank_overhead_costs,20.12579
+BLR,"Belarus",2018,bank_overhead_costs,22.58609
+BLR,"Belarus",2017,bank_overhead_costs,24.49895
+BLR,"Belarus",2016,bank_overhead_costs,27.95316
+BLR,"Belarus",2015,bank_overhead_costs,28.33255
+BEL,"Belgium",2020,bank_overhead_costs,14.23375
+BEL,"Belgium",2019,bank_overhead_costs,13.41662
+BEL,"Belgium",2018,bank_overhead_costs,15.28337
+BEL,"Belgium",2017,bank_overhead_costs,16.47073
+BEL,"Belgium",2016,bank_overhead_costs,18.76976
+BEL,"Belgium",2015,bank_overhead_costs,20.72971
+BLZ,"Belize",2020,bank_overhead_costs,12.40162
+BLZ,"Belize",2019,bank_overhead_costs,9.966115
+BLZ,"Belize",2018,bank_overhead_costs,10.42875
+BLZ,"Belize",2017,bank_overhead_costs,8.54288
+BLZ,"Belize",2016,bank_overhead_costs,6.710973
+BLZ,"Belize",2015,bank_overhead_costs,4.678367
+BEN,"Benin",2020,bank_overhead_costs,9.592109
+BEN,"Benin",2019,bank_overhead_costs,8.20487
+BEN,"Benin",2018,bank_overhead_costs,10.00155
+BEN,"Benin",2017,bank_overhead_costs,9.753648
+BEN,"Benin",2016,bank_overhead_costs,7.546918
+BEN,"Benin",2015,bank_overhead_costs,7.409131
+BTN,"Bhutan",2020,bank_overhead_costs,6.363952
+BTN,"Bhutan",2019,bank_overhead_costs,4.423274
+BTN,"Bhutan",2018,bank_overhead_costs,7.999402
+BTN,"Bhutan",2017,bank_overhead_costs,10.5189
+BTN,"Bhutan",2016,bank_overhead_costs,7.20953
+BTN,"Bhutan",2015,bank_overhead_costs,8.432863
+BOL,"Bolivia",2020,bank_overhead_costs,1.809741
+BOL,"Bolivia",2019,bank_overhead_costs,1.355336
+BOL,"Bolivia",2018,bank_overhead_costs,0.5934172
+BOL,"Bolivia",2017,bank_overhead_costs,0.7780208
+BOL,"Bolivia",2016,bank_overhead_costs,0.8897776
+BOL,"Bolivia",2015,bank_overhead_costs,0.8472638
+BIH,"Bosnia and Herzegovina",2020,bank_overhead_costs,10.3859
+BIH,"Bosnia and Herzegovina",2019,bank_overhead_costs,8.673024
+BIH,"Bosnia and Herzegovina",2018,bank_overhead_costs,8.099772
+BIH,"Bosnia and Herzegovina",2017,bank_overhead_costs,8.296638
+BIH,"Bosnia and Herzegovina",2016,bank_overhead_costs,8.542915
+BIH,"Bosnia and Herzegovina",2015,bank_overhead_costs,8.958512
+BWA,"Botswana",2020,bank_overhead_costs,4.280013
+BWA,"Botswana",2019,bank_overhead_costs,3.074762
+BWA,"Botswana",2018,bank_overhead_costs,2.404417
+BWA,"Botswana",2017,bank_overhead_costs,2.975892
+BWA,"Botswana",2016,bank_overhead_costs,2.424877
+BWA,"Botswana",2015,bank_overhead_costs,2.291916
+BRA,"Brazil",2020,bank_overhead_costs,61.87773
+BRA,"Brazil",2019,bank_overhead_costs,52.13695
+BRA,"Brazil",2018,bank_overhead_costs,49.14723
+BRA,"Brazil",2017,bank_overhead_costs,48.74338
+BRA,"Brazil",2016,bank_overhead_costs,44.37369
+BRA,"Brazil",2015,bank_overhead_costs,40.03166
+BRN,"Brunei Darussalam",2020,bank_overhead_costs,4.815499
+BRN,"Brunei Darussalam",2019,bank_overhead_costs,4.441155
+BRN,"Brunei Darussalam",2018,bank_overhead_costs,5.03248
+BRN,"Brunei Darussalam",2017,bank_overhead_costs,3.025437
+BRN,"Brunei Darussalam",2016,bank_overhead_costs,4.233033
+BRN,"Brunei Darussalam",2015,bank_overhead_costs,5.516271
+BGR,"Bulgaria",2020,bank_overhead_costs,10.11996
+BGR,"Bulgaria",2019,bank_overhead_costs,8.751177
+BGR,"Bulgaria",2018,bank_overhead_costs,9.291206
+BGR,"Bulgaria",2017,bank_overhead_costs,10.97716
+BGR,"Bulgaria",2016,bank_overhead_costs,11.58082
+BGR,"Bulgaria",2015,bank_overhead_costs,10.58932
+BFA,"Burkina Faso",2020,bank_overhead_costs,10.02587
+BFA,"Burkina Faso",2019,bank_overhead_costs,8.556563
+BFA,"Burkina Faso",2018,bank_overhead_costs,7.9762
+BFA,"Burkina Faso",2017,bank_overhead_costs,6.743122
+BFA,"Burkina Faso",2016,bank_overhead_costs,6.640066
+BFA,"Burkina Faso",2015,bank_overhead_costs,7.396869
+BDI,"Burundi",2020,bank_overhead_costs,27.25154
+BDI,"Burundi",2019,bank_overhead_costs,25.05301
+BDI,"Burundi",2018,bank_overhead_costs,18.01376
+BDI,"Burundi",2017,bank_overhead_costs,12.03392
+BDI,"Burundi",2016,bank_overhead_costs,9.108393
+BDI,"Burundi",2015,bank_overhead_costs,5.800364
+CPV,"Cabo Verde",2020,bank_overhead_costs,33.00285
+CPV,"Cabo Verde",2019,bank_overhead_costs,25.92152
+CPV,"Cabo Verde",2018,bank_overhead_costs,29.77688
+CPV,"Cabo Verde",2017,bank_overhead_costs,27.97315
+CPV,"Cabo Verde",2016,bank_overhead_costs,26.95839
+CPV,"Cabo Verde",2015,bank_overhead_costs,25.33617
+KHM,"Cambodia",2019,bank_overhead_costs,60.47823
+KHM,"Cambodia",2018,bank_overhead_costs,58.28218
+KHM,"Cambodia",2017,bank_overhead_costs,60.44763
+KHM,"Cambodia",2016,bank_overhead_costs,54.93142
+KHM,"Cambodia",2015,bank_overhead_costs,41.73762
+CMR,"Cameroon",2019,bank_overhead_costs,5.365594
+CMR,"Cameroon",2018,bank_overhead_costs,4.796144
+CMR,"Cameroon",2017,bank_overhead_costs,4.188035
+CMR,"Cameroon",2016,bank_overhead_costs,4.154845
+CMR,"Cameroon",2015,bank_overhead_costs,3.641401
+CAF,"Central African Republic",2019,bank_overhead_costs,2.408337
+CAF,"Central African Republic",2018,bank_overhead_costs,2.556274
+CAF,"Central African Republic",2017,bank_overhead_costs,2.365697
+CAF,"Central African Republic",2016,bank_overhead_costs,3.509979
+CAF,"Central African Republic",2015,bank_overhead_costs,4.288284
+TCD,"Chad",2019,bank_overhead_costs,5.130349
+TCD,"Chad",2018,bank_overhead_costs,5.230217
+TCD,"Chad",2017,bank_overhead_costs,5.420908
+TCD,"Chad",2016,bank_overhead_costs,6.398523
+TCD,"Chad",2015,bank_overhead_costs,3.658609
+CHL,"Chile",2020,bank_overhead_costs,9.633647
+CHL,"Chile",2019,bank_overhead_costs,5.560892
+CHL,"Chile",2018,bank_overhead_costs,4.590586
+CHL,"Chile",2017,bank_overhead_costs,5.255822
+CHL,"Chile",2016,bank_overhead_costs,3.33961
+CHL,"Chile",2015,bank_overhead_costs,2.870255
+CHN,"China",2020,bank_overhead_costs,35.48773
+CHN,"China",2019,bank_overhead_costs,30.88473
+CHN,"China",2018,bank_overhead_costs,28.86659
+CHN,"China",2017,bank_overhead_costs,26.32673
+CHN,"China",2016,bank_overhead_costs,23.0757
+CHN,"China",2015,bank_overhead_costs,15.9174
+COL,"Colombia",2020,bank_overhead_costs,10.2996
+COL,"Colombia",2019,bank_overhead_costs,7.732117
+COL,"Colombia",2018,bank_overhead_costs,7.55778
+COL,"Colombia",2017,bank_overhead_costs,7.361378
+COL,"Colombia",2016,bank_overhead_costs,6.939772
+COL,"Colombia",2015,bank_overhead_costs,7.456527
+COM,"Comoros",2020,bank_overhead_costs,0.7369422
+COM,"Comoros",2019,bank_overhead_costs,0.9203989
+COM,"Comoros",2018,bank_overhead_costs,0.7143999
+COM,"Comoros",2017,bank_overhead_costs,0.9450518
+COM,"Comoros",2016,bank_overhead_costs,1.501653
+COM,"Comoros",2015,bank_overhead_costs,0.4465476
+,"Congo, Dem. Rep.",2020,bank_overhead_costs,1.160232
+,"Congo, Dem. Rep.",2019,bank_overhead_costs,1.330875
+,"Congo, Dem. Rep.",2018,bank_overhead_costs,0.9717541
+,"Congo, Dem. Rep.",2017,bank_overhead_costs,0.8200758
+,"Congo, Dem. Rep.",2016,bank_overhead_costs,1.261032
+,"Congo, Dem. Rep.",2015,bank_overhead_costs,0.8678814
+COG,"Congo, Rep.",2019,bank_overhead_costs,4.333676
+COG,"Congo, Rep.",2018,bank_overhead_costs,3.346832
+COG,"Congo, Rep.",2017,bank_overhead_costs,4.823844
+COG,"Congo, Rep.",2016,bank_overhead_costs,4.474371
+COG,"Congo, Rep.",2015,bank_overhead_costs,1.447211
+CRI,"Costa Rica",2020,bank_overhead_costs,12.53163
+CRI,"Costa Rica",2019,bank_overhead_costs,8.778778
+CRI,"Costa Rica",2018,bank_overhead_costs,7.948285
+CRI,"Costa Rica",2017,bank_overhead_costs,8.599882
+CRI,"Costa Rica",2016,bank_overhead_costs,8.064272
+CRI,"Costa Rica",2015,bank_overhead_costs,7.585245
+CIV,"Cote d'Ivoire",2020,bank_overhead_costs,12.80385
+CIV,"Cote d'Ivoire",2019,bank_overhead_costs,9.934478
+CIV,"Cote d'Ivoire",2018,bank_overhead_costs,9.322234
+CIV,"Cote d'Ivoire",2017,bank_overhead_costs,7.903727
+CIV,"Cote d'Ivoire",2016,bank_overhead_costs,7.14436
+CIV,"Cote d'Ivoire",2015,bank_overhead_costs,5.715312
+HRV,"Croatia",2020,bank_overhead_costs,26.31539
+HRV,"Croatia",2019,bank_overhead_costs,22.12027
+HRV,"Croatia",2018,bank_overhead_costs,22.64568
+HRV,"Croatia",2017,bank_overhead_costs,23.05274
+HRV,"Croatia",2016,bank_overhead_costs,27.44294
+HRV,"Croatia",2015,bank_overhead_costs,27.72019
+CYP,"Cyprus",2020,bank_overhead_costs,24.38235
+CYP,"Cyprus",2019,bank_overhead_costs,22.18172
+CYP,"Cyprus",2018,bank_overhead_costs,27.01665
+CYP,"Cyprus",2017,bank_overhead_costs,19.16498
+CYP,"Cyprus",2016,bank_overhead_costs,17.1744
+CYP,"Cyprus",2015,bank_overhead_costs,19.02263
+CZE,"Czech Republic",2020,bank_overhead_costs,14.97599
+CZE,"Czech Republic",2019,bank_overhead_costs,9.571671
+CZE,"Czech Republic",2018,bank_overhead_costs,10.17179
+CZE,"Czech Republic",2017,bank_overhead_costs,9.777561
+CZE,"Czech Republic",2016,bank_overhead_costs,12.71143
+CZE,"Czech Republic",2015,bank_overhead_costs,15.52749
+DNK,"Denmark",2020,bank_overhead_costs,11.50496
+DNK,"Denmark",2019,bank_overhead_costs,9.731909
+DNK,"Denmark",2018,bank_overhead_costs,9.452113
+DNK,"Denmark",2017,bank_overhead_costs,8.983931
+DNK,"Denmark",2016,bank_overhead_costs,9.689544
+DNK,"Denmark",2015,bank_overhead_costs,10.06376
+DJI,"Djibouti",2020,bank_overhead_costs,6.050906
+DJI,"Djibouti",2019,bank_overhead_costs,3.928329
+DJI,"Djibouti",2018,bank_overhead_costs,3.895094
+DJI,"Djibouti",2017,bank_overhead_costs,3.369484
+DJI,"Djibouti",2016,bank_overhead_costs,4.256155
+DJI,"Djibouti",2015,bank_overhead_costs,3.613429
+DMA,"Dominica",2020,bank_overhead_costs,29.23327
+DMA,"Dominica",2019,bank_overhead_costs,20.0716
+DMA,"Dominica",2018,bank_overhead_costs,16.81097
+DMA,"Dominica",2017,bank_overhead_costs,9.503012
+DMA,"Dominica",2016,bank_overhead_costs,9.062185
+DMA,"Dominica",2015,bank_overhead_costs,8.960702
+DOM,"Dominican Republic",2020,bank_overhead_costs,6.888523
+DOM,"Dominican Republic",2019,bank_overhead_costs,5.202981
+DOM,"Dominican Republic",2018,bank_overhead_costs,4.643959
+DOM,"Dominican Republic",2017,bank_overhead_costs,5.206314
+DOM,"Dominican Republic",2016,bank_overhead_costs,5.250098
+DOM,"Dominican Republic",2015,bank_overhead_costs,5.108719
+ECU,"Ecuador",2020,bank_overhead_costs,1.39181
+ECU,"Ecuador",2019,bank_overhead_costs,1.469632
+ECU,"Ecuador",2018,bank_overhead_costs,1.184861
+ECU,"Ecuador",2017,bank_overhead_costs,1.612355
+ECU,"Ecuador",2016,bank_overhead_costs,1.60478
+ECU,"Ecuador",2015,bank_overhead_costs,0.9803971
+EGY,"Egypt, Arab Rep.",2020,bank_overhead_costs,62.42291
+EGY,"Egypt, Arab Rep.",2019,bank_overhead_costs,50.25787
+EGY,"Egypt, Arab Rep.",2018,bank_overhead_costs,57.37053
+EGY,"Egypt, Arab Rep.",2017,bank_overhead_costs,61.39112
+EGY,"Egypt, Arab Rep.",2016,bank_overhead_costs,70.65548
+EGY,"Egypt, Arab Rep.",2015,bank_overhead_costs,50.00402
+SLV,"El Salvador",2020,bank_overhead_costs,8.919997
+SLV,"El Salvador",2019,bank_overhead_costs,4.38544
+SLV,"El Salvador",2018,bank_overhead_costs,3.827833
+SLV,"El Salvador",2017,bank_overhead_costs,3.250708
+SLV,"El Salvador",2016,bank_overhead_costs,3.974011
+SLV,"El Salvador",2015,bank_overhead_costs,4.352713
+GNQ,"Equatorial Guinea",2019,bank_overhead_costs,1.184646
+GNQ,"Equatorial Guinea",2018,bank_overhead_costs,0.5962554
+GNQ,"Equatorial Guinea",2017,bank_overhead_costs,0.4959247
+GNQ,"Equatorial Guinea",2016,bank_overhead_costs,0.5070583
+GNQ,"Equatorial Guinea",2015,bank_overhead_costs,0.3015232
+EST,"Estonia",2020,bank_overhead_costs,4.143916
+EST,"Estonia",2019,bank_overhead_costs,1.817376
+EST,"Estonia",2018,bank_overhead_costs,2.486668
+EST,"Estonia",2017,bank_overhead_costs,2.622347
+EST,"Estonia",2016,bank_overhead_costs,2.740493
+EST,"Estonia",2015,bank_overhead_costs,2.917888
+SWZ,"Eswatini",2020,bank_overhead_costs,7.379725
+SWZ,"Eswatini",2019,bank_overhead_costs,5.210651
+SWZ,"Eswatini",2018,bank_overhead_costs,5.317522
+SWZ,"Eswatini",2017,bank_overhead_costs,5.367548
+SWZ,"Eswatini",2016,bank_overhead_costs,4.582981
+SWZ,"Eswatini",2015,bank_overhead_costs,3.932364
+FJI,"Fiji",2020,bank_overhead_costs,8.862902
+FJI,"Fiji",2019,bank_overhead_costs,5.379088
+FJI,"Fiji",2018,bank_overhead_costs,5.396632
+FJI,"Fiji",2017,bank_overhead_costs,5.225816
+FJI,"Fiji",2016,bank_overhead_costs,5.762671
+FJI,"Fiji",2015,bank_overhead_costs,7.598757
+FIN,"Finland",2020,bank_overhead_costs,8.827578
+FIN,"Finland",2019,bank_overhead_costs,8.255414
+FIN,"Finland",2018,bank_overhead_costs,7.852039
+FIN,"Finland",2017,bank_overhead_costs,7.44451
+FIN,"Finland",2016,bank_overhead_costs,8.422291
+FIN,"Finland",2015,bank_overhead_costs,8.541759
+FRA,"France",2020,bank_overhead_costs,17.78575
+FRA,"France",2019,bank_overhead_costs,14.5868
+FRA,"France",2018,bank_overhead_costs,14.71371
+FRA,"France",2017,bank_overhead_costs,15.80573
+FRA,"France",2016,bank_overhead_costs,16.9189
+FRA,"France",2015,bank_overhead_costs,17.88111
+GAB,"Gabon",2019,bank_overhead_costs,5.215149
+GAB,"Gabon",2018,bank_overhead_costs,6.191171
+GAB,"Gabon",2017,bank_overhead_costs,6.272151
+GAB,"Gabon",2016,bank_overhead_costs,8.823941
+GAB,"Gabon",2015,bank_overhead_costs,5.611797
+GMB,"Gambia, The",2020,bank_overhead_costs,21.81423
+GMB,"Gambia, The",2019,bank_overhead_costs,20.70189
+GMB,"Gambia, The",2018,bank_overhead_costs,20.2831
+GMB,"Gambia, The",2017,bank_overhead_costs,21.77339
+GEO,"Georgia",2020,bank_overhead_costs,9.217632
+GEO,"Georgia",2019,bank_overhead_costs,5.786084
+GEO,"Georgia",2018,bank_overhead_costs,6.284306
+GEO,"Georgia",2017,bank_overhead_costs,5.945399
+GEO,"Georgia",2016,bank_overhead_costs,5.586808
+GEO,"Georgia",2015,bank_overhead_costs,5.004501
+DEU,"Germany",2020,bank_overhead_costs,12.25353
+DEU,"Germany",2019,bank_overhead_costs,11.97559
+DEU,"Germany",2018,bank_overhead_costs,12.87702
+DEU,"Germany",2017,bank_overhead_costs,14.74216
+DEU,"Germany",2016,bank_overhead_costs,17.18567
+DEU,"Germany",2015,bank_overhead_costs,18.99464
+GHA,"Ghana",2020,bank_overhead_costs,15.87875
+GHA,"Ghana",2019,bank_overhead_costs,12.97807
+GHA,"Ghana",2018,bank_overhead_costs,12.02939
+GHA,"Ghana",2017,bank_overhead_costs,8.351744
+GHA,"Ghana",2016,bank_overhead_costs,8.073333
+GHA,"Ghana",2015,bank_overhead_costs,7.721549
+GRC,"Greece",2020,bank_overhead_costs,16.5884
+GRC,"Greece",2019,bank_overhead_costs,10.74595
+GRC,"Greece",2018,bank_overhead_costs,10.13825
+GRC,"Greece",2017,bank_overhead_costs,10.69963
+GRC,"Greece",2016,bank_overhead_costs,10.91899
+GRC,"Greece",2015,bank_overhead_costs,13.44795
+GRD,"Grenada",2020,bank_overhead_costs,4.049493
+GRD,"Grenada",2019,bank_overhead_costs,3.470257
+GRD,"Grenada",2018,bank_overhead_costs,3.914048
+GRD,"Grenada",2017,bank_overhead_costs,3.637718
+GRD,"Grenada",2016,bank_overhead_costs,3.902694
+GRD,"Grenada",2015,bank_overhead_costs,4.211678
+GTM,"Guatemala",2020,bank_overhead_costs,14.04348
+GTM,"Guatemala",2019,bank_overhead_costs,11.92151
+GTM,"Guatemala",2018,bank_overhead_costs,11.56075
+GTM,"Guatemala",2017,bank_overhead_costs,9.533439
+GTM,"Guatemala",2016,bank_overhead_costs,9.059452
+GTM,"Guatemala",2015,bank_overhead_costs,8.58052
+GIN,"Guinea",2020,bank_overhead_costs,6.603525
+GIN,"Guinea",2019,bank_overhead_costs,4.870983
+GIN,"Guinea",2018,bank_overhead_costs,4.217632
+GIN,"Guinea",2017,bank_overhead_costs,3.931037
+GIN,"Guinea",2016,bank_overhead_costs,4.407073
+GIN,"Guinea",2015,bank_overhead_costs,4.933619
+GNB,"Guinea-Bissau",2020,bank_overhead_costs,5.496464
+GNB,"Guinea-Bissau",2019,bank_overhead_costs,5.767794
+GNB,"Guinea-Bissau",2018,bank_overhead_costs,3.202223
+GNB,"Guinea-Bissau",2017,bank_overhead_costs,3.595442
+GNB,"Guinea-Bissau",2016,bank_overhead_costs,10.6583
+GNB,"Guinea-Bissau",2015,bank_overhead_costs,10.27575
+GUY,"Guyana",2020,bank_overhead_costs,7.654043
+GUY,"Guyana",2019,bank_overhead_costs,7.442046
+GUY,"Guyana",2018,bank_overhead_costs,7.8199
+GUY,"Guyana",2017,bank_overhead_costs,7.372556
+GUY,"Guyana",2016,bank_overhead_costs,8.039694
+GUY,"Guyana",2015,bank_overhead_costs,8.115679
+HTI,"Haiti",2020,bank_overhead_costs,4.496441
+HTI,"Haiti",2019,bank_overhead_costs,3.572296
+HTI,"Haiti",2018,bank_overhead_costs,3.342817
+HTI,"Haiti",2017,bank_overhead_costs,3.719769
+HTI,"Haiti",2016,bank_overhead_costs,3.314658
+HTI,"Haiti",2015,bank_overhead_costs,3.200523
+HND,"Honduras",2020,bank_overhead_costs,10.82274
+HND,"Honduras",2019,bank_overhead_costs,8.08794
+HND,"Honduras",2018,bank_overhead_costs,7.612739
+HND,"Honduras",2017,bank_overhead_costs,6.718797
+HND,"Honduras",2016,bank_overhead_costs,6.846579
+HND,"Honduras",2015,bank_overhead_costs,7.20664
+HKG,"Hong Kong SAR, China",2020,bank_overhead_costs,7.710086
+HKG,"Hong Kong SAR, China",2019,bank_overhead_costs,10.65146
+HKG,"Hong Kong SAR, China",2018,bank_overhead_costs,10.36211
+HKG,"Hong Kong SAR, China",2017,bank_overhead_costs,8.725553
+HKG,"Hong Kong SAR, China",2016,bank_overhead_costs,8.762774
+HKG,"Hong Kong SAR, China",2015,bank_overhead_costs,7.758819
+HUN,"Hungary",2020,bank_overhead_costs,23.88147
+HUN,"Hungary",2019,bank_overhead_costs,18.63831
+HUN,"Hungary",2018,bank_overhead_costs,20.58077
+HUN,"Hungary",2017,bank_overhead_costs,22.68789
+HUN,"Hungary",2016,bank_overhead_costs,21.68973
+HUN,"Hungary",2015,bank_overhead_costs,19.74182
+ISL,"Iceland",2020,bank_overhead_costs,11.15739
+ISL,"Iceland",2019,bank_overhead_costs,3.559765
+ISL,"Iceland",2018,bank_overhead_costs,4.229894
+ISL,"Iceland",2017,bank_overhead_costs,6.202568
+ISL,"Iceland",2016,bank_overhead_costs,9.82908
+ISL,"Iceland",2015,bank_overhead_costs,13.0997
+IND,"India",2020,bank_overhead_costs,22.78893
+IND,"India",2019,bank_overhead_costs,18.67956
+IND,"India",2018,bank_overhead_costs,17.7578
+IND,"India",2017,bank_overhead_costs,19.72254
+IND,"India",2016,bank_overhead_costs,23.60148
+IND,"India",2015,bank_overhead_costs,19.68013
+IDN,"Indonesia",2020,bank_overhead_costs,10.98182
+IDN,"Indonesia",2019,bank_overhead_costs,7.805068
+IDN,"Indonesia",2018,bank_overhead_costs,7.616445
+IDN,"Indonesia",2017,bank_overhead_costs,7.10947
+IDN,"Indonesia",2016,bank_overhead_costs,6.762259
+IDN,"Indonesia",2015,bank_overhead_costs,6.048709
+IRN,"Iran, Islamic Rep.",2016,bank_overhead_costs,11.34416
+IRN,"Iran, Islamic Rep.",2015,bank_overhead_costs,9.895739
+IRL,"Ireland",2020,bank_overhead_costs,5.219535
+IRL,"Ireland",2019,bank_overhead_costs,4.359847
+IRL,"Ireland",2018,bank_overhead_costs,5.29317
+IRL,"Ireland",2017,bank_overhead_costs,5.686954
+IRL,"Ireland",2016,bank_overhead_costs,6.785947
+IRL,"Ireland",2015,bank_overhead_costs,7.363773
+ISR,"Israel",2020,bank_overhead_costs,11.85867
+ISR,"Israel",2019,bank_overhead_costs,7.831706
+ISR,"Israel",2018,bank_overhead_costs,7.784083
+ISR,"Israel",2017,bank_overhead_costs,7.757751
+ISR,"Israel",2016,bank_overhead_costs,9.395989
+ISR,"Israel",2015,bank_overhead_costs,8.993052
+ITA,"Italy",2020,bank_overhead_costs,40.88288
+ITA,"Italy",2019,bank_overhead_costs,35.62998
+ITA,"Italy",2018,bank_overhead_costs,36.25399
+ITA,"Italy",2017,bank_overhead_costs,34.27551
+ITA,"Italy",2016,bank_overhead_costs,38.26029
+ITA,"Italy",2015,bank_overhead_costs,40.75663
+JAM,"Jamaica",2020,bank_overhead_costs,12.7142
+JAM,"Jamaica",2019,bank_overhead_costs,10.44714
+JAM,"Jamaica",2018,bank_overhead_costs,11.58445
+JAM,"Jamaica",2017,bank_overhead_costs,11.50096
+JAM,"Jamaica",2016,bank_overhead_costs,12.47735
+JAM,"Jamaica",2015,bank_overhead_costs,11.95908
+JPN,"Japan",2020,bank_overhead_costs,52.04136
+JPN,"Japan",2019,bank_overhead_costs,45.30879
+JPN,"Japan",2018,bank_overhead_costs,47.00379
+JPN,"Japan",2017,bank_overhead_costs,51.29782
+JPN,"Japan",2016,bank_overhead_costs,54.94907
+JPN,"Japan",2015,bank_overhead_costs,59.83912
+JOR,"Jordan",2020,bank_overhead_costs,41.5462
+JOR,"Jordan",2019,bank_overhead_costs,38.81001
+JOR,"Jordan",2018,bank_overhead_costs,36.68032
+JOR,"Jordan",2017,bank_overhead_costs,35.00868
+JOR,"Jordan",2016,bank_overhead_costs,39.1409
+JOR,"Jordan",2015,bank_overhead_costs,42.02703
+KAZ,"Kazakhstan",2020,bank_overhead_costs,5.63297
+KAZ,"Kazakhstan",2019,bank_overhead_costs,4.177488
+KAZ,"Kazakhstan",2018,bank_overhead_costs,4.57252
+KAZ,"Kazakhstan",2017,bank_overhead_costs,4.451821
+KAZ,"Kazakhstan",2016,bank_overhead_costs,2.743419
+KAZ,"Kazakhstan",2015,bank_overhead_costs,2.863848
+KEN,"Kenya",2020,bank_overhead_costs,16.49438
+KEN,"Kenya",2019,bank_overhead_costs,14.70565
+KEN,"Kenya",2018,bank_overhead_costs,14.47183
+KEN,"Kenya",2017,bank_overhead_costs,13.96977
+KEN,"Kenya",2016,bank_overhead_costs,14.21991
+KEN,"Kenya",2015,bank_overhead_costs,13.20198
+KOR,"Korea, Rep.",2020,bank_overhead_costs,8.996579
+KOR,"Korea, Rep.",2019,bank_overhead_costs,7.968985
+KOR,"Korea, Rep.",2018,bank_overhead_costs,7.456513
+KOR,"Korea, Rep.",2017,bank_overhead_costs,8.10643
+KOR,"Korea, Rep.",2016,bank_overhead_costs,9.300247
+KOR,"Korea, Rep.",2015,bank_overhead_costs,9.574617
+KWT,"Kuwait",2018,bank_overhead_costs,9.092269
+KWT,"Kuwait",2017,bank_overhead_costs,13.81871
+KWT,"Kuwait",2016,bank_overhead_costs,9.94355
+KWT,"Kuwait",2015,bank_overhead_costs,4.582077
+KGZ,"Kyrgyz Republic",2020,bank_overhead_costs,1.902019
+KGZ,"Kyrgyz Republic",2019,bank_overhead_costs,2.53933
+KGZ,"Kyrgyz Republic",2018,bank_overhead_costs,1.949075
+KGZ,"Kyrgyz Republic",2017,bank_overhead_costs,2.0137
+KGZ,"Kyrgyz Republic",2016,bank_overhead_costs,1.59617
+KGZ,"Kyrgyz Republic",2015,bank_overhead_costs,1.341383
+LVA,"Latvia",2020,bank_overhead_costs,3.307244
+LVA,"Latvia",2019,bank_overhead_costs,2.029548
+LVA,"Latvia",2018,bank_overhead_costs,2.462821
+LVA,"Latvia",2017,bank_overhead_costs,3.557607
+LVA,"Latvia",2016,bank_overhead_costs,4.280423
+LVA,"Latvia",2015,bank_overhead_costs,4.004537
+LBN,"Lebanon",2018,bank_overhead_costs,0.3330711
+LBN,"Lebanon",2017,bank_overhead_costs,60.12164
+LBN,"Lebanon",2016,bank_overhead_costs,67.81077
+LSO,"Lesotho",2020,bank_overhead_costs,6.957565
+LSO,"Lesotho",2019,bank_overhead_costs,6.131154
+LSO,"Lesotho",2018,bank_overhead_costs,4.106238
+LSO,"Lesotho",2017,bank_overhead_costs,3.118779
+LSO,"Lesotho",2016,bank_overhead_costs,2.65495
+LSO,"Lesotho",2015,bank_overhead_costs,2.691835
+LBY,"Libya",2020,bank_overhead_costs,33.16025
+LBY,"Libya",2019,bank_overhead_costs,12.32977
+LBY,"Libya",2018,bank_overhead_costs,10.00803
+LBY,"Libya",2017,bank_overhead_costs,14.51864
+LBY,"Libya",2016,bank_overhead_costs,26.9244
+LBY,"Libya",2015,bank_overhead_costs,29.46564
+LTU,"Lithuania",2020,bank_overhead_costs,3.452021
+LTU,"Lithuania",2019,bank_overhead_costs,2.799844
+LTU,"Lithuania",2018,bank_overhead_costs,3.003419
+LTU,"Lithuania",2017,bank_overhead_costs,3.590665
+LTU,"Lithuania",2016,bank_overhead_costs,5.117015
+LTU,"Lithuania",2015,bank_overhead_costs,6.011402
+LUX,"Luxembourg",2020,bank_overhead_costs,5.481061
+LUX,"Luxembourg",2019,bank_overhead_costs,5.97249
+LUX,"Luxembourg",2018,bank_overhead_costs,5.637634
+LUX,"Luxembourg",2017,bank_overhead_costs,6.192325
+LUX,"Luxembourg",2016,bank_overhead_costs,6.682315
+LUX,"Luxembourg",2015,bank_overhead_costs,7.602189
+MDG,"Madagascar",2020,bank_overhead_costs,5.177896
+MDG,"Madagascar",2019,bank_overhead_costs,4.585709
+MDG,"Madagascar",2018,bank_overhead_costs,4.510234
+MDG,"Madagascar",2017,bank_overhead_costs,4.25569
+MDG,"Madagascar",2016,bank_overhead_costs,3.743946
+MDG,"Madagascar",2015,bank_overhead_costs,3.246098
+MWI,"Malawi",2016,bank_overhead_costs,3.602009
+MWI,"Malawi",2015,bank_overhead_costs,4.171277
+MYS,"Malaysia",2020,bank_overhead_costs,24.80686
+MYS,"Malaysia",2019,bank_overhead_costs,19.5131
+MYS,"Malaysia",2018,bank_overhead_costs,19.8101
+MYS,"Malaysia",2017,bank_overhead_costs,16.20892
+MYS,"Malaysia",2016,bank_overhead_costs,15.69619
+MYS,"Malaysia",2015,bank_overhead_costs,15.25139
+MDV,"Maldives",2020,bank_overhead_costs,31.89179
+MDV,"Maldives",2019,bank_overhead_costs,15.48861
+MDV,"Maldives",2018,bank_overhead_costs,13.76297
+MDV,"Maldives",2017,bank_overhead_costs,15.08389
+MDV,"Maldives",2016,bank_overhead_costs,17.15205
+MDV,"Maldives",2015,bank_overhead_costs,14.67419
+MLI,"Mali",2020,bank_overhead_costs,10.65371
+MLI,"Mali",2019,bank_overhead_costs,9.063898
+MLI,"Mali",2018,bank_overhead_costs,8.230922
+MLI,"Mali",2017,bank_overhead_costs,7.666602
+MLI,"Mali",2016,bank_overhead_costs,8.275904
+MLI,"Mali",2015,bank_overhead_costs,6.691159
+MLT,"Malta",2020,bank_overhead_costs,17.34211
+MLT,"Malta",2019,bank_overhead_costs,11.17628
+MLT,"Malta",2018,bank_overhead_costs,11.78771
+MLT,"Malta",2017,bank_overhead_costs,14.60775
+MLT,"Malta",2016,bank_overhead_costs,17.48916
+MLT,"Malta",2015,bank_overhead_costs,21.84719
+MRT,"Mauritania",2019,bank_overhead_costs,3.909153
+MRT,"Mauritania",2018,bank_overhead_costs,4.030157
+MRT,"Mauritania",2017,bank_overhead_costs,3.111201
+MRT,"Mauritania",2016,bank_overhead_costs,3.780093
+MRT,"Mauritania",2015,bank_overhead_costs,4.122957
+MUS,"Mauritius",2020,bank_overhead_costs,31.29556
+MUS,"Mauritius",2019,bank_overhead_costs,24.74477
+MUS,"Mauritius",2018,bank_overhead_costs,23.11142
+MUS,"Mauritius",2017,bank_overhead_costs,23.59377
+MUS,"Mauritius",2016,bank_overhead_costs,24.02072
+MUS,"Mauritius",2015,bank_overhead_costs,20.35295
+MEX,"Mexico",2020,bank_overhead_costs,19.94518
+MEX,"Mexico",2019,bank_overhead_costs,17.23382
+MEX,"Mexico",2018,bank_overhead_costs,15.67873
+MEX,"Mexico",2017,bank_overhead_costs,16.07547
+MEX,"Mexico",2016,bank_overhead_costs,16.25509
+MEX,"Mexico",2015,bank_overhead_costs,17.32432
+FSM,"Micronesia, Fed. Sts.",2020,bank_overhead_costs,1.26453
+FSM,"Micronesia, Fed. Sts.",2019,bank_overhead_costs,1.324142
+FSM,"Micronesia, Fed. Sts.",2018,bank_overhead_costs,1.314401
+FSM,"Micronesia, Fed. Sts.",2017,bank_overhead_costs,0.1963636
+FSM,"Micronesia, Fed. Sts.",2016,bank_overhead_costs,0.2299368
+FSM,"Micronesia, Fed. Sts.",2015,bank_overhead_costs,0.2553004
+MDA,"Moldova",2020,bank_overhead_costs,6.349356
+MDA,"Moldova",2019,bank_overhead_costs,3.482872
+MDA,"Moldova",2018,bank_overhead_costs,4.048096
+MDA,"Moldova",2017,bank_overhead_costs,4.214419
+MDA,"Moldova",2016,bank_overhead_costs,4.380008
+MDA,"Moldova",2015,bank_overhead_costs,4.460905
+MNG,"Mongolia",2020,bank_overhead_costs,6.326116
+MNG,"Mongolia",2019,bank_overhead_costs,4.209834
+MNG,"Mongolia",2018,bank_overhead_costs,5.054585
+MNG,"Mongolia",2017,bank_overhead_costs,9.650549
+MNG,"Mongolia",2016,bank_overhead_costs,15.2224
+MNG,"Mongolia",2015,bank_overhead_costs,12.24184
+MAR,"Morocco",2020,bank_overhead_costs,32.15887
+MAR,"Morocco",2019,bank_overhead_costs,26.5971
+MAR,"Morocco",2018,bank_overhead_costs,26.76823
+MAR,"Morocco",2017,bank_overhead_costs,23.54266
+MAR,"Morocco",2016,bank_overhead_costs,22.32552
+MAR,"Morocco",2015,bank_overhead_costs,22.55363
+MOZ,"Mozambique",2020,bank_overhead_costs,19.7149
+MOZ,"Mozambique",2019,bank_overhead_costs,20.37193
+MOZ,"Mozambique",2018,bank_overhead_costs,21.54287
+MOZ,"Mozambique",2017,bank_overhead_costs,19.23655
+MOZ,"Mozambique",2016,bank_overhead_costs,14.24975
+MOZ,"Mozambique",2015,bank_overhead_costs,15.92783
+MMR,"Myanmar",2020,bank_overhead_costs,18.47448
+MMR,"Myanmar",2019,bank_overhead_costs,25.48337
+MMR,"Myanmar",2018,bank_overhead_costs,24.25599
+MMR,"Myanmar",2017,bank_overhead_costs,23.8407
+MMR,"Myanmar",2016,bank_overhead_costs,23.52516
+MMR,"Myanmar",2015,bank_overhead_costs,22.68866
+NAM,"Namibia",2020,bank_overhead_costs,17.93303
+NAM,"Namibia",2019,bank_overhead_costs,13.96921
+NAM,"Namibia",2018,bank_overhead_costs,11.66608
+NAM,"Namibia",2017,bank_overhead_costs,10.84768
+NAM,"Namibia",2016,bank_overhead_costs,9.21459
+NAM,"Namibia",2015,bank_overhead_costs,8.823302
+NPL,"Nepal",2020,bank_overhead_costs,20.48727
+NPL,"Nepal",2019,bank_overhead_costs,13.83137
+NPL,"Nepal",2018,bank_overhead_costs,12.89666
+NPL,"Nepal",2017,bank_overhead_costs,14.7247
+NPL,"Nepal",2016,bank_overhead_costs,10.2265
+NPL,"Nepal",2015,bank_overhead_costs,10.93862
+NLD,"Netherlands",2020,bank_overhead_costs,8.713341
+NLD,"Netherlands",2019,bank_overhead_costs,9.471684
+NLD,"Netherlands",2018,bank_overhead_costs,10.0866
+NLD,"Netherlands",2017,bank_overhead_costs,11.86987
+NLD,"Netherlands",2016,bank_overhead_costs,13.36412
+NLD,"Netherlands",2015,bank_overhead_costs,14.88925
+NZL,"New Zealand",2020,bank_overhead_costs,13.57654
+NZL,"New Zealand",2019,bank_overhead_costs,9.460238
+NZL,"New Zealand",2018,bank_overhead_costs,8.81707
+NZL,"New Zealand",2017,bank_overhead_costs,8.15224
+NZL,"New Zealand",2016,bank_overhead_costs,8.660744
+NZL,"New Zealand",2015,bank_overhead_costs,6.292805
+NIC,"Nicaragua",2020,bank_overhead_costs,3.801732
+NIC,"Nicaragua",2019,bank_overhead_costs,2.795052
+NIC,"Nicaragua",2018,bank_overhead_costs,1.561113
+NIC,"Nicaragua",2017,bank_overhead_costs,3.069163
+NIC,"Nicaragua",2016,bank_overhead_costs,3.073862
+NIC,"Nicaragua",2015,bank_overhead_costs,2.601811
+NER,"Niger",2020,bank_overhead_costs,4.916969
+NER,"Niger",2019,bank_overhead_costs,3.612959
+NER,"Niger",2018,bank_overhead_costs,6.020927
+NER,"Niger",2017,bank_overhead_costs,5.49536
+NER,"Niger",2016,bank_overhead_costs,3.850281
+NER,"Niger",2015,bank_overhead_costs,3.728323
+NGA,"Nigeria",2020,bank_overhead_costs,4.244239
+NGA,"Nigeria",2019,bank_overhead_costs,4.724905
+NGA,"Nigeria",2018,bank_overhead_costs,5.00589
+NGA,"Nigeria",2017,bank_overhead_costs,4.446293
+NGA,"Nigeria",2016,bank_overhead_costs,5.752481
+NGA,"Nigeria",2015,bank_overhead_costs,5.52785
+MKD,"North Macedonia",2020,bank_overhead_costs,11.11723
+MKD,"North Macedonia",2019,bank_overhead_costs,6.717152
+MKD,"North Macedonia",2018,bank_overhead_costs,5.937846
+MKD,"North Macedonia",2017,bank_overhead_costs,6.070706
+MKD,"North Macedonia",2016,bank_overhead_costs,6.050319
+MKD,"North Macedonia",2015,bank_overhead_costs,7.096167
+NOR,"Norway",2020,bank_overhead_costs,15.51301
+NOR,"Norway",2019,bank_overhead_costs,13.88342
+NOR,"Norway",2018,bank_overhead_costs,14.27007
+NOR,"Norway",2017,bank_overhead_costs,14.5449
+NOR,"Norway",2016,bank_overhead_costs,14.76789
+NOR,"Norway",2015,bank_overhead_costs,14.21418
+OMN,"Oman",2019,bank_overhead_costs,18.21998
+OMN,"Oman",2018,bank_overhead_costs,15.38848
+OMN,"Oman",2017,bank_overhead_costs,15.90944
+OMN,"Oman",2016,bank_overhead_costs,15.53501
+OMN,"Oman",2015,bank_overhead_costs,15.02804
+PAK,"Pakistan",2020,bank_overhead_costs,32.7343
+PAK,"Pakistan",2019,bank_overhead_costs,28.22391
+PAK,"Pakistan",2018,bank_overhead_costs,27.20491
+PAK,"Pakistan",2017,bank_overhead_costs,31.0349
+PAK,"Pakistan",2016,bank_overhead_costs,28.59876
+PAK,"Pakistan",2015,bank_overhead_costs,28.14941
+PAN,"Panama",2020,bank_overhead_costs,6.376771
+PAN,"Panama",2019,bank_overhead_costs,4.332496
+PAN,"Panama",2018,bank_overhead_costs,4.077979
+PAN,"Panama",2017,bank_overhead_costs,4.29416
+PAN,"Panama",2016,bank_overhead_costs,4.481905
+PAN,"Panama",2015,bank_overhead_costs,4.6621
+PNG,"Papua New Guinea",2020,bank_overhead_costs,15.98094
+PNG,"Papua New Guinea",2019,bank_overhead_costs,12.72639
+PNG,"Papua New Guinea",2018,bank_overhead_costs,12.93064
+PNG,"Papua New Guinea",2017,bank_overhead_costs,14.95959
+PNG,"Papua New Guinea",2016,bank_overhead_costs,16.14224
+PNG,"Papua New Guinea",2015,bank_overhead_costs,15.76186
+PRY,"Paraguay",2020,bank_overhead_costs,1.960661
+PRY,"Paraguay",2019,bank_overhead_costs,1.245947
+PRY,"Paraguay",2018,bank_overhead_costs,1.068521
+PRY,"Paraguay",2017,bank_overhead_costs,1.105806
+PRY,"Paraguay",2016,bank_overhead_costs,1.232464
+PRY,"Paraguay",2015,bank_overhead_costs,1.690049
+PER,"Peru",2020,bank_overhead_costs,5.81711
+PER,"Peru",2019,bank_overhead_costs,4.024136
+PER,"Peru",2018,bank_overhead_costs,4.374141
+PER,"Peru",2017,bank_overhead_costs,4.391809
+PER,"Peru",2016,bank_overhead_costs,3.531198
+PER,"Peru",2015,bank_overhead_costs,3.575133
+PHL,"Philippines",2020,bank_overhead_costs,18.15498
+PHL,"Philippines",2019,bank_overhead_costs,14.95918
+PHL,"Philippines",2018,bank_overhead_costs,14.52478
+PHL,"Philippines",2017,bank_overhead_costs,14.3791
+PHL,"Philippines",2016,bank_overhead_costs,13.58036
+PHL,"Philippines",2015,bank_overhead_costs,14.55896
+POL,"Poland",2020,bank_overhead_costs,23.05648
+POL,"Poland",2019,bank_overhead_costs,19.34442
+POL,"Poland",2018,bank_overhead_costs,18.97052
+POL,"Poland",2017,bank_overhead_costs,18.69517
+POL,"Poland",2016,bank_overhead_costs,19.40507
+POL,"Poland",2015,bank_overhead_costs,16.25757
+PRT,"Portugal",2020,bank_overhead_costs,20.29531
+PRT,"Portugal",2019,bank_overhead_costs,18.23125
+PRT,"Portugal",2018,bank_overhead_costs,20.82813
+PRT,"Portugal",2017,bank_overhead_costs,21.48976
+PRT,"Portugal",2016,bank_overhead_costs,20.54202
+PRT,"Portugal",2015,bank_overhead_costs,21.11613
+QAT,"Qatar",2018,bank_overhead_costs,69.46414
+QAT,"Qatar",2015,bank_overhead_costs,60.72824
+ROU,"Romania",2020,bank_overhead_costs,13.33217
+ROU,"Romania",2019,bank_overhead_costs,10.97384
+ROU,"Romania",2018,bank_overhead_costs,11.08682
+ROU,"Romania",2017,bank_overhead_costs,11.43275
+ROU,"Romania",2016,bank_overhead_costs,12.21211
+ROU,"Romania",2015,bank_overhead_costs,12.59042
+RUS,"Russian Federation",2020,bank_overhead_costs,9.703269
+RUS,"Russian Federation",2019,bank_overhead_costs,5.683804
+RUS,"Russian Federation",2018,bank_overhead_costs,6.160589
+RUS,"Russian Federation",2017,bank_overhead_costs,6.871872
+RUS,"Russian Federation",2016,bank_overhead_costs,7.181446
+RUS,"Russian Federation",2015,bank_overhead_costs,7.216104
+RWA,"Rwanda",2020,bank_overhead_costs,9.121841
+RWA,"Rwanda",2019,bank_overhead_costs,6.721755
+RWA,"Rwanda",2018,bank_overhead_costs,5.472686
+RWA,"Rwanda",2017,bank_overhead_costs,5.072228
+RWA,"Rwanda",2016,bank_overhead_costs,4.25434
+RWA,"Rwanda",2015,bank_overhead_costs,4.405578
+WSM,"Samoa",2020,bank_overhead_costs,1.005359
+WSM,"Samoa",2019,bank_overhead_costs,0.5144889
+WSM,"Samoa",2018,bank_overhead_costs,1.336556
+WSM,"Samoa",2017,bank_overhead_costs,1.294459
+WSM,"Samoa",2016,bank_overhead_costs,1.699013
+WSM,"Samoa",2015,bank_overhead_costs,3.034325
+STP,"São Tomé and Principe",2020,bank_overhead_costs,8.771973
+STP,"São Tomé and Principe",2019,bank_overhead_costs,11.12048
+STP,"São Tomé and Principe",2018,bank_overhead_costs,9.035295
+STP,"São Tomé and Principe",2017,bank_overhead_costs,5.884468
+STP,"São Tomé and Principe",2016,bank_overhead_costs,0.8112936
+STP,"São Tomé and Principe",2015,bank_overhead_costs,0.4879991
+SAU,"Saudi Arabia",2017,bank_overhead_costs,12.07113
+SAU,"Saudi Arabia",2016,bank_overhead_costs,10.84511
+SAU,"Saudi Arabia",2015,bank_overhead_costs,10.63741
+SEN,"Senegal",2020,bank_overhead_costs,14.32874
+SEN,"Senegal",2019,bank_overhead_costs,11.60319
+SEN,"Senegal",2018,bank_overhead_costs,10.05152
+SEN,"Senegal",2017,bank_overhead_costs,9.408302
+SEN,"Senegal",2016,bank_overhead_costs,9.62501
+SEN,"Senegal",2015,bank_overhead_costs,7.1045
+,"Serbia",2020,bank_overhead_costs,17.153
+,"Serbia",2019,bank_overhead_costs,15.40453
+,"Serbia",2018,bank_overhead_costs,15.286
+,"Serbia",2017,bank_overhead_costs,15.73177
+,"Serbia",2016,bank_overhead_costs,17.35627
+,"Serbia",2015,bank_overhead_costs,17.12644
+SYC,"Seychelles",2020,bank_overhead_costs,24.15151
+SYC,"Seychelles",2019,bank_overhead_costs,16.34844
+SYC,"Seychelles",2018,bank_overhead_costs,16.39477
+SYC,"Seychelles",2017,bank_overhead_costs,20.53541
+SYC,"Seychelles",2016,bank_overhead_costs,22.38781
+SYC,"Seychelles",2015,bank_overhead_costs,20.2124
+SLE,"Sierra Leone",2020,bank_overhead_costs,14.9229
+SLE,"Sierra Leone",2019,bank_overhead_costs,10.86378
+SLE,"Sierra Leone",2018,bank_overhead_costs,10.43991
+SLE,"Sierra Leone",2017,bank_overhead_costs,10.60648
+SLE,"Sierra Leone",2016,bank_overhead_costs,9.764408
+SLE,"Sierra Leone",2015,bank_overhead_costs,10.038
+SGP,"Singapore",2020,bank_overhead_costs,36.52421
+SGP,"Singapore",2019,bank_overhead_costs,31.34222
+SGP,"Singapore",2018,bank_overhead_costs,27.40302
+SGP,"Singapore",2017,bank_overhead_costs,26.29242
+SGP,"Singapore",2016,bank_overhead_costs,25.99529
+SGP,"Singapore",2015,bank_overhead_costs,26.6028
+SVK,"Slovak Republic",2020,bank_overhead_costs,10.34395
+SVK,"Slovak Republic",2019,bank_overhead_costs,8.923611
+SVK,"Slovak Republic",2018,bank_overhead_costs,9.546861
+SVK,"Slovak Republic",2017,bank_overhead_costs,10.1759
+SVK,"Slovak Republic",2016,bank_overhead_costs,12.73349
+SVK,"Slovak Republic",2015,bank_overhead_costs,14.31505
+SVN,"Slovenia",2020,bank_overhead_costs,10.58492
+SVN,"Slovenia",2019,bank_overhead_costs,10.54857
+SVN,"Slovenia",2018,bank_overhead_costs,11.52987
+SVN,"Slovenia",2017,bank_overhead_costs,12.8126
+SVN,"Slovenia",2016,bank_overhead_costs,16.94289
+SVN,"Slovenia",2015,bank_overhead_costs,19.90246
+SLB,"Solomon Islands",2020,bank_overhead_costs,0.5061208
+SLB,"Solomon Islands",2019,bank_overhead_costs,0.5677558
+SLB,"Solomon Islands",2018,bank_overhead_costs,0.5520045
+SLB,"Solomon Islands",2017,bank_overhead_costs,0.376751
+SLB,"Solomon Islands",2016,bank_overhead_costs,0.4677993
+SLB,"Solomon Islands",2015,bank_overhead_costs,0.4826876
+ZAF,"South Africa",2020,bank_overhead_costs,16.9375
+ZAF,"South Africa",2019,bank_overhead_costs,14.82156
+ZAF,"South Africa",2018,bank_overhead_costs,13.92834
+ZAF,"South Africa",2017,bank_overhead_costs,13.162
+ZAF,"South Africa",2016,bank_overhead_costs,12.39821
+ZAF,"South Africa",2015,bank_overhead_costs,10.89705
+SSD,"South Sudan",2020,bank_overhead_costs,17.98533
+SSD,"South Sudan",2019,bank_overhead_costs,15.73063
+SSD,"South Sudan",2018,bank_overhead_costs,15.24506
+SSD,"South Sudan",2017,bank_overhead_costs,19.31507
+SSD,"South Sudan",2016,bank_overhead_costs,30.14009
+SSD,"South Sudan",2015,bank_overhead_costs,2.578803
+ESP,"Spain",2020,bank_overhead_costs,24.34007
+ESP,"Spain",2019,bank_overhead_costs,19.63194
+ESP,"Spain",2018,bank_overhead_costs,21.8091
+ESP,"Spain",2017,bank_overhead_costs,23.95644
+ESP,"Spain",2016,bank_overhead_costs,27.57281
+ESP,"Spain",2015,bank_overhead_costs,30.86406
+LKA,"Sri Lanka",2019,bank_overhead_costs,26.90865
+LKA,"Sri Lanka",2018,bank_overhead_costs,24.49654
+LKA,"Sri Lanka",2017,bank_overhead_costs,23.70114
+LKA,"Sri Lanka",2016,bank_overhead_costs,22.60691
+LKA,"Sri Lanka",2015,bank_overhead_costs,24.89849
+KNA,"St. Kitts and Nevis",2020,bank_overhead_costs,18.50887
+KNA,"St. Kitts and Nevis",2019,bank_overhead_costs,16.43673
+KNA,"St. Kitts and Nevis",2018,bank_overhead_costs,15.61666
+KNA,"St. Kitts and Nevis",2017,bank_overhead_costs,15.2793
+KNA,"St. Kitts and Nevis",2016,bank_overhead_costs,14.67488
+KNA,"St. Kitts and Nevis",2015,bank_overhead_costs,14.95956
+LCA,"St. Lucia",2020,bank_overhead_costs,9.048395
+LCA,"St. Lucia",2019,bank_overhead_costs,7.313213
+LCA,"St. Lucia",2018,bank_overhead_costs,7.537676
+LCA,"St. Lucia",2017,bank_overhead_costs,7.539287
+LCA,"St. Lucia",2016,bank_overhead_costs,8.247057
+LCA,"St. Lucia",2015,bank_overhead_costs,8.49025
+VCT,"St. Vincent and the Grenadines",2020,bank_overhead_costs,9.603387
+VCT,"St. Vincent and the Grenadines",2019,bank_overhead_costs,6.038013
+VCT,"St. Vincent and the Grenadines",2018,bank_overhead_costs,7.194489
+VCT,"St. Vincent and the Grenadines",2017,bank_overhead_costs,7.654754
+VCT,"St. Vincent and the Grenadines",2016,bank_overhead_costs,6.542688
+VCT,"St. Vincent and the Grenadines",2015,bank_overhead_costs,8.141726
+SDN,"Sudan",2020,bank_overhead_costs,2.058163
+SDN,"Sudan",2019,bank_overhead_costs,3.286767
+SDN,"Sudan",2018,bank_overhead_costs,4.621827
+SDN,"Sudan",2017,bank_overhead_costs,5.467143
+SDN,"Sudan",2016,bank_overhead_costs,4.104546
+SDN,"Sudan",2015,bank_overhead_costs,4.127936
+SUR,"Suriname",2020,bank_overhead_costs,15.44872
+SUR,"Suriname",2019,bank_overhead_costs,11.26603
+SUR,"Suriname",2018,bank_overhead_costs,11.43601
+SUR,"Suriname",2017,bank_overhead_costs,10.72134
+SUR,"Suriname",2016,bank_overhead_costs,7.553565
+SUR,"Suriname",2015,bank_overhead_costs,4.926008
+SWE,"Sweden",2020,bank_overhead_costs,11.06725
+SWE,"Sweden",2019,bank_overhead_costs,7.333782
+SWE,"Sweden",2018,bank_overhead_costs,8.057878
+SWE,"Sweden",2017,bank_overhead_costs,7.55083
+SWE,"Sweden",2016,bank_overhead_costs,6.841605
+SWE,"Sweden",2015,bank_overhead_costs,7.271851
+CHE,"Switzerland",2016,bank_overhead_costs,4.01114
+CHE,"Switzerland",2015,bank_overhead_costs,4.083402
+TJK,"Tajikistan",2020,bank_overhead_costs,3.070286
+TJK,"Tajikistan",2019,bank_overhead_costs,1.720311
+TJK,"Tajikistan",2018,bank_overhead_costs,1.327684
+TJK,"Tajikistan",2017,bank_overhead_costs,3.559239
+TJK,"Tajikistan",2016,bank_overhead_costs,1.698465
+TJK,"Tajikistan",2015,bank_overhead_costs,3.45046
+TZA,"Tanzania",2020,bank_overhead_costs,4.793903
+TZA,"Tanzania",2019,bank_overhead_costs,4.885421
+TZA,"Tanzania",2018,bank_overhead_costs,4.470818
+TZA,"Tanzania",2017,bank_overhead_costs,5.576394
+TZA,"Tanzania",2016,bank_overhead_costs,5.063735
+TZA,"Tanzania",2015,bank_overhead_costs,5.426219
+THA,"Thailand",2020,bank_overhead_costs,18.98038
+THA,"Thailand",2019,bank_overhead_costs,12.98205
+THA,"Thailand",2018,bank_overhead_costs,13.20228
+THA,"Thailand",2017,bank_overhead_costs,12.98956
+THA,"Thailand",2016,bank_overhead_costs,12.70231
+THA,"Thailand",2015,bank_overhead_costs,14.63858
+TGO,"Togo",2020,bank_overhead_costs,18.8669
+TGO,"Togo",2019,bank_overhead_costs,21.10756
+TGO,"Togo",2018,bank_overhead_costs,20.10098
+TGO,"Togo",2017,bank_overhead_costs,16.18678
+TGO,"Togo",2016,bank_overhead_costs,12.77015
+TGO,"Togo",2015,bank_overhead_costs,10.79762
+TON,"Tonga",2020,bank_overhead_costs,8.177268
+TON,"Tonga",2019,bank_overhead_costs,7.691442
+TON,"Tonga",2018,bank_overhead_costs,7.776046
+TON,"Tonga",2017,bank_overhead_costs,7.466776
+TON,"Tonga",2016,bank_overhead_costs,7.426413
+TON,"Tonga",2015,bank_overhead_costs,7.626595
+TTO,"Trinidad and Tobago",2020,bank_overhead_costs,21.15838
+TTO,"Trinidad and Tobago",2019,bank_overhead_costs,17.15744
+TTO,"Trinidad and Tobago",2018,bank_overhead_costs,19.18178
+TTO,"Trinidad and Tobago",2017,bank_overhead_costs,19.59271
+TTO,"Trinidad and Tobago",2016,bank_overhead_costs,22.10138
+TTO,"Trinidad and Tobago",2015,bank_overhead_costs,17.95815
+TUN,"Tunisia",2020,bank_overhead_costs,22.33403
+TUN,"Tunisia",2019,bank_overhead_costs,16.1911
+TUN,"Tunisia",2018,bank_overhead_costs,14.53753
+TUN,"Tunisia",2017,bank_overhead_costs,15.59882
+TUN,"Tunisia",2016,bank_overhead_costs,14.1409
+TUN,"Tunisia",2015,bank_overhead_costs,13.00537
+TUR,"Turkey",2020,bank_overhead_costs,22.01225
+TUR,"Turkey",2019,bank_overhead_costs,16.98972
+TUR,"Turkey",2018,bank_overhead_costs,13.79788
+TUR,"Turkey",2017,bank_overhead_costs,12.56234
+TUR,"Turkey",2016,bank_overhead_costs,12.7253
+TUR,"Turkey",2015,bank_overhead_costs,13.14456
+UGA,"Uganda",2020,bank_overhead_costs,7.613418
+UGA,"Uganda",2019,bank_overhead_costs,5.409965
+UGA,"Uganda",2018,bank_overhead_costs,4.87842
+UGA,"Uganda",2017,bank_overhead_costs,5.06084
+UGA,"Uganda",2016,bank_overhead_costs,4.985374
+UGA,"Uganda",2015,bank_overhead_costs,4.356453
+UKR,"Ukraine",2020,bank_overhead_costs,16.41315
+UKR,"Ukraine",2019,bank_overhead_costs,11.12326
+UKR,"Ukraine",2018,bank_overhead_costs,14.3198
+UKR,"Ukraine",2017,bank_overhead_costs,17.05135
+UKR,"Ukraine",2016,bank_overhead_costs,16.41646
+UKR,"Ukraine",2015,bank_overhead_costs,9.821999
+ARE,"United Arab Emirates",2020,bank_overhead_costs,44.65551
+ARE,"United Arab Emirates",2019,bank_overhead_costs,34.52945
+ARE,"United Arab Emirates",2018,bank_overhead_costs,28.90967
+ARE,"United Arab Emirates",2017,bank_overhead_costs,30.89731
+ARE,"United Arab Emirates",2016,bank_overhead_costs,33.37629
+ARE,"United Arab Emirates",2015,bank_overhead_costs,30.33353
+GBR,"United Kingdom",2020,bank_overhead_costs,4.451056
+GBR,"United Kingdom",2019,bank_overhead_costs,5.439362
+GBR,"United Kingdom",2018,bank_overhead_costs,5.376567
+GBR,"United Kingdom",2017,bank_overhead_costs,7.546886
+GBR,"United Kingdom",2016,bank_overhead_costs,7.337014
+GBR,"United Kingdom",2015,bank_overhead_costs,7.010756
+USA,"United States",2020,bank_overhead_costs,19.55927
+USA,"United States",2019,bank_overhead_costs,11.79525
+USA,"United States",2018,bank_overhead_costs,10.95883
+USA,"United States",2017,bank_overhead_costs,10.39864
+USA,"United States",2016,bank_overhead_costs,11.51065
+USA,"United States",2015,bank_overhead_costs,9.723334
+URY,"Uruguay",2020,bank_overhead_costs,4.133072
+URY,"Uruguay",2019,bank_overhead_costs,3.83079
+URY,"Uruguay",2018,bank_overhead_costs,3.343307
+URY,"Uruguay",2017,bank_overhead_costs,3.234478
+URY,"Uruguay",2016,bank_overhead_costs,3.445153
+URY,"Uruguay",2015,bank_overhead_costs,4.016477
+UZB,"Uzbekistan",2020,bank_overhead_costs,12.72738
+UZB,"Uzbekistan",2019,bank_overhead_costs,12.29622
+UZB,"Uzbekistan",2018,bank_overhead_costs,19.01616
+UZB,"Uzbekistan",2017,bank_overhead_costs,21.69774
+UZB,"Uzbekistan",2016,bank_overhead_costs,10.60322
+UZB,"Uzbekistan",2015,bank_overhead_costs,9.598615
+VUT,"Vanuatu",2020,bank_overhead_costs,1.918286
+VUT,"Vanuatu",2019,bank_overhead_costs,2.199238
+VUT,"Vanuatu",2018,bank_overhead_costs,2.380521
+VUT,"Vanuatu",2017,bank_overhead_costs,3.122833
+VUT,"Vanuatu",2016,bank_overhead_costs,2.756682
+VUT,"Vanuatu",2015,bank_overhead_costs,2.381654
+VEN,"Venezuela, RB",2015,bank_overhead_costs,7.325304
+VNM,"Vietnam",2020,bank_overhead_costs,15.05365
+VNM,"Vietnam",2019,bank_overhead_costs,13.89592
+VNM,"Vietnam",2018,bank_overhead_costs,15.66462
+VNM,"Vietnam",2017,bank_overhead_costs,17.06427
+VNM,"Vietnam",2016,bank_overhead_costs,18.0652
+VNM,"Vietnam",2015,bank_overhead_costs,16.09496
+ZMB,"Zambia",2020,bank_overhead_costs,12.22518
+ZMB,"Zambia",2019,bank_overhead_costs,8.426365
+ZMB,"Zambia",2018,bank_overhead_costs,8.298635
+ZMB,"Zambia",2017,bank_overhead_costs,8.471202
+ZMB,"Zambia",2016,bank_overhead_costs,5.107874
+ZMB,"Zambia",2015,bank_overhead_costs,5.365119

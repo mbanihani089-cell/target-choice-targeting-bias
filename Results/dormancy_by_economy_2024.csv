@@ -1,0 +1,87 @@
+economy,regionwb,n,dormancy_rate_weighted,breadth_mean_active
+Philippines,East Asia & Pacific (excluding high income),278.0,0.3031,5.1287
+Ethiopia,Sub-Saharan Africa (excluding high income),576.0,0.2763,3.5752
+Sri Lanka,South Asia,788.0,0.2509,3.0625
+Comoros,Sub-Saharan Africa (excluding high income),471.0,0.25,3.3264
+Nepal,South Asia,617.0,0.2314,3.4313
+West Bank and Gaza,Middle East & North Africa (excluding high income),412.0,0.2238,3.1606
+India,South Asia,2676.0,0.2187,3.2828
+Chad,Sub-Saharan Africa (excluding high income),211.0,0.2155,4.8248
+Indonesia,East Asia & Pacific (excluding high income),503.0,0.205,4.9052
+Morocco,Middle East & North Africa (excluding high income),385.0,0.1844,3.1506
+Mauritania,Sub-Saharan Africa (excluding high income),270.0,0.181,5.8386
+Bangladesh,South Asia,305.0,0.1555,2.7148
+Iraq,Middle East & North Africa (excluding high income),329.0,0.1511,4.4022
+Nicaragua,Latin America & Caribbean (excluding high income),219.0,0.1498,3.8827
+Niger,Sub-Saharan Africa (excluding high income),136.0,0.1466,3.771
+Honduras,Latin America & Caribbean (excluding high income),320.0,0.1456,3.672
+Albania,Europe & Central Asia (excluding high income),376.0,0.1414,3.8628
+El Salvador,Latin America & Caribbean (excluding high income),374.0,0.136,3.2535
+Guatemala,Latin America & Caribbean (excluding high income),328.0,0.1348,2.8754
+Lao PDR,East Asia & Pacific (excluding high income),413.0,0.1301,5.135
+Bolivia,Latin America & Caribbean (excluding high income),481.0,0.1273,4.339
+Colombia,Latin America & Caribbean (excluding high income),364.0,0.1147,4.7962
+Guinea,Sub-Saharan Africa (excluding high income),399.0,0.1136,3.9473
+Jordan,Middle East & North Africa (excluding high income),375.0,0.112,3.7302
+Mexico,Latin America & Caribbean (excluding high income),464.0,0.1065,4.5105
+Ecuador,Latin America & Caribbean (excluding high income),591.0,0.1,3.8921
+"Gambia, The",Sub-Saharan Africa (excluding high income),425.0,0.0967,4.0759
+Tunisia,Middle East & North Africa (excluding high income),420.0,0.095,3.1043
+Eswatini,Sub-Saharan Africa (excluding high income),710.0,0.0931,4.7933
+Lesotho,Sub-Saharan Africa (excluding high income),659.0,0.0925,4.5346
+Peru,Latin America & Caribbean (excluding high income),452.0,0.0923,5.4295
+Dominican Republic,Latin America & Caribbean (excluding high income),534.0,0.0831,5.0626
+Malaysia,East Asia & Pacific (excluding high income),844.0,0.0778,5.86
+Zimbabwe,Sub-Saharan Africa (excluding high income),507.0,0.0764,3.742
+Belize,Latin America & Caribbean (excluding high income),319.0,0.0718,4.6132
+"Venezuela, RB",Latin America & Caribbean (excluding high income),879.0,0.0678,4.7499
+Mozambique,Sub-Saharan Africa (excluding high income),661.0,0.063,3.5444
+Namibia,Sub-Saharan Africa (excluding high income),755.0,0.0628,5.4555
+South Africa,Sub-Saharan Africa (excluding high income),766.0,0.0621,4.5943
+Lebanon,Middle East & North Africa (excluding high income),191.0,0.0604,3.1692
+Madagascar,Sub-Saharan Africa (excluding high income),248.0,0.0603,3.2101
+Tajikistan,Europe & Central Asia (excluding high income),511.0,0.0587,3.9771
+Liberia,Sub-Saharan Africa (excluding high income),516.0,0.0562,3.2904
+Uzbekistan,Europe & Central Asia (excluding high income),592.0,0.0555,3.6978
+Sierra Leone,Sub-Saharan Africa (excluding high income),398.0,0.0554,3.77
+Cambodia,East Asia & Pacific (excluding high income),288.0,0.052,5.0907
+Tanzania,Sub-Saharan Africa (excluding high income),637.0,0.0514,3.3065
+Armenia,Europe & Central Asia (excluding high income),569.0,0.0514,4.3537
+Thailand,East Asia & Pacific (excluding high income),865.0,0.0506,5.6422
+North Macedonia,Europe & Central Asia (excluding high income),895.0,0.0494,4.4833
+Pakistan,South Asia,296.0,0.0492,3.9143
+Argentina,Latin America & Caribbean (excluding high income),727.0,0.0459,5.3926
+Burkina Faso,Sub-Saharan Africa (excluding high income),523.0,0.0444,3.7662
+Costa Rica,Latin America & Caribbean (excluding high income),670.0,0.0442,4.9563
+Mali,Sub-Saharan Africa (excluding high income),606.0,0.0437,3.3397
+"Egypt, Arab Rep.",Middle East & North Africa (excluding high income),376.0,0.0433,2.4062
+"Congo, Dem. Rep.",Sub-Saharan Africa (excluding high income),505.0,0.0414,3.7939
+Kyrgyz Republic,Europe & Central Asia (excluding high income),646.0,0.0389,5.0091
+Nigeria,Sub-Saharan Africa (excluding high income),770.0,0.0389,4.9487
+"Congo, Rep.",Sub-Saharan Africa (excluding high income),588.0,0.0379,3.0957
+Kosovo,Europe & Central Asia (excluding high income),685.0,0.0379,3.0548
+Benin,Sub-Saharan Africa (excluding high income),583.0,0.0375,3.3237
+Georgia,Europe & Central Asia (excluding high income),781.0,0.0368,4.3405
+Montenegro,Europe & Central Asia (excluding high income),813.0,0.0357,3.8442
+Paraguay,Latin America & Caribbean (excluding high income),414.0,0.0356,4.5752
+Togo,Sub-Saharan Africa (excluding high income),635.0,0.0349,4.1199
+Moldova,Europe & Central Asia (excluding high income),511.0,0.0345,4.5856
+Bosnia and Herzegovina,Europe & Central Asia (excluding high income),773.0,0.0342,3.8634
+Brazil,Latin America & Caribbean (excluding high income),804.0,0.0325,5.4753
+Turkiye,Europe & Central Asia (excluding high income),827.0,0.0314,5.4511
+Uganda,Sub-Saharan Africa (excluding high income),767.0,0.0314,4.5128
+Viet Nam,East Asia & Pacific (excluding high income),673.0,0.0313,6.1316
+Senegal,Sub-Saharan Africa (excluding high income),801.0,0.0292,5.653
+Cameroon,Sub-Saharan Africa (excluding high income),637.0,0.0288,4.064
+Gabon,Sub-Saharan Africa (excluding high income),752.0,0.0285,4.0599
+Zambia,Sub-Saharan Africa (excluding high income),815.0,0.028,4.3301
+Botswana,Sub-Saharan Africa (excluding high income),689.0,0.0271,4.8835
+Azerbaijan,Europe & Central Asia (excluding high income),593.0,0.0253,4.4208
+Bulgaria,Europe & Central Asia (excluding high income),832.0,0.0242,5.0396
+Cote d'Ivoire,Sub-Saharan Africa (excluding high income),621.0,0.024,3.9171
+Serbia,Europe & Central Asia (excluding high income),862.0,0.0173,4.7042
+Malawi,Sub-Saharan Africa (excluding high income),511.0,0.0149,3.4144
+Ghana,Sub-Saharan Africa (excluding high income),835.0,0.014,5.1154
+Kenya,Sub-Saharan Africa (excluding high income),908.0,0.011,5.2422
+Kazakhstan,Europe & Central Asia (excluding high income),813.0,0.0088,6.0623
+Mongolia,East Asia & Pacific (excluding high income),978.0,0.0046,6.6749

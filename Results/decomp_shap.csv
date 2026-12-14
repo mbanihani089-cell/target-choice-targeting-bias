@@ -1,0 +1,11 @@
+comparison,block,contribution_log,share
+Poorest 40% vs richest 60%,"Economic position (income, education, work)",0.24918420627959845,0.7913436623889007
+Poorest 40% vs richest 60%,Payment links and mobile money,0.03816463123632159,0.12120085581340978
+Poorest 40% vs richest 60%,Digital capability,0.031998850901756706,0.10161995514442737
+Poorest 40% vs richest 60%,"Demographics (gender, age, rural)",0.00592126181846176,0.018804374014488773
+Poorest 40% vs richest 60%,Country environment,-0.010381477039773341,-0.032968847361226745
+Primary or less vs tertiary,"Economic position (income, education, work)",0.4454410271481488,0.6834870986906209
+Primary or less vs tertiary,Payment links and mobile money,0.06826733983184961,0.10474977200849304
+Primary or less vs tertiary,Digital capability,0.10171189709360556,0.15606727986397687
+Primary or less vs tertiary,"Demographics (gender, age, rural)",0.010652115075789972,0.016344662445403505
+Primary or less vs tertiary,Country environment,0.025645887371649564,0.03935118699150575

@@ -1,0 +1,254 @@
+variable,label,in_2021,in_2024,coding
+year,Survey wave,True,True,survey wave (2021 or 2024 fieldwork)
+economy,Economy,True,True,
+economycode,Economy code,True,True,
+regionwb,Regional code,True,True,
+wpid_random,Gallup World Poll identifier,True,True,
+wgt,Weight,True,True,
+pop_adult,"Population 15+, 2023, WDI",True,True,
+female,Respondent is female,True,True,"1=Female, 0=Male"
+age,Respondent age,True,True,15=15; 16=16; 17=17; 18=18; 19=19; 20=20; 21=21; 22=22; 23=23; 24=24; 25=25; 26=26; 27=27; 28=28; 29=29; 30=30; 31=31; 32=32; 33=33; 34=34; 35=35; 36=36; 37=37; 38=38; 39=39; 40=40; 41=41; 42=42; 43=43; 44=44; 45=45; 46=46; 47=47; 48=48; 49=49; 50=50; 51=51; 52=52; 53=53; 54=54; 55=55; 56=56; 57=57; 58=58; 59=59; 60=60; 61=61; 62=62; 63=63; 64=64; 65=65; 66=66; 67=67; 68=68; 69=69; 70=70; 71=71; 72=72; 73=73; 74=74; 75=75; 76=76; 77=77; 78=78; 79=79; 80=80; 81=81; 82=82; 83=83; 84=84; 85=85; 86=86; 87=87; 88=88; 89=89; 90=90; 91=91; 92=92; 93=93; 94=94; 95=95; 96=96; 97=97; 98=98; 99=99+
+age_group,Age band,True,True,age bands from age
+educ,Respondent education level,True,True,1=Primary education or less; 2=Secondary education; 3=Tertiary education or more
+inc_q,Within-economy household income quintile,True,True,1=Poorest 20%; 2=Second 20%; 3=Middle 20%; 4=Fourth 20%; 5=Richest 20%
+poor40,Poorest 40% of households within economy,True,True,1=Poorest 40% (income quintile 1-2) within economy
+in_workforce,Respondent is in workforce,True,True,"1=In workforce, 0=Out"
+rural,Respondent lives in rural area,True,True,"1=Rural, 0=Urban (2021: face-to-face interviews only)"
+emp_in,Respondent is in workforce,True,True,1=In the workforce; 2=Out of the workforce
+account,Has an account,True,True,0=No/DK/Ref; 1=Yes
+account_fin,Has an account at a financial institution,True,True,0=No/DK/Ref; 1=Yes
+account_mob,Has a mobile money account,True,True,0=No/DK/Ref; 1=Yes
+fin1_1a,Opened first account to receive a wage payment,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin1_1b,Opened first account to receive money from the government,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin2,Has a debit card,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin4,Opened first account to receive a wage or salary payment or money from the gover,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin4a,Used a debit card in-store,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin5,Frequency of money deposited into accounts,True,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month; 4=Never
+fin6,Frequency of money sent or taken out of accounts,True,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month; 4=Never
+fin7,Any deposits or withdrawals,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin8,Store money in account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin8a,Used a credit card in-store,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin8b,Paid credit card balances in full,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin9,Made any deposit into the account,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin9a,Receive account balance information using a mobile phone or the internet,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin10,Has a credit card,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin10_1a,Reason for inactive account: too far,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin10_1b,Reason for inactive account: no need,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin10_1c,Reason for inactive account: lack money,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin10_1d,Reason for inactive account: not comfortable using it,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin10_1e,Reason for inactive account: lack trust,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin10a,Withdrew from the account two or more times per month,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin10b,Used account to store money,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin11_1,Ever had an account at a bank or similar financial institution,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11a,Reason for no account: too far,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11b,Reason for no account: fees too expensive,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11c,Reason for no account: lack documentation,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11d,Reason for no account: lack money,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11e,Reason for no account: family member already has one,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11f,Reason for no account: lack trust,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11g,Reason for no account: family member already has one,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin11h,Reason for no account: no need for financial services,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1a,Reason for no mobile money account: too far,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1b,Reason for no mobile money account: too expensive,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1c,Reason for no mobile money account: lack documentation,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1d,Reason for no mobile money account: lack of money,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1e,Reason for no mobile money account: use agent,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1f,Reason for no mobile money account: no mobile phone,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin13a,Frequency of money deposited into mobile money accounts,True,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month; 4=Never
+fin13b,Frequency of money sent from mobile money accounts,True,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month; 4=Never
+fin13c,Frequency of money taken out of mobile money accounts,True,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month; 4=Never
+fin13d,Store money in mobile money account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin14_1,Use mobile phone to pay for a purchase in-store,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin14_2,Paid digitally for an in-store purchase for the first time after COVID-19,True,False,"original codes; DK/refused set to missing: 1=Only used cash; 2=Used other methods, such as a card or mobile phone"
+fin14_2_China,Paid digitally for an in-store purchase for the first time since 2020,True,False,"original codes; DK/refused set to missing: 1=Only used cash; 2=Used other methods, such as a card or mobile phone"
+fin14a,Reason for no mobile money account: too far,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin14a1,Send money to a relative or friend online using the Internet,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin14b,Reason for no mobile money account: too expensive,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin14c,Reason for no mobile money account: lack documentation,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin14c_2,Paid online for an online purchase for the first time after COVID-19,True,False,original codes; DK/refused set to missing: 1=Only paid in cash; 2=Paid online
+fin14c_2_China,Paid online for an online purchase for the first time since 2020,True,False,original codes; DK/refused set to missing: 1=Only paid in cash; 2=Paid online
+fin16,Ever had a mobile money account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin17a,Saved at a bank or similar financial institution,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin17a1,Saved using a mobile money account,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin17b,Saved using a mobile money account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin20,Applied for a loan using a mobile phone,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22a,Borrowed from a formal bank or similar financial institution,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22b,Borrowed from friends or family,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22c,Borrowed from an informal savings club,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin24,Main source of emergency money in 30 days,True,True,"original codes; DK/refused set to missing: 1=Savings; 2=Family, relatives, or friends; 3=Money from working; 4=A loan from a financial institution, an employer, or a private lender; 5=Selling something you own such as jewelery or livestock; 6=Some other source; 7=I could not come up with the money"
+fin24a,Difficulty of emergency funds in 30 days,True,True,original codes; DK/refused set to missing: 1=Very difficult; 2=Somewhat difficult; 3=Not difficult at all
+fin24b,How long household could cover expenses if main source of income was lost,True,True,original codes; DK/refused set to missing: 1=Less than two weeks; 2=About one month; 3=About two months; 4=More than two months
+fin26,Sent domestic remittances,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin27_1,Sent domestic remittances through an account,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin27c1,Sent domestic remittances in cash,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin27c2,Sent domestic remittances through an MTO,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin28,Made a digital domestic remittance,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin29_1,Received domestic remittances through an account,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin29c1,Received domestic remittances in cash,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin29c2,Received domestic remittances through an MTO,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin30,Made a utility payment,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin31a,Made a utility payment using a bank account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin31b,Made a utility payment using a mobile phone,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin31b1,Paid a utility bill from an account or mobile phone for the first time after the,True,False,"original codes; DK/refused set to missing: 1=Only used cash; 2=Used other methods, such as a card or mobile phone"
+fin31b1_China,Paid a utility bill from an account or mobile phone for the first time since 202,True,False,"original codes; DK/refused set to missing: 1=Only used cash; 2=Used other methods, such as a card or mobile phone"
+fin31c,Made a utility payment by handing cash to a bank agent or staff,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin32,Received a wage payment,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin33,"Employed by the government, military, or public sector",True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin34a,Received wage payment into a bank or similar institution account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin34b,Received a wage payment through a mobile phone,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin34d,Received a wage payment into a card,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin34e,Received wage payments to a card,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin35,Paid an unexpected fee to withdraw wages,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin37,Received financial support from the government,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin38,Received a public sector pension,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin39a,Received money from the government into a bank account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin39b,Received money from the government through a mobile phone,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin39d,Received money from the government into a card,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin39e,Received a government transfer or pension to a card,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin42,Received an agricultural payment,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin42a,Grow own crops or raise livestock,True,False,original codes; DK/refused set to missing: 1=Yes; 2=No; 3=(Both)
+fin43a,Received an agricultural payment into a bank account,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin43b,Received an agricultural payment through a mobile phone,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin43d,Received an agricultural payment into a card,True,True,"1=Yes, 0=No (DK/refused = missing)"
+fin43e,Received an agricultural payment to a card,True,False,"1=Yes, 0=No (DK/refused = missing)"
+fin44a,Financially worried: old age,True,False,original codes; DK/refused set to missing: 1=Very worried; 2=Somewhat worried; 3=Not worried at all; 4=(Does not apply)
+fin44b,Financially worried: medical cost,True,False,original codes; DK/refused set to missing: 1=Very worried; 2=Somewhat worried; 3=Not worried at all; 4=(Does not apply)
+fin44c,Financially worried: bills,True,False,original codes; DK/refused set to missing: 1=Very worried; 2=Somewhat worried; 3=Not worried at all; 4=(Does not apply)
+fin44d,Financially worried: education,True,False,original codes; DK/refused set to missing: 1=Very worried; 2=Somewhat worried; 3=Not worried at all; 4=(Does not apply)
+fin45,Greatest financial worry,True,True,"original codes; DK/refused set to missing: 1=For their old age; 2=For their business; 3=For medical costs in case of a serious illness or accident; 4=For monthly expenses, such as food, housing, or bills; 5=For school or education fees; 6=Some other reason"
+fin45_1,Financially worried due to COVID-19,True,False,original codes; DK/refused set to missing: 1=Very worried; 2=Somewhat worried; 3=Not worried at all
+fin45_1_China,Financial worry,True,False,original codes; DK/refused set to missing: 1=Very worried; 2=Somewhat worried; 3=Not worried at all
+saved,Saved,True,True,0=No/DK/Ref; 1=Yes
+borrowed,Borrowed,True,True,0=No/DK/Ref; 1=Yes
+receive_wages,Received a wage payment,True,True,1=Into an account; 2=In cash only; 3=In some other way; 4=Did not receive; 5=DK/ref
+receive_transfers,Received a government transfer payment,True,True,1=Into an account; 2=In cash only; 3=In some other way; 4=Did not receive; 5=DK/ref
+receive_pension,Received a government pension payment,True,False,1=received payments into an account; 2=received payments in cash only; 3=received payments using other methods; 4=did not receive payments; 5=dk/ref
+receive_agriculture,Received a payment for the sale of agricultural goods,True,True,1=Into an account; 2=In cash only; 3=In some other way; 4=Did not receive; 5=DK/ref
+pay_utilities,Paid a utility bill,True,True,1=From an account; 2=In cash only; 3=In some other way; 4=Did not; 5=DK/ref
+remittances,Made or received a domestic remittance payment,True,False,1=sent/received through an account; 2=sent/received through an otc transaction; 3=sent/received in cash only; 4=sent/received using other methods; 5=did not send/receive; 6=dk/ref
+mobileowner,Owns a mobile phone,True,False,"1=Yes, 0=No (DK/refused = missing)"
+internetaccess,Internet access,True,False,"1=Yes, 0=No (DK/refused = missing)"
+anydigpayment,Made or received a digital payment,True,True,0=No/DK/Ref; 1=Yes
+merchantpay_dig,Made a digital merchant payment,True,True,0=No/DK/Ref; 1=Yes
+dig_account,Has a digitally enabled account,False,True,0=No/DK/Ref; 1=Yes
+receive_pensions,Received a government pension payment,False,True,1=Into an account; 2=In cash only; 3=In some other way; 4=Did not receive; 5=DK/ref
+domestic_remittances,Made or received a domestic remittance payment,False,True,1=Using an account; 2=Not using an account; 3=Did not make or receive; 4=DK/ref
+fin3,Used a card or mobile phone to access account,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin9b,Check account balance using a mobile phone or the internet,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11_0,Has a card that you can add money to and use to send and receive money or make p,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin11_2,Could use account without help,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin13_1,Mobile money meets financial needs,False,True,original codes; DK/refused set to missing: 1=Mobile money meets all financial needs; 2=Would like to open a bank account
+fin13e,Asked for mobile money PIN or password,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin13f,Sent money to the wrong number,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin13f_1,Received money back after sending to the wrong number,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin14d,Reason for no mobile money account: lack of money,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin14e,Reason for no mobile money account: worried about security,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin15,Used an agent or someone else to make a mobile money payment,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin17c,Saved using a savings club or a person outside the family,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin17d,Formal saving frequency,False,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month
+fin17e,Received interest,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin17f,Saved formally for old age,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin18,Saved for any reason,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin19,Made regular payments to insurance agent or company,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin21,Received loan applied for using a mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22a_1,Borrowed from a mobile money provider,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22d,Borrowed for health or medical purposes,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22e,Borrowed to start or operate a business,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22f,Purchased food on credit,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22g,Used a credit card,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin22h,Paid off all credit card balances in full by their due date,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin23,Borrowed money for any reason,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin24c,Experienced a natural disaster or severe weather event,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin24d1,"Natural disaster in the past three years: Income lost or unable to work, by self",False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin24d2,Natural disaster in the past three years: Damage to home or livestock,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin24d3,Natural disaster in the past three years: Unable to access or use their account ,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin25e1,Use a mobile phone or card to pay for household cleaning supplies,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin25e2,Used a mobile phone or a card to pay for an in-store purchase,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin25e3,Frequency of digital in-store merchant payments,False,True,original codes; DK/refused set to missing: 1=Weekly; 2=Monthly; 3=Less than once a month
+fin25e4,Main reason for only using cash for in-store merchant payments,False,True,original codes; DK/refused set to missing: 1=Because the merchant(s) only accepts cash; 2=Because it's more expensive to pay using a card or phone; 3=Because you don't trust payments using a card or phone; 4=Because you're used to paying by cash; 5=Some other reason
+fin26a,Used a mobile phone or computer to make a bill payment,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin26b,Used a mobile phone or the internet to buy something online,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin27,Online purchase mode of payment,False,True,original codes; DK/refused set to missing: 1=Pay online; 2=In cash; 3=Both
+fh1,Made a domestic remittance,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fh2,Received a domestic remittance,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin29,Received a digital domestic remittance,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fh2a,Received an international remittance payment,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin31d,Made utility payments exclusively in cash,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin34c,Received a wage payment in cash,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin36,Mode of wage withdrawal from account,False,True,original codes; DK/refused set to missing: 1=Take out all as cash at one time; 2=Leave some money in the account; 3=Transfer money to another personal account
+fin36a,Person withdrawing wage from account,False,True,original codes; DK/refused set to missing: 1=Withdrew by self; 2=A friend or family withdrew for respondent; 3=Both
+fin39c,Received money from the government only in cash,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin40,Mode of government money withdrawal from account,False,True,original codes; DK/refused set to missing: 1=Take out all as cash at one time; 2=Leave some money in the account; 3=Transfer money to another personal account
+fin41,Paid an unexpected fee to withdraw government money from account,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin41a,Person withdrawing money from the government from account,False,True,original codes; DK/refused set to missing: 1=Withdrew by self; 2=A friend or family withdrew for respondent; 3=Both
+fin43c,Received an agricultural payment only in cash,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin44,Use phone or internet to access weather or farming information,False,True,"1=Yes, 0=No (DK/refused = missing)"
+internet_use,Used the internet within the past three months,False,True,0=No/DK/Ref; 1=Yes
+con1,Have a mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2a,Reason for no phone: lack of money,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2b,Reason for no phone: mobile minutes are too expensive,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2c,Reason for no mobile phone: lack of reliable coverage,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2d,Reason for no mobile phone: difficulties reading or typing,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2e,Reason for no mobile phone: family or community disapproval,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2f,Reason for no mobile phone: worried about safety or security,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con2g,Reason for no mobile phone: used someone else's mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con3,Main reason for not having a mobile phone,False,True,original codes; DK/refused set to missing: 1=Don't have enough money to buy a mobile phone; 2=Buying mobile minutes is too expensive; 3=There is not reliable coverage where they live; 4=Difficulties reading or typing on a mobile phone; 5=People in family or community do not approve of you using a mobile phone; 6=Worried about personal safety or security when using a mobile phone; 7=Use someone else's mobile phone; 97=Some other reason
+con4,Used someone else's mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con5,Type of phone used when using someone else's phone,False,True,original codes; DK/refused set to missing: 1=A smartphone; 2=A basic text phone
+con6,Personal SIM card used in someone else's phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con7,Rules for using someone else's phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con8,Someone in the household owns a mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con9,Type of phone,False,True,original codes; DK/refused set to missing: 1=A smartphone; 2=A basic text phone
+con10,Could use whatsapp on basic phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con11,SIM registered in own name,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con12,Mobile phone use frequency,False,True,original codes; DK/refused set to missing: 1=Daily; 2=Weekly; 3=Monthly; 4=Less than once a month; 7=Never
+con13,Used a mobile phone in the past three months,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con14,Read a text message,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con15,Can understand a text message with English letters,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con16,Sent a text message,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con17,Preferred mode of government communication,False,True,original codes; DK/refused set to missing: 1=By SMS or text message; 2=By a phone call with a recorded voice; 3=Neither; 4=Both/Either one
+con18,Have a PIN or password on mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con19,Can change PIN or password,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con20,Rules about using own phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con21,Received scam text or call,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con22,Sent money to scammer,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con23,Received unwanted or offensive messages,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con24,Used the internet in the past 7 days,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con25,Used the internet in the past 3 months,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con26,Frequency of internet use,False,True,original codes; DK/refused set to missing: 1=Daily; 2=Weekly; 3=Monthly; 4=Less than once a month; 7=Never
+con27,Purchase a data package,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con28,Frequency of data package purchase,False,True,original codes; DK/refused set to missing: 1=Daily; 2=Weekly; 3=Monthly; 4=Less than once a month; 7=Never
+con29,Connect to the internet only through free WiFi,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30a,Sent a voice message from a mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30b,Sent a photo from a mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30c,Used social media on a mobile phone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30d,Read about news or current events online,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30e,Accessed educational information online,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30f,Earned money online,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30g,Accessed government services or searched for government information online,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con30h,Searched or applied for a job online,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31a,Reason for no smartphone: not enough money,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31b,Reason for no smartphone: data plan is too expensive,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31c,Reason for no smartphone: no reliable coverage,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31d,Reason for no smartphone: difficulties reading or typing on a smartphone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31e,Reason for no smartphone: family or community disapproval,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31f,Reason for no smartphone: worried about safety or security,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31g,Reason for no smartphone: use someone else's smartphone,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con31h,Reason for no smartphone: no need,False,True,"1=Yes, 0=No (DK/refused = missing)"
+con32,Main reason for not having a smartphone,False,True,original codes; DK/refused set to missing: 1=Don't have enough money to buy a smartphone; 2=Buying a mobile data plan is too expensive; 3=There is not reliable Internet coverage where you live; 4=Difficulties reading or typing on a smartphone; 5=People in family or community do not approve of using a smartphone; 6=Worried about personal safety or security when using a smartphone; 7=Use someone else's smartphone; 8=Don't need a smartphone; 97=Some other reason/None of these reasons
+fin46,ID ownership,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin47,Foundational ID has been used without permission for illegal purposes,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin48a,Reason no ID: Have another ID,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin48b,Reason no ID: Do not need an ID,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin48c,Reason no ID: Too expensive,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin48d,Reason no ID: No documents,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin48e,Reason no ID: Travel too far,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin48f,Reason no ID: Uncomfortable sharing information,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin49a,Challenge: Receiving financial support from the government,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin49b,Challenge: Using financial services,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin49c,Challenge: Obtaining a SIM card,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin49d,Challenge: Participating in elections,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin49e,Challenge: Applying for a job,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin49f,Challenge: Receiving medical care,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin50,Online digital ID ownership,False,True,"1=Yes, 0=No (DK/refused = missing)"
+fin51,Online digital ID has been used on phone or computer to confirm identity online,False,True,"1=Yes, 0=No (DK/refused = missing)"

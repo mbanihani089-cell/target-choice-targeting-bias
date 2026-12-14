@@ -1,0 +1,2 @@
+rule,economies,slope,se_HC1,p,weights
+economies with at least 15 high-value customers in both the poorest 40% and the richest 60%,16,-0.2164430899973283,0.09866261062244888,0.028251937858783487,number of high-value customers

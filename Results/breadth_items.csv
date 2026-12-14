@@ -1,0 +1,14 @@
+variable,label
+anydigpayment,Made or received a digital payment
+merchantpay_dig,Made a digital merchant payment
+fin26a,Used a mobile phone or computer to make a bill payment
+fin26b,Used a mobile phone or the internet to buy something online
+fin8,Store money in account
+fin9b,Check account balance using a mobile phone or the internet
+fin17a,Saved at a bank or similar financial institution
+fin17b,Saved using a mobile money account
+fin22a,Borrowed from a formal bank or similar financial institution
+fin22a_1,Borrowed from a mobile money provider
+fin19,Made regular payments to insurance agent or company
+fin28,Made a digital domestic remittance
+fin29,Received a digital domestic remittance

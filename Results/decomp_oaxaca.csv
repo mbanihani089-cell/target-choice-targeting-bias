@@ -1,0 +1,15 @@
+comparison,block,explained,share_of_gap
+Poorest 40% vs richest 60%,"Economic position (income, education, work)",0.6545715635985135,0.8834531972515913
+Poorest 40% vs richest 60%,Payment links and mobile money,0.11023705680161579,0.14878324342657698
+Poorest 40% vs richest 60%,Digital capability,0.04571806629555155,0.061704134562341924
+Poorest 40% vs richest 60%,"Demographics (gender, age, rural)",0.013711147822906493,0.01850547450540585
+Poorest 40% vs richest 60%,Country environment,-0.03246298774139096,-0.043814201391220026
+Poorest 40% vs richest 60%,Unexplained (coefficients),-0.050850974822377326,-0.06863184835469599
+Poorest 40% vs richest 60%,TOTAL GAP,0.740923871954819,1.0
+Primary or less vs tertiary,"Economic position (income, education, work)",1.3010789184366933,0.7673403160026703
+Primary or less vs tertiary,Payment links and mobile money,0.2174550873935458,0.12824898867583237
+Primary or less vs tertiary,Digital capability,0.14287521889794352,0.0842638475380332
+Primary or less vs tertiary,"Demographics (gender, age, rural)",0.014746917742550214,0.008697323705952019
+Primary or less vs tertiary,Country environment,0.019413465046364403,0.011449524077511895
+Primary or less vs tertiary,Unexplained (coefficients),4.440892098500626e-16,2.6191151804163517e-16
+Primary or less vs tertiary,TOTAL GAP,1.6955696075170976,1.0
